@@ -1,6 +1,6 @@
 {
-  "rate30": 7.28,
-  "rate15": 6.60,
-  "asOfDate": "2026-10-01",
+  "rate30": 7.21,
+  "rate15": 6.54,
+  "asOfDate": "2026-11-25",
   "source": "Freddie Mac Primary Mortgage Market Survey via FRED (MORTGAGE30US, MORTGAGE15US)"
 }
