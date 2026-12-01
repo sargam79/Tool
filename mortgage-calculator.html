@@ -98,7 +98,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
         {
           "@type": "Question",
           "name": "What is the average mortgage rate today?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Mortgage rates change often. The reference rates at the top of this calculator come from Freddie Mac's weekly Primary Mortgage Market Survey. They are updated by hand and show the date they apply to, so they are not a live quote. Check Freddie Mac for the latest weekly figure, and use the rate your lender offers you." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Mortgage rates change often. The reference rates at the top of this calculator come from Freddie Mac's weekly Primary Mortgage Market Survey. They are refreshed automatically each week and show the date they apply to, but they are a weekly national average, not a live quote. Check Freddie Mac for the latest weekly figure, and use the rate your lender offers you." }
         }
       ]
     }
@@ -329,15 +329,12 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
 
     <div class="container">
 
-        <!-- Live rate banner: fetched client-side on every page load from the
-             Federal Reserve's public FRED API (Freddie Mac PMMS series),
-             cached for 24h in localStorage, with a static fallback if the
-             fetch fails. This is what "auto-updates" on this page — the
-             written article text below does not rewrite itself. -->
+        <!-- Rate banner: reads /rates.json, refreshed weekly by a GitHub Action
+             (Freddie Mac PMMS via FRED), with a static fallback. -->
         <div class="rate-banner">
             <div class="rate-banner-head">
                 
-                <span id="rateAsOf">Recent Average Mortgage Rates</span>
+                <span id="rateAsOf">Weekly Average Mortgage Rates</span>
             </div>
             <div class="rate-grid">
                 <div class="rate-item">
@@ -349,8 +346,8 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                     <div class="rate-label">15-Year Fixed</div>
                 </div>
             </div>
-            <div class="rate-stale-notice" id="rateStaleNotice">ℹ️ This is a recent average rate that is updated by hand, not a live quote. Enter the rate from your lender for an accurate result.</div>
-            <div class="rate-source">Source: Freddie Mac PMMS via <a href="https://fred.stlouisfed.org/series/MORTGAGE30US" target="_blank" rel="noopener">FRED</a>, updated weekly</div>
+            <div class="rate-stale-notice" id="rateStaleNotice">ℹ️ These weekly averages may be out of date and are not a live quote. Enter the rate from your lender for an accurate result.</div>
+            <div class="rate-source">Source: Freddie Mac weekly survey (PMMS) via <a href="https://fred.stlouisfed.org/series/MORTGAGE30US" target="_blank" rel="noopener">FRED</a>. Weekly average, not a live quote.</div>
         </div>
 
         <!-- Publication Date and Author Byline -->
@@ -673,7 +670,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                     <span class="faq-arrow">▼</span>
                 </div>
                 <div class="faq-answer">
-                    <p>Mortgage rates change often. The reference rates at the top of this calculator come from Freddie Mac's weekly Primary Mortgage Market Survey. They are updated by hand and show the date they apply to, so they are not a live quote. Check Freddie Mac for the latest weekly figure, and use the rate your lender offers you.</p>
+                    <p>Mortgage rates change often. The reference rates at the top of this calculator come from Freddie Mac's weekly Primary Mortgage Market Survey. They are refreshed automatically each week and show the date they apply to, but they are a weekly national average, not a live quote. Check Freddie Mac for the latest weekly figure, and use the rate your lender offers you.</p>
                 </div>
             </div>
         </div>
@@ -728,35 +725,30 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
 
     <script>
         // ============================================================
-        // LIVE RATE FETCH
-        // Pulls the latest weekly 30-year (MORTGAGE30US) and 15-year
-        // (MORTGAGE15US) average rates from the Federal Reserve's public
-        // FRED API, caches the result in localStorage for 24h, and falls
-        // back to a hardcoded recent value if the fetch fails for any
-        // reason (no key configured, network issue, CORS block, etc.).
-        // This is what makes the rate banner "update by itself" — it has
-        // nothing to do with the rest of the page's written text.
-        //
-        // TO ENABLE: get a free API key at
-        // https://fred.stlouisfed.org/docs/api/api_key.html and paste it
-        // below. Without a key, the page silently uses the fallback
-        // values and still works correctly — it just won't be live.
+        // WEEKLY RATE LOADER
+        // Rates come from /rates.json, which a scheduled GitHub Action
+        // refreshes every week from Freddie Mac's Primary Mortgage Market
+        // Survey (published on FRED). No API key is exposed in this page.
+        // If rates.json cannot be loaded, or is older than 21 days, the page
+        // falls back to the last-known values and says they may be out of date.
         // ============================================================
-        const FRED_API_KEY = ''; // <-- paste your free FRED API key here
         const FALLBACK_RATE_30 = 7.28;
         const FALLBACK_RATE_15 = 6.60;
         const FALLBACK_DATE = 'Oct 1, 2026';
-        const CACHE_KEY = 'tp_mortgage_rates_v1';
-        const CACHE_HOURS = 24;
+        const FALLBACK_ISO = '2026-10-01';
+        const CACHE_KEY = 'tp_mortgage_rates_v2';
+        const CACHE_HOURS = 6;
+        const MAX_AGE_DAYS = 21;
 
-        async function fetchFredSeries(seriesId) {
-            const url = `https://api.stlouisfed.org/fred/series/observations?series_id=${seriesId}&api_key=${FRED_API_KEY}&file_type=json&sort_order=desc&limit=1`;
-            const res = await fetch(url);
-            if (!res.ok) throw new Error('FRED request failed: ' + res.status);
-            const data = await res.json();
-            const obs = data.observations && data.observations[0];
-            if (!obs || obs.value === '.') throw new Error('No observation returned');
-            return { value: parseFloat(obs.value), date: obs.date };
+        function rateAgeDays(iso) {
+            const t = new Date(iso + 'T00:00:00').getTime();
+            return isNaN(t) ? Infinity : (Date.now() - t) / 86400000;
+        }
+
+        function validRates(d) {
+            return d && typeof d.rate30 === 'number' && typeof d.rate15 === 'number' &&
+                d.rate30 > 0.5 && d.rate30 < 20 && d.rate15 > 0.5 && d.rate15 < 20 &&
+                /^\d{4}-\d{2}-\d{2}$/.test(d.asOfDate || '');
         }
 
         function formatRateDate(dateStr) {
@@ -783,35 +775,31 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
         }
 
         async function loadLiveRates() {
-            // 1. Try cache first (fast, no flash of fallback content)
+            // 1. Short-lived cache so repeat visits are instant
             try {
                 const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
-                if (cached && (Date.now() - cached.fetchedAt) < CACHE_HOURS * 3600 * 1000) {
-                    applyRates(cached.rate30, cached.rate15, formatRateDate(cached.asOfDate), true);
+                if (cached && validRates(cached.data) && (Date.now() - cached.fetchedAt) < CACHE_HOURS * 3600 * 1000) {
+                    const d = cached.data;
+                    applyRates(d.rate30, d.rate15, formatRateDate(d.asOfDate), rateAgeDays(d.asOfDate) <= MAX_AGE_DAYS);
                     return;
                 }
             } catch (e) { /* ignore corrupt cache */ }
 
-            // 2. No valid cache — try a live fetch (only works with a FRED key set above)
-            if (FRED_API_KEY) {
-                try {
-                    const [r30, r15] = await Promise.all([
-                        fetchFredSeries('MORTGAGE30US'),
-                        fetchFredSeries('MORTGAGE15US')
-                    ]);
-                    applyRates(r30.value, r15.value, formatRateDate(r30.date), true);
-                    localStorage.setItem(CACHE_KEY, JSON.stringify({
-                        rate30: r30.value, rate15: r15.value, asOfDate: r30.date, fetchedAt: Date.now()
-                    }));
-                    return;
-                } catch (e) {
-                    console.warn('Live rate fetch failed, using fallback:', e);
-                }
+            // 2. Fetch the weekly rates file from this site
+            try {
+                const res = await fetch('/rates.json', { cache: 'no-cache' });
+                if (!res.ok) throw new Error('rates.json ' + res.status);
+                const d = await res.json();
+                if (!validRates(d)) throw new Error('rates.json invalid');
+                applyRates(d.rate30, d.rate15, formatRateDate(d.asOfDate), rateAgeDays(d.asOfDate) <= MAX_AGE_DAYS);
+                try { localStorage.setItem(CACHE_KEY, JSON.stringify({ data: d, fetchedAt: Date.now() })); } catch (e) {}
+                return;
+            } catch (e) {
+                console.warn('Rate file unavailable, using fallback:', e);
             }
 
-            // 3. Fall back to the last-known static value — page still works,
-            //    it just flags that the number may not be today's exact rate.
-            applyRates(FALLBACK_RATE_30, FALLBACK_RATE_15, FALLBACK_DATE, false);
+            // 3. Fallback: last-known values, flagged as possibly out of date
+            applyRates(FALLBACK_RATE_30, FALLBACK_RATE_15, FALLBACK_DATE, rateAgeDays(FALLBACK_ISO) <= MAX_AGE_DAYS);
         }
 
         document.getElementById('rate').addEventListener('input', function() {
