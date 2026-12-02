@@ -99,6 +99,21 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
           "@type": "Question",
           "name": "What is the average mortgage rate today?",
           "acceptedAnswer": { "@type": "Answer", "text": "Mortgage rates change often. The reference rates at the top of this calculator come from Freddie Mac's weekly Primary Mortgage Market Survey. They are refreshed automatically each week and show the date they apply to, but they are a weekly national average, not a live quote. Check Freddie Mac for the latest weekly figure, and use the rate your lender offers you." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much would my mortgage be per month?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Your monthly payment is principal and interest plus property tax, homeowners insurance, any HOA fees and PMI if your down payment is under 20%. For example, a $300,000 home with 20% down ($240,000 loan) at an illustrative 7% over 30 years has principal and interest of about $1,597. Adding roughly $275 for property tax (1.1% a year) and $125 for insurance brings the total to about $1,997 a month. Enter your own price, down payment, rate, tax and insurance in the calculator above for your own figure." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a mortgage simulation?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A mortgage simulation tests what-if scenarios before you borrow. You change one input at a time, such as the rate, the down payment, the loan term or an extra monthly payment, and compare the monthly payment and total interest. For example, on a $240,000 loan at an illustrative 7% over 30 years, paying an extra $200 a month would shorten the loan by about 8 years and 4 months and save roughly $108,000 in interest." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I estimate how much house I can afford?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Decide the monthly principal-and-interest payment you are comfortable with, then work backwards. At an illustrative 7% over 30 years, a $1,500 monthly payment supports a loan of about $225,000. At 6.5% the same payment supports about $237,000, and at 7.5% about $214,500. Property tax, insurance and PMI come on top of that, so leave room for them. Lenders also look at your income, debts and credit, so this is only a rough guide." }
         }
       ]
     }
@@ -673,21 +688,95 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                     <p>Mortgage rates change often. The reference rates at the top of this calculator come from Freddie Mac's weekly Primary Mortgage Market Survey. They are refreshed automatically each week and show the date they apply to, but they are a weekly national average, not a live quote. Check Freddie Mac for the latest weekly figure, and use the rate your lender offers you.</p>
                 </div>
             </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How much would my mortgage be per month?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Your monthly payment is principal and interest plus property tax, homeowners insurance, any HOA fees and PMI if your down payment is under 20%. For example, a $300,000 home with 20% down ($240,000 loan) at an illustrative 7% over 30 years has principal and interest of about $1,597. Adding roughly $275 for property tax (1.1% a year) and $125 for insurance brings the total to about $1,997 a month. Enter your own price, down payment, rate, tax and insurance in the calculator above for your own figure.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What is a mortgage simulation?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>A mortgage simulation tests what-if scenarios before you borrow. You change one input at a time, such as the rate, the down payment, the loan term or an extra monthly payment, and compare the monthly payment and total interest. For example, on a $240,000 loan at an illustrative 7% over 30 years, paying an extra $200 a month would shorten the loan by about 8 years and 4 months and save roughly $108,000 in interest.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How do I estimate how much house I can afford?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Decide the monthly principal-and-interest payment you are comfortable with, then work backwards. At an illustrative 7% over 30 years, a $1,500 monthly payment supports a loan of about $225,000. At 6.5% the same payment supports about $237,000, and at 7.5% about $214,500. Property tax, insurance and PMI come on top of that, so leave room for them. Lenders also look at your income, debts and credit, so this is only a rough guide.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Long-form guide: monthly cost, simulation, affordability -->
+        <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem">
+            <h2 style="color:var(--dark);margin-bottom:1rem">How Much Would My Mortgage Be Each Month?</h2>
+            <p style="color:#4b5563;margin-bottom:0.75rem">Most people searching for a home loan calculator want one number: what will I pay every month? That payment has up to five parts, and the calculator above adds them for you.</p>
+            <ul style="color:#4b5563;margin:0 0 1rem 1.25rem">
+                <li><strong>Principal and interest (P&amp;I):</strong> the repayment of the loan plus the interest charged, fixed for the life of a fixed-rate loan.</li>
+                <li><strong>Property tax:</strong> set locally, often around 1% of the home's value per year, paid monthly into escrow.</li>
+                <li><strong>Homeowners insurance:</strong> varies by location and home, entered as a monthly amount above.</li>
+                <li><strong>PMI:</strong> private mortgage insurance, usually required when your down payment is below 20%. Typical annual costs range from roughly 0.3% to 1.5% of the loan, depending on credit and down payment.</li>
+                <li><strong>HOA fees:</strong> only if the property belongs to an owners' association.</li>
+            </ul>
+            <div style="background:var(--light);padding:1.5rem;border-radius:8px;margin-bottom:1rem">
+                <h3 style="color:var(--dark);margin-bottom:0.5rem">Worked example ($300,000 home, 20% down, illustrative 7% rate)</h3>
+                <p style="color:#4b5563;margin-bottom:0.25rem">Loan: $240,000 over 30 years</p>
+                <p style="color:#4b5563;margin-bottom:0.25rem">Principal and interest: ≈ $1,597</p>
+                <p style="color:#4b5563;margin-bottom:0.25rem">Property tax (1.1% a year): ≈ $275</p>
+                <p style="color:#4b5563;margin-bottom:0.25rem">Insurance ($1,500 a year): ≈ $125</p>
+                <p style="color:#4b5563"><strong>Estimated total: ≈ $1,997 a month.</strong> Tax and insurance rates here are examples only; yours will differ.</p>
+            </div>
+        </div>
+
+        <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem">
+            <h2 style="color:var(--dark);margin-bottom:1rem">Mortgage Simulation: Test What-If Scenarios</h2>
+            <p style="color:#4b5563;margin-bottom:0.75rem">A mortgage simulation means changing one input at a time and watching the payment and total interest move. Try these with the calculator above. All figures use a $240,000, 30-year loan at an illustrative 7% as the starting point (P&amp;I ≈ $1,597, total interest ≈ $334,800).</p>
+            <div style="background:var(--light);padding:1.5rem;border-radius:8px;margin-bottom:1rem">
+                <h3 style="color:var(--dark);margin-bottom:0.5rem">1. Change the rate</h3>
+                <p style="color:#4b5563">At 6.5% the P&amp;I is ≈ $1,517 a month; at 7.5% it is ≈ $1,678. A half-point either way moves the payment by about $80 and the total interest by about $29,000.</p>
+            </div>
+            <div style="background:var(--light);padding:1.5rem;border-radius:8px;margin-bottom:1rem">
+                <h3 style="color:var(--dark);margin-bottom:0.5rem">2. Add an extra $200 a month</h3>
+                <p style="color:#4b5563">The loan is paid off in about 21 years 8 months instead of 30, saving roughly $108,000 in interest (≈ $226,600 paid instead of ≈ $334,800). This assumes the extra amount goes to principal and your lender has no prepayment penalty.</p>
+            </div>
+            <div style="background:var(--light);padding:1.5rem;border-radius:8px;margin-bottom:1rem">
+                <h3 style="color:var(--dark);margin-bottom:0.5rem">3. Shorten the term to 15 years</h3>
+                <p style="color:#4b5563">P&amp;I rises to ≈ $2,157 a month, but total interest falls to ≈ $148,300. Real 15-year rates are usually lower than 30-year rates, which improves this further.</p>
+            </div>
+        </div>
+
+        <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem">
+            <h2 style="color:var(--dark);margin-bottom:1rem">House Loan Estimator: How Much Can I Borrow?</h2>
+            <p style="color:#4b5563;margin-bottom:0.75rem">To estimate a loan size from a monthly budget, work backwards from the payment you are comfortable with. At an illustrative 7% over 30 years, a $1,500 P&amp;I payment supports a loan of about $225,000. At 6.5% the same payment supports about $237,000, and at 7.5% about $214,500. Higher rates shrink what the same budget can borrow.</p>
+            <p style="color:#4b5563">Remember that tax, insurance and PMI sit on top of P&amp;I, and that lenders also review your income, existing debts and credit score. Treat any estimate here as a starting point for a conversation with a lender, not an approval.</p>
         </div>
 
         <!-- Real Examples -->
         <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem">
-            <h2 style="color:var(--dark);margin-bottom:1.5rem">Real-World Mortgage Examples (at a recent average rate)</h2>
+            <h2 style="color:var(--dark);margin-bottom:1.5rem">Real-World Mortgage Examples (at an example rate)</h2>
 
             <div style="background:var(--light);padding:1.5rem;border-radius:8px;margin-bottom:1rem">
                 <h3 style="color:var(--dark);margin-bottom:0.5rem">Example 1: First-Time Buyer ($300k Home, 10% Down)</h3>
-                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Home Price:</strong> $300,000 | <strong>Down Payment:</strong> $30,000 | <strong>Loan:</strong> $270,000 | <strong>Rate:</strong> 7.28% (today's average)</p>
+                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Home Price:</strong> $300,000 | <strong>Down Payment:</strong> $30,000 | <strong>Loan:</strong> $270,000 | <strong>Rate:</strong> 7.28% (example rate)</p>
                 <p style="color:#4b5563"><strong>Result:</strong> P&I ≈ $1,848/month. Total interest ≈ $395,000. Total cost ≈ $665,000 over 30 years.</p>
             </div>
 
             <div style="background:var(--light);padding:1.5rem;border-radius:8px;margin-bottom:1rem">
                 <h3 style="color:var(--dark);margin-bottom:0.5rem">Example 2: 20% Down Payment ($300k Home)</h3>
-                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Home Price:</strong> $300,000 | <strong>Down Payment:</strong> $60,000 | <strong>Loan:</strong> $240,000 | <strong>Rate:</strong> 7.28% (today's average)</p>
+                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Home Price:</strong> $300,000 | <strong>Down Payment:</strong> $60,000 | <strong>Loan:</strong> $240,000 | <strong>Rate:</strong> 7.28% (example rate)</p>
                 <p style="color:#4b5563"><strong>Result:</strong> P&I ≈ $1,643/month, roughly $205 less than the 10%-down scenario. No PMI is required. Total interest ≈ $351,000.</p>
             </div>
 
@@ -696,7 +785,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                 <p style="color:#4b5563;margin-bottom:0.5rem"><strong>30-Year at 7.28%:</strong> ≈ $1,643/month. Total interest ≈ $351,000.</p>
                 <p style="color:#4b5563"><strong>15-Year at 6.60%:</strong> ≈ $2,106/month, about 28% more monthly. Total interest ≈ $139,000 — roughly $212,000 less than the 30-year option.</p>
             </div>
-            <p style="color:var(--text-light);font-size:0.8rem;margin-top:1rem">Figures above are illustrative, calculated using the recent average rates shown at the top of this page. Your actual rate depends on credit score, lender, and loan type — use the calculator above with your own numbers for a precise estimate.</p>
+            <p style="color:var(--text-light);font-size:0.8rem;margin-top:1rem">Figures above are illustrative, calculated at fixed example rates (7.28% and 6.60%) that may differ from the weekly average shown at the top of this page. Your actual rate depends on credit score, lender, and loan type — use the calculator above with your own numbers for a precise estimate.</p>
         </div>
 
         <!-- Related Tools -->
