@@ -21,6 +21,13 @@
     gt('consent', 'update', { ad_storage: s, ad_user_data: s, ad_personalization: s, analytics_storage: s });
   }
 
+  // Load the share bar on every page that includes this script (runs for all visitors).
+  try {
+    var sb = document.createElement('script');
+    sb.src = '/share-bar.js'; sb.defer = true;
+    document.head.appendChild(sb);
+  } catch (e) {}
+
   if (!inEurope()) return;
 
   var saved = read();
