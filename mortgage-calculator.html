@@ -9,7 +9,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Free mortgage calculator. Work out your monthly payment, amortization schedule and total interest. Enter your own rate or start from the reference rate shown.">
+    <meta name="description" content="Free mortgage calculator with PMI, extra payments, payoff date, balance chart and a downloadable amortization schedule. Your inputs stay in your browser.">
     <meta name="keywords" content="mortgage calculator, monthly payment calculator, home loan calculator, amortization calculator, refinance calculator, mortgage payment, loan calculator, home loan payment, free mortgage tool, current mortgage rates">
     <meta name="author" content="Shahid Abbas">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -37,7 +37,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
       "url": "https://toolpond.org/mortgage-calculator.html",
       "applicationCategory": "FinanceApplication",
       "datePublished": "2026-01-01",
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-17",
       "author": {
         "@type": "Person",
         "name": "Shahid Abbas"
@@ -67,56 +67,91 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
          matching exactly, so keep both in sync if you edit either one. -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much house can I afford?",
-          "acceptedAnswer": { "@type": "Answer", "text": "A common rule is that your monthly housing payment should not exceed 28% of gross income. If you earn $6,000 per month, your housing payment should be under $1,680. Use this calculator to test what income level works for your target price and rate." }
-        },
-        {
-          "@type": "Question",
-          "name": "What is PMI and when can I remove it?",
-          "acceptedAnswer": { "@type": "Answer", "text": "PMI is required if your down payment is less than 20%. You can remove PMI once you have paid down the loan to 80% of the home's value, which usually takes 8 to 12 years at today's typical rates." }
-        },
-        {
-          "@type": "Question",
-          "name": "Should I get a 15-year or 30-year mortgage?",
-          "acceptedAnswer": { "@type": "Answer", "text": "A 15-year mortgage has a higher monthly payment, typically 25-30% more, but you pay roughly half the total interest. A 30-year mortgage offers lower monthly payments but costs significantly more in interest over the life of the loan. Use this calculator to compare both at today's actual rates." }
-        },
-        {
-          "@type": "Question",
-          "name": "How much interest will I pay in total?",
-          "acceptedAnswer": { "@type": "Answer", "text": "This calculator shows total interest in the results using the rate shown on the page. At a recent average 30-year rate, a $300,000 loan typically costs around $430,000-$450,000 in total interest over the full term — which is why extra principal payments save so much money." }
-        },
-        {
-          "@type": "Question",
-          "name": "Should I refinance my mortgage?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Refinancing generally makes sense if current rates are at least 0.75-1% lower than your existing rate, and you plan to stay in the home long enough to recoup closing costs of roughly $3,000 to $6,000, which typically takes 2 to 3 years to break even." }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the average mortgage rate today?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Mortgage rates change often. The reference rates at the top of this calculator come from Freddie Mac's weekly Primary Mortgage Market Survey. They are refreshed automatically each week and show the date they apply to, but they are a weekly national average, not a live quote. Check Freddie Mac for the latest weekly figure, and use the rate your lender offers you." }
-        },
-        {
-          "@type": "Question",
-          "name": "How much would my mortgage be per month?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Your monthly payment is principal and interest plus property tax, homeowners insurance, any HOA fees and PMI if your down payment is under 20%. For example, a $300,000 home with 20% down ($240,000 loan) at an illustrative 7% over 30 years has principal and interest of about $1,597. Adding roughly $275 for property tax (1.1% a year) and $125 for insurance brings the total to about $1,997 a month. Enter your own price, down payment, rate, tax and insurance in the calculator above for your own figure." }
-        },
-        {
-          "@type": "Question",
-          "name": "What is a mortgage simulation?",
-          "acceptedAnswer": { "@type": "Answer", "text": "A mortgage simulation tests what-if scenarios before you borrow. You change one input at a time, such as the rate, the down payment, the loan term or an extra monthly payment, and compare the monthly payment and total interest. For example, on a $240,000 loan at an illustrative 7% over 30 years, paying an extra $200 a month would shorten the loan by about 8 years and 4 months and save roughly $108,000 in interest." }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I estimate how much house I can afford?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Decide the monthly principal-and-interest payment you are comfortable with, then work backwards. At an illustrative 7% over 30 years, a $1,500 monthly payment supports a loan of about $225,000. At 6.5% the same payment supports about $237,000, and at 7.5% about $214,500. Property tax, insurance and PMI come on top of that, so leave room for them. Lenders also look at your income, debts and credit, so this is only a rough guide." }
-        }
-      ]
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much house can I afford?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A common rule is that your monthly housing payment should not exceed 28% of gross income. If you earn $6,000 per month, your housing payment should be under $1,680. Use this calculator to test what income level works for your target price and rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is PMI and when can I remove it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PMI is generally required on a conventional loan when your down payment is under 20%. According to the CFPB, you can ask your servicer to cancel it once your balance reaches 80% of the home's original value (you must be current, have no junior liens, and may need to show the value has not fallen). The servicer generally must end it automatically when the scheduled balance reaches 78%, or the month after the loan's midpoint. FHA, VA and lender-paid insurance follow different rules. See the timeline above for examples."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I get a 15-year or 30-year mortgage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 15-year mortgage has a higher monthly payment, typically 25-30% more, but you pay roughly half the total interest. A 30-year mortgage offers lower monthly payments but costs significantly more in interest over the life of the loan. Use this calculator to compare both at today's actual rates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much interest will I pay in total?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This calculator shows total interest in the results using the rate shown on the page. At a recent average 30-year rate, a $300,000 loan typically costs around $430,000-$450,000 in total interest over the full term — which is why extra principal payments save so much money."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I refinance my mortgage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Refinancing generally makes sense if current rates are at least 0.75-1% lower than your existing rate, and you plan to stay in the home long enough to recoup closing costs of roughly $3,000 to $6,000, which typically takes 2 to 3 years to break even."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the average mortgage rate today?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mortgage rates change often. The reference rates at the top of this calculator come from Freddie Mac's weekly Primary Mortgage Market Survey. They are refreshed automatically each week and show the date they apply to, but they are a weekly national average, not a live quote. Check Freddie Mac for the latest weekly figure, and use the rate your lender offers you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much would my mortgage be per month?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your monthly payment is principal and interest plus property tax, homeowners insurance, any HOA fees and PMI if your down payment is under 20%. For example, a $300,000 home with 20% down ($240,000 loan) at an illustrative 7% over 30 years has principal and interest of about $1,597. Adding roughly $275 for property tax (1.1% a year) and $125 for insurance brings the total to about $1,997 a month. Enter your own price, down payment, rate, tax and insurance in the calculator above for your own figure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a mortgage simulation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A mortgage simulation tests what-if scenarios before you borrow. You change one input at a time, such as the rate, the down payment, the loan term or an extra monthly payment, and compare the monthly payment and total interest. For example, on a $240,000 loan at an illustrative 7% over 30 years, paying an extra $200 a month would shorten the loan by about 8 years and 4 months and save roughly $108,000 in interest."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I estimate how much house I can afford?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Decide the monthly principal-and-interest payment you are comfortable with, then work backwards. At an illustrative 7% over 30 years, a $1,500 monthly payment supports a loan of about $225,000. At 6.5% the same payment supports about $237,000, and at 7.5% about $214,500. Property tax, insurance and PMI come on top of that, so leave room for them. Lenders also look at your income, debts and credit, so this is only a rough guide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much do extra mortgage payments save?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On a $240,000 30-year loan at 7%, an extra $200 a month from the first payment cuts the payoff from 30 years to about 21 years 8 months and saves roughly $108,223 in interest. The same $200 started in year 11 saves about $42,004. The earlier extra money goes to principal, the more interest it avoids. Check that your loan has no prepayment penalty and that your lender applies extra amounts to principal."
+      }
     }
+  ]
+}
     </script>
 
     <title>Free Mortgage Calculator: Payment &amp; Amortization | ToolPond</title>
@@ -164,6 +199,19 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
         .summary-item:last-child{border-bottom:none}
         .summary-label{color:var(--dark);font-weight:600}
         .summary-value{color:var(--primary);font-weight:700;font-size:1.1rem}
+        .main-content>*{min-width:0}
+        @media(max-width:768px){.calculator-section{padding:1.25rem}.result-box{padding:1.1rem}.result-value{font-size:2rem}.loan-summary{padding:1rem}}
+        .field-hint{display:block;font-size:.8rem;color:var(--text-light);margin-top:.35rem}
+        .pay-box{background:#fff;border:1px solid var(--border);border-radius:10px;padding:1rem 1.25rem;margin:1.25rem 0}
+        .pay-box h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--dark)}
+        .pay-box p{margin:.35rem 0;font-size:.95rem;line-height:1.5}
+        .pay-good{color:#0a7a3d;font-weight:700}
+        .chart-wrap{margin:1.25rem 0}
+        .chart-wrap svg{width:100%;height:auto;background:#fff;border-radius:8px;border:1px solid var(--border)}
+        .year-wrap{max-height:340px;overflow:auto;border:1px solid var(--border);border-radius:8px;background:#fff}
+        .year-wrap .amortization-table{margin:0}
+        .btn-secondary{background:#fff;color:var(--primary);border:2px solid var(--primary);padding:.6rem 1rem;border-radius:8px;font-weight:600;cursor:pointer;font-family:inherit;margin-top:.75rem}
+        .form-error{color:#b91c1c;font-size:.9rem;margin:.75rem 0 0;display:none}
         .amortization-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;margin:1.5rem 0;font-size:0.9rem}
         .amortization-table th{background:var(--primary);color:#fff;padding:0.75rem;text-align:left;font-weight:600}
         .amortization-table td{padding:0.75rem;border-bottom:1px solid var(--border)}
@@ -279,7 +327,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
  "@context": "https://schema.org",
  "@type": "WebPage",
  "url": "https://toolpond.org/mortgage-calculator.html",
- "dateModified": "2026-10-08",
+ "dateModified": "2026-12-17",
  "speakable": {
   "@type": "SpeakableSpecification",
   "cssSelector": [
@@ -468,7 +516,26 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                         <label class="form-label">HOA Fees (Monthly $)</label>
                         <input type="number" id="hoa" class="form-input" placeholder="0" step="any" min="0" value="0">
                     </div>
+                    <div class="form-group">
+                        <label class="form-label" for="pmiRate">PMI (% of loan per year)</label>
+                        <input type="number" id="pmiRate" class="form-input" placeholder="0" step="any" min="0" max="5" value="0">
+                        <span class="field-hint">Only used when your down payment is under 20%. Your lender's Loan Estimate shows the real figure.</span>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="extraMonthly">Extra payment every month ($, optional)</label>
+                        <input type="number" id="extraMonthly" class="form-input" placeholder="0" step="any" min="0" value="0">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="extraYearly">Extra payment once a year ($, optional)</label>
+                        <input type="number" id="extraYearly" class="form-input" placeholder="0" step="any" min="0" value="0">
+                        <span class="field-hint">Applied with the 12th payment of each year. Extra money goes to principal.</span>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="startMonth">First payment month</label>
+                        <input type="month" id="startMonth" class="form-input">
+                    </div>
                     <button type="submit" class="btn">Calculate Mortgage</button>
+                    <p class="form-error" id="formError" role="alert"></p>
                 </form>
 
                 <div id="result" class="result-box">
@@ -491,6 +558,8 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                         </div>
                     </div>
 
+                    <div class="pay-box" id="payoffBox" aria-live="polite"></div>
+
                     <h3 style="color:var(--dark);margin:1.5rem 0;font-size:1.1rem">Complete Monthly Payment Breakdown</h3>
                     <div class="loan-summary">
                         <div class="summary-item">
@@ -509,14 +578,20 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                             <span class="summary-label">HOA Fees</span>
                             <span class="summary-value" id="hoaPayment">$0</span>
                         </div>
+                        <div class="summary-item" id="pmiRow" style="display:none">
+                            <span class="summary-label">PMI (estimate)</span>
+                            <span class="summary-value" id="pmiPayment">$0</span>
+                        </div>
                         <div class="summary-item" style="border:none;border-top:2px solid var(--border);padding-top:1rem;margin-top:1rem">
                             <span class="summary-label" style="font-size:1.1rem">Total Monthly Payment</span>
                             <span class="summary-value" style="font-size:1.3rem" id="totalPayment">$0</span>
                         </div>
                     </div>
 
+                    <div class="pay-box" id="pmiBox" style="display:none"></div>
+
                     <h3 style="color:var(--dark);margin:1.5rem 0;font-size:1.1rem">Amortization Schedule (First 12 Months)</h3>
-                    <table class="amortization-table">
+                    <div class="year-wrap"><table class="amortization-table">
                         <thead>
                             <tr>
                                 <th>Month</th>
@@ -526,7 +601,19 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                             </tr>
                         </thead>
                         <tbody id="amortTable"></tbody>
-                    </table>
+                    </table></div>
+
+                    <h3 style="color:var(--dark);margin:1.5rem 0 .5rem;font-size:1.1rem">Loan balance over time</h3>
+                    <div class="chart-wrap" id="balanceChart"></div>
+
+                    <h3 style="color:var(--dark);margin:1.5rem 0 .5rem;font-size:1.1rem">Year-by-year summary</h3>
+                    <div class="year-wrap">
+                        <table class="amortization-table">
+                            <thead><tr><th>Year</th><th style="text-align:right">Principal paid</th><th style="text-align:right">Interest paid</th><th style="text-align:right">Ending balance</th></tr></thead>
+                            <tbody id="yearTable"></tbody>
+                        </table>
+                    </div>
+                    <button type="button" class="btn-secondary" id="csvBtn">Download full monthly schedule (CSV)</button>
                 </div>
             </div>
 
@@ -625,6 +712,28 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
             </ul>
         </div>
 
+
+        <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem" id="extra-payments">
+            <h2 style="color:var(--dark);margin-bottom:1rem">Extra payments: how much do they really save?</h2>
+            <p style="margin-bottom:1rem">Interest is charged on your remaining balance each month, so every extra dollar that goes to principal stops earning interest for the rest of the loan. The table uses a $240,000, 30-year loan at an illustrative 7% (principal and interest about $1,597 a month, total interest about $334,821) and adds a fixed extra amount from the first payment.</p>
+            <table class="amortization-table">
+                <thead><tr><th>Extra a month</th><th>Paid off in</th><th>Time saved</th><th style="text-align:right">Interest saved</th></tr></thead>
+                <tbody><tr><td>None</td><td>30 years</td><td>—</td><td>—</td></tr><tr><td>$50</td><td>27 years 3 months</td><td>2 years 9 months</td><td>$37,386</td></tr><tr><td>$100</td><td>25 years</td><td>5 years</td><td>$66,173</td></tr><tr><td>$200</td><td>21 years 8 months</td><td>8 years 4 months</td><td>$108,223</td></tr><tr><td>$500</td><td>15 years 10 months</td><td>14 years 2 months</td><td>$177,658</td></tr></tbody>
+            </table>
+            <p style="margin-bottom:1rem"><strong>Timing matters.</strong> The same $200 a month started in year 11 instead of year 1 pays the loan off in 25 years 10 months and saves about $42,004, less than half of the $108,223 saved by starting at once. Use the extra-payment boxes in the calculator above to test your own numbers, and check that your loan has no prepayment penalty and that your lender applies extra money to principal.</p>
+        </div>
+
+        <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem" id="pmi-timeline">
+            <h2 style="color:var(--dark);margin-bottom:1rem">When does PMI go away? A timeline</h2>
+            <p style="margin-bottom:1rem">Private mortgage insurance (PMI) is generally required on a conventional loan when your down payment is under 20%. According to the <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/" rel="noopener">Consumer Financial Protection Bureau</a>, you can ask your servicer to cancel it once your balance reaches 80% of the home's original value (you must be current, have no junior liens, and may need to show the value has not fallen). The servicer generally must end it automatically when the scheduled balance reaches 78% of the original value, or the month after the loan's midpoint. FHA, VA and lender-paid insurance follow different rules.</p>
+            <p style="margin-bottom:1rem">The table shows when the <em>scheduled</em> balance reaches 78% of the price for a $300,000 home with a 30-year loan at an illustrative 7%. The midpoint (payment 181) comes later, so the 78% rule is the one that applies first. Extra payments can bring the 80% request point sooner than these dates.</p>
+            <table class="amortization-table">
+                <thead><tr><th>Down payment</th><th>Loan</th><th>Balance reaches 78% of price</th><th>Elapsed</th></tr></thead>
+                <tbody><tr><td>5%</td><td>$285,000</td><td>Payment 142</td><td>11 years 10 months</td></tr><tr><td>10%</td><td>$270,000</td><td>Payment 115</td><td>9 years 7 months</td></tr><tr><td>15%</td><td>$255,000</td><td>Payment 80</td><td>6 years 8 months</td></tr></tbody>
+            </table>
+            <p>At 20% down or more, a conventional loan generally does not need PMI. Enter your PMI rate from the Loan Estimate in the calculator above to see the monthly cost and your own dates.</p>
+        </div>
+
         <!-- FAQ Section -->
         <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem">
             <h2 style="color:var(--dark);margin-bottom:1.5rem">Frequently Asked Questions</h2>
@@ -645,7 +754,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                     <span class="faq-arrow">▼</span>
                 </div>
                 <div class="faq-answer">
-                    <p>PMI is required if your down payment is less than 20%. You can remove PMI once you have paid down the loan to 80% of the home's value, which usually takes 8 to 12 years at today's typical rates.</p>
+                    <p>PMI is generally required on a conventional loan when your down payment is under 20%. According to the <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/" rel="noopener">CFPB</a>, you can ask your servicer to cancel it once your balance reaches 80% of the home's original value (you must be current, have no junior liens, and may need to show the value has not fallen). The servicer generally must end it automatically when the scheduled balance reaches 78%, or the month after the loan's midpoint. FHA, VA and lender-paid insurance follow different rules. See the timeline above for examples.</p>
                 </div>
             </div>
 
@@ -810,7 +919,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
 <p><strong>Worked example.</strong> $300,000 at 6.5% for 30 years: r = 0.065 ÷ 12, payment = <strong>$1,896.20</strong>. Month 1 interest is $1,625.00 and principal $271.20. Total interest over 30 years is about $382,633. Entering these values (with taxes, insurance and HOA set to 0) in this tool gives the same result.</p>
 <p><strong>What a full payment includes.</strong> The CFPB defines the total monthly payment as principal + interest + mortgage insurance (if applicable) + escrow for homeowners insurance and property tax: <a href="https://www.consumerfinance.gov/ask-cfpb/on-a-mortgage-whats-the-difference-between-my-principal-and-interest-payment-and-my-total-monthly-payment-en-1941/" rel="noopener">CFPB explanation</a>. If your down payment is under 20%, you may also pay mortgage insurance: <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/" rel="noopener">CFPB: What is private mortgage insurance?</a> and <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-insurance-en-1953/" rel="noopener">CFPB: How mortgage insurance works</a>.</p>
 <p><strong>Limits.</strong> A calculator can understate your real cost if the rate is unrealistic or taxes and insurance are left out; see <a href="https://www.consumerfinance.gov/about-us/blog/your-mortgage-calculator-may-be-setting-you-surprise/" rel="noopener">CFPB: Your mortgage calculator may be setting you up for a surprise</a>. This tool does not cover adjustable-rate loans or lender-specific fees. It was built by <a href="/shahid-abbas.html">Shahid Abbas</a>, a developer, not a financial advisor.</p><p><small>Formula, figures and worked example last checked: November 17, 2026, by running this tool with the example inputs. Found a mistake? <a href="/contact.html">Contact us</a>.</small></p></section>
-    <aside class="tp-note" aria-label="Method and limits"><h2>Method and limits</h2><p><strong>Country:</strong> United States, amounts in US dollars. Rates shown are 2026 reference values.</p><p>Uses the standard fixed-rate amortization formula to estimate monthly principal and interest, plus the taxes, insurance and fees you enter. The average rate shown is a recent reference value, not a quote. Your lender sets the actual rate and terms. This is not financial advice or an offer of credit.</p><p>This tool gives estimates for comparison and is not financial, tax or legal advice. See our <a href="/methodology.html">methodology</a> and <a href="/disclaimer.html">disclaimer</a>. Last reviewed November 2026.</p></aside><aside class="tp-note tp-related" aria-label="Related tools"><h2>Related tools</h2><ul style="margin:.4rem 0 .2rem 1.2rem;padding:0"><li><a href="/amount-in-words-converter.html">Amount in Words Converter</a>: write any number or cheque amount in words, in US or Indian numbering.</li></ul></aside><div class="tp-share" role="group" aria-label="Share this page"><strong>Share this page</strong><div class="tp-share-row"><a class="tp-sb tp-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html&amp;text=Free%20Mortgage%20Calculator%3A%20Payment%20%26%20Amortization" target="_blank" rel="noopener noreferrer">X</a><a class="tp-sb tp-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html" target="_blank" rel="noopener noreferrer">Facebook</a><a class="tp-sb tp-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="tp-sb tp-wa" href="https://api.whatsapp.com/send?text=Free%20Mortgage%20Calculator%3A%20Payment%20%26%20Amortization%20https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="tp-sb tp-tg" href="https://t.me/share/url?url=https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html&amp;text=Free%20Mortgage%20Calculator%3A%20Payment%20%26%20Amortization" target="_blank" rel="noopener noreferrer">Telegram</a><button class="tp-sb tp-cp" type="button" data-url="https://toolpond.org/mortgage-calculator.html" onclick="var b=this,s=b.parentNode.nextElementSibling,u=b.getAttribute('data-url');function ok(){s.textContent='Link copied'};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(ok,function(){s.textContent=u})}else{var a=document.createElement('textarea');a.value=u;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){s.textContent=u}document.body.removeChild(a)}">Copy link</button></div><small role="status" aria-live="polite"></small></div><footer class="tp-ftr"><div class="tp-ftr-in"><div class="tp-ftr-grid"><div><h4>ToolPond</h4><p>Free online calculators, converters, games and tools that run in your browser. Created and maintained by Shahid Abbas.</p></div><div><h4>Explore</h4><ul><li><a href="/index.html#calculators">Calculators</a></li><li><a href="/games.html">Games</a></li><li><a href="/blog.html">Guides</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div><div><h4>About</h4><ul><li><a href="/about.html">About ToolPond</a></li><li><a href="/methodology.html">How we build and review tools</a></li><li><a href="/contact.html">Contact and corrections</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div></div><div class="tp-ftr-bot">&copy; 2026 ToolPond. Results are estimates for information only and are not professional advice.</div></div></footer>
+    <aside class="tp-note" aria-label="Method and limits"><h2>Method and limits</h2><p><strong>Country:</strong> United States, amounts in US dollars. Rates shown are 2026 reference values.</p><p>Uses the standard fixed-rate amortization formula to estimate monthly principal and interest, plus the taxes, insurance and fees you enter. The average rate shown is a recent reference value, not a quote. Your lender sets the actual rate and terms. This is not financial advice or an offer of credit.</p><p><strong>New in December 2026:</strong> extra payments are applied to principal every month (and once a year with the 12th payment if you enter a yearly amount). PMI is estimated as a flat share of the original loan per year and ends on the original schedule at 78% of the purchase price, or the month after the loan midpoint, whichever comes first. Real PMI pricing, cancellation and lender rules vary, so confirm with your servicer. The purchase price stands in for the original value.</p><p>This tool gives estimates for comparison and is not financial, tax or legal advice. See our <a href="/methodology.html">methodology</a> and <a href="/disclaimer.html">disclaimer</a>. Last reviewed December 2026.</p></aside><aside class="tp-note tp-related" aria-label="Related tools"><h2>Related tools</h2><ul style="margin:.4rem 0 .2rem 1.2rem;padding:0"><li><a href="/amount-in-words-converter.html">Amount in Words Converter</a>: write any number or cheque amount in words, in US or Indian numbering.</li></ul></aside><div class="tp-share" role="group" aria-label="Share this page"><strong>Share this page</strong><div class="tp-share-row"><a class="tp-sb tp-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html&amp;text=Free%20Mortgage%20Calculator%3A%20Payment%20%26%20Amortization" target="_blank" rel="noopener noreferrer">X</a><a class="tp-sb tp-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html" target="_blank" rel="noopener noreferrer">Facebook</a><a class="tp-sb tp-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="tp-sb tp-wa" href="https://api.whatsapp.com/send?text=Free%20Mortgage%20Calculator%3A%20Payment%20%26%20Amortization%20https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="tp-sb tp-tg" href="https://t.me/share/url?url=https%3A%2F%2Ftoolpond.org%2Fmortgage-calculator.html&amp;text=Free%20Mortgage%20Calculator%3A%20Payment%20%26%20Amortization" target="_blank" rel="noopener noreferrer">Telegram</a><button class="tp-sb tp-cp" type="button" data-url="https://toolpond.org/mortgage-calculator.html" onclick="var b=this,s=b.parentNode.nextElementSibling,u=b.getAttribute('data-url');function ok(){s.textContent='Link copied'};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(ok,function(){s.textContent=u})}else{var a=document.createElement('textarea');a.value=u;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){s.textContent=u}document.body.removeChild(a)}">Copy link</button></div><small role="status" aria-live="polite"></small></div><footer class="tp-ftr"><div class="tp-ftr-in"><div class="tp-ftr-grid"><div><h4>ToolPond</h4><p>Free online calculators, converters, games and tools that run in your browser. Created and maintained by Shahid Abbas.</p></div><div><h4>Explore</h4><ul><li><a href="/index.html#calculators">Calculators</a></li><li><a href="/games.html">Games</a></li><li><a href="/blog.html">Guides</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div><div><h4>About</h4><ul><li><a href="/about.html">About ToolPond</a></li><li><a href="/methodology.html">How we build and review tools</a></li><li><a href="/contact.html">Contact and corrections</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div></div><div class="tp-ftr-bot">&copy; 2026 ToolPond. Results are estimates for information only and are not professional advice.</div></div></footer>
 
     <script>
         // ============================================================
@@ -912,6 +1021,115 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
             const percent = price > 0 ? ((down / price) * 100).toFixed(1) : 0;
             document.getElementById('downPercent').textContent = percent + '%';
         }
+        // ---- schedule engine (fixed-rate loan, optional extra principal) ----
+        function buildSchedule(loan, annualRate, years, extraM, extraY) {
+            var n = Math.round(years * 12), r = annualRate / 100 / 12;
+            var pmt = r === 0 ? loan / n : loan * r / (1 - Math.pow(1 + r, -n));
+            var bal = loan, rows = [], totalInterest = 0, m = 0;
+            while (bal > 0.005 && m < n) {
+                m++;
+                var interest = bal * r;
+                var principal = pmt - interest + extraM + ((extraY > 0 && m % 12 === 0) ? extraY : 0);
+                if (principal > bal) principal = bal;
+                bal -= principal; totalInterest += interest;
+                rows.push({ m: m, interest: interest, principal: principal, balance: Math.max(0, bal) });
+            }
+            return { pmt: pmt, n: n, rows: rows, months: m, totalInterest: totalInterest };
+        }
+        function money(x, d) { return '$' + x.toLocaleString('en-US', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); }
+        function duration(m) {
+            var y = Math.floor(m / 12), mo = m % 12;
+            if (y === 0) return mo + ' month' + (mo === 1 ? '' : 's');
+            return y + ' year' + (y === 1 ? '' : 's') + (mo ? ' ' + mo + ' month' + (mo === 1 ? '' : 's') : '');
+        }
+        function monthDate(startStr, k) {
+            var p = /^(\d{4})-(\d{2})$/.exec(startStr || '');
+            if (!p) return null;
+            return new Date(+p[1], +p[2] - 1 + k, 1);
+        }
+        function monthLabel(d) { return d.toLocaleDateString('en-US', { month: 'short', year: 'numeric' }); }
+        (function setDefaultStart() {
+            var d = new Date(); d.setMonth(d.getMonth() + 1);
+            var el = document.getElementById('startMonth');
+            if (el) el.value = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+        })();
+        var lastCsv = null;
+        function renderExtras(c) {
+            var base = buildSchedule(c.loan, c.rate, c.term, 0, 0);
+            var act = buildSchedule(c.loan, c.rate, c.term, c.extraM, c.extraY);
+            var hasExtra = c.extraM > 0 || c.extraY > 0;
+            var payoffD = monthDate(c.start, act.months - 1);
+            var h = '<h3>Payoff and extra payments</h3>';
+            h += '<p><strong>Payoff date:</strong> ' + (payoffD ? monthLabel(payoffD) + ' ' : '') + '(' + duration(act.months) + ' of payments)</p>';
+            if (hasExtra) {
+                var saved = base.months - act.months, intSaved = base.totalInterest - act.totalInterest;
+                h += '<p class="pay-good">You finish ' + duration(saved) + ' earlier and save ' + money(intSaved) + ' in interest.</p>';
+                h += '<p>Total interest: ' + money(act.totalInterest) + ' instead of ' + money(base.totalInterest) + '. Your payment for principal and interest is ' + money(act.pmt, 2) + ' plus your extra amounts.</p>';
+            } else {
+                h += '<p>Add an extra monthly or yearly amount above to see how much time and interest it saves.</p>';
+            }
+            document.getElementById('payoffBox').innerHTML = h;
+
+            var pmiBox = document.getElementById('pmiBox'), pmiRow = document.getElementById('pmiRow');
+            var downPct = c.downPayment / c.homePrice * 100, pmiMonthly = 0, ph = '';
+            if (downPct < 20) {
+                if (c.pmiRate > 0) {
+                    pmiMonthly = c.loan * c.pmiRate / 100 / 12;
+                    var m78 = 0; for (var i = 0; i < base.rows.length; i++) { if (base.rows[i].balance <= 0.78 * c.homePrice) { m78 = base.rows[i].m; break; } }
+                    var mid = Math.floor(base.n / 2) + 1, auto = Math.min(m78 || base.n, mid);
+                    var m80 = 0; for (var j = 0; j < act.rows.length; j++) { if (act.rows[j].balance <= 0.80 * c.homePrice) { m80 = act.rows[j].m; break; } }
+                    ph = '<h3>PMI estimate</h3><p>PMI adds about <strong>' + money(pmiMonthly, 2) + '</strong> a month in this estimate.</p>';
+                    ph += '<p>On your original schedule it should end automatically around payment ' + auto + ' (' + duration(auto) + '), when the balance reaches 78% of the original price. That is about ' + money(pmiMonthly * auto) + ' of PMI in total.</p>';
+                    if (m80 && m80 < auto) ph += '<p>With your extra payments the balance reaches 80% at payment ' + m80 + ', when you could ask your servicer to cancel (about ' + money(pmiMonthly * m80) + ' of PMI in total). Conditions apply: you must be current, have no junior liens, and may need to show the value has not fallen.</p>';
+                    else if (m80) ph += '<p>The balance reaches 80% at payment ' + m80 + ', when you could ask your servicer to cancel if you meet the conditions (current on payments, no junior liens, value not fallen).</p>';
+                    ph += '<p style="font-size:.85rem;color:var(--text-light)">Rules for conventional loans on a principal residence, as summarised by the CFPB. FHA, VA and lender-paid insurance differ.</p>';
+                } else {
+                    ph = '<h3>PMI</h3><p>Your down payment is under 20%, so a conventional lender will probably require PMI. Enter its yearly rate from your Loan Estimate in the PMI box above to add it to the monthly payment.</p>';
+                }
+            } else {
+                ph = '<h3>PMI</h3><p>With 20% or more down, a conventional loan generally does not require PMI.</p>';
+            }
+            pmiBox.innerHTML = ph; pmiBox.style.display = 'block';
+            pmiRow.style.display = pmiMonthly > 0 ? 'flex' : 'none';
+            document.getElementById('pmiPayment').textContent = money(pmiMonthly, 2);
+
+            // chart
+            var W = 640, H = 260, pl = 64, pr = 16, pt = 16, pb = 36, years = c.term;
+            function px(m) { return pl + (m / (years * 12)) * (W - pl - pr); }
+            function py(v) { return pt + (1 - v / c.loan) * (H - pt - pb); }
+            function path(sch) { var d = 'M' + px(0).toFixed(1) + ' ' + py(c.loan).toFixed(1); sch.rows.forEach(function (r) { d += ' L' + px(r.m).toFixed(1) + ' ' + py(r.balance).toFixed(1); }); return d; }
+            var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Loan balance over time. Scheduled payoff in ' + duration(base.months) + (hasExtra ? ', with your extra payments in ' + duration(act.months) : '') + '.">';
+            [0, 0.25, 0.5, 0.75, 1].forEach(function (f) { var yv = c.loan * f; svg += '<line x1="' + pl + '" x2="' + (W - pr) + '" y1="' + py(yv).toFixed(1) + '" y2="' + py(yv).toFixed(1) + '" stroke="#e2e8f0"/><text x="' + (pl - 6) + '" y="' + (py(yv) + 4).toFixed(1) + '" font-size="11" text-anchor="end" fill="#64748b">' + (yv >= 1e6 ? '$' + (yv / 1e6).toFixed(1) + 'M' : '$' + Math.round(yv / 1000) + 'k') + '</text>'; });
+            var step = years > 30 ? 10 : (years > 15 ? 5 : (years > 8 ? 2 : 1));
+            for (var yv2 = 0; yv2 <= years; yv2 += step) svg += '<text x="' + px(yv2 * 12).toFixed(1) + '" y="' + (H - 12) + '" font-size="11" text-anchor="middle" fill="#64748b">' + (yv2 === 0 ? 'Start' : 'Yr ' + yv2) + '</text>';
+            svg += '<path d="' + path(base) + '" fill="none" stroke="#94a3b8" stroke-width="2.5"/>';
+            if (hasExtra) svg += '<path d="' + path(act) + '" fill="none" stroke="#0066cc" stroke-width="2.5"/>';
+            svg += '</svg>';
+            svg += '<p style="font-size:.85rem;color:var(--text-light);margin:.4rem 0 0"><span style="color:#94a3b8;font-weight:700">&#9632;</span> Scheduled balance' + (hasExtra ? ' &nbsp; <span style="color:#0066cc;font-weight:700">&#9632;</span> With your extra payments' : '') + '</p>';
+            document.getElementById('balanceChart').innerHTML = svg;
+
+            // yearly table
+            var yb = '', yr = 0, py_ = 0, pi_ = 0, last = 0;
+            act.rows.forEach(function (r) {
+                var y = Math.ceil(r.m / 12);
+                if (y !== yr && yr !== 0) { yb += '<tr><td>' + yr + '</td><td style="text-align:right">' + money(py_) + '</td><td style="text-align:right">' + money(pi_) + '</td><td style="text-align:right">' + money(last) + '</td></tr>'; py_ = 0; pi_ = 0; }
+                yr = y; py_ += r.principal; pi_ += r.interest; last = r.balance;
+            });
+            if (yr) yb += '<tr><td>' + yr + '</td><td style="text-align:right">' + money(py_) + '</td><td style="text-align:right">' + money(pi_) + '</td><td style="text-align:right">' + money(last) + '</td></tr>';
+            document.getElementById('yearTable').innerHTML = yb;
+
+            // csv
+            var lines = ['Payment,Date,Principal,Interest,Balance'];
+            act.rows.forEach(function (r) { var d = monthDate(c.start, r.m - 1); lines.push(r.m + ',' + (d ? d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') : '') + ',' + r.principal.toFixed(2) + ',' + r.interest.toFixed(2) + ',' + r.balance.toFixed(2)); });
+            lastCsv = lines.join('\n');
+        }
+        document.getElementById('csvBtn').addEventListener('click', function () {
+            if (!lastCsv) return;
+            var blob = new Blob([lastCsv], { type: 'text/csv' });
+            var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'mortgage-schedule.csv';
+            document.body.appendChild(a); a.click(); document.body.removeChild(a);
+            setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+        });
         function calculateMortgage(e) {
             e.preventDefault();
             const homePrice = parseFloat(document.getElementById('homePrice').value);
@@ -919,17 +1137,31 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
             const rate = parseFloat(document.getElementById('rate').value);
             const termSelect = document.getElementById('term').value;
             let term = termSelect === 'custom' ? parseInt(document.getElementById('customTerm').value) : parseInt(termSelect);
-            const taxRate = parseFloat(document.getElementById('taxRate').value);
-            const insurance = parseFloat(document.getElementById('insurance').value);
-            const hoa = parseFloat(document.getElementById('hoa').value);
+            const taxRate = parseFloat(document.getElementById('taxRate').value) || 0;
+            const insurance = parseFloat(document.getElementById('insurance').value) || 0;
+            const hoa = parseFloat(document.getElementById('hoa').value) || 0;
+            const pmiRate = Math.max(0, parseFloat(document.getElementById('pmiRate').value) || 0);
+            const extraM = Math.max(0, parseFloat(document.getElementById('extraMonthly').value) || 0);
+            const extraY = Math.max(0, parseFloat(document.getElementById('extraYearly').value) || 0);
+            const start = document.getElementById('startMonth').value;
             const loanAmount = homePrice - downPayment;
+            const err = document.getElementById('formError');
+            if (!(homePrice > 0) || !(downPayment >= 0) || !(loanAmount > 0) || isNaN(rate) || rate < 0 || !(term > 0)) {
+                err.textContent = 'Check your entries: the price, down payment, rate and term must be valid, and the down payment must be less than the price.';
+                err.style.display = 'block';
+                document.getElementById('result').classList.remove('show');
+                return;
+            }
+            err.style.display = 'none';
             const monthlyRate = rate / 100 / 12;
             const numPayments = term * 12;
             const monthlyPI = monthlyRate === 0 ? loanAmount / numPayments : loanAmount * (monthlyRate * Math.pow(1 + monthlyRate, numPayments)) / (Math.pow(1 + monthlyRate, numPayments) - 1);
             const totalPI = monthlyPI * numPayments;
             const totalInterest = totalPI - loanAmount;
             const monthlyTax = (homePrice * (taxRate / 100)) / 12;
-            const totalMonthly = monthlyPI + monthlyTax + insurance + hoa;
+            const pmiApplies = (downPayment / homePrice) < 0.2 && pmiRate > 0;
+            const monthlyPmi = pmiApplies ? loanAmount * (pmiRate / 100) / 12 : 0;
+            const totalMonthly = monthlyPI + monthlyTax + insurance + hoa + monthlyPmi;
             document.getElementById('loanAmount').textContent = '$' + loanAmount.toLocaleString('en-US', {maximumFractionDigits: 0});
             document.getElementById('monthlyPayment').textContent = '$' + monthlyPI.toLocaleString('en-US', {maximumFractionDigits: 0});
             document.getElementById('totalInterest').textContent = '$' + totalInterest.toLocaleString('en-US', {maximumFractionDigits: 0});
@@ -955,6 +1187,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                 `;
                 table.appendChild(row);
             }
+            renderExtras({ loan: loanAmount, rate: rate, term: term, homePrice: homePrice, downPayment: downPayment, pmiRate: pmiRate, extraM: extraM, extraY: extraY, start: start });
             document.getElementById('result').classList.add('show');
             document.getElementById('result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
@@ -966,4 +1199,14 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
         }
     </script>
 </body>
-</html>
+</html><div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How much do extra mortgage payments save?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>On a $240,000 30-year loan at 7%, an extra $200 a month from the first payment cuts the payoff from 30 years to about 21 years 8 months and saves roughly $108,223 in interest. The same $200 started in year 11 saves about $42,004. The earlier extra money goes to principal, the more interest it avoids. Check that your loan has no prepayment penalty and that your lender applies extra amounts to principal.</p>
+                </div>
+            </div>
+
+            
