@@ -9,7 +9,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Free BMI calculator for adults. Enter your height and weight in kg/cm or lbs/inches to get your BMI, weight category and healthy weight range instantly.">
+    <meta name="description" content="Free BMI calculator for adults: shows your working, healthy weight range, distance to it, NICE adjusted thresholds for Asian and other backgrounds, and waist-to-height ratio.">
     <meta name="author" content="ToolPond">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <meta name="theme-color" content="#0066cc">
@@ -65,7 +65,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
       "@type": "WebPage",
       "name": "Free BMI Calculator",
       "url": "https://toolpond.org/bmi-calculator.html",
-      "dateModified": "2026-09-29",
+      "dateModified": "2026-12-17",
       "description": "Free BMI calculator for adults. Enter your height and weight in kg/cm or lbs/inches to get your BMI, weight category and healthy weight range instantly. WHO categories, runs in your browser.",
       "inLanguage": "en",
       "isPartOf": {
@@ -234,6 +234,38 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
         "@type": "Answer",
         "text": "The healthy range is still 18.5 to 24.9, because there is no separate official range for large frames. A man with a large frame (height divided by wrist circumference below about 9.6) may sit at the top of that range, or slightly above it, without extra body fat. Check that his waist is under half his height, look at his body fat percentage and ask a doctor to interpret the result."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a healthy BMI for Asian, Middle Eastern or African-Caribbean adults?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NICE (UK guideline NG246) lowers the thresholds for adults from South Asian, Chinese, other Asian, Middle Eastern, Black African or African-Caribbean backgrounds. Overweight starts at a BMI of 23 (23 to 27.4) and obesity at 27.5. Choose your background in the calculator to see your result against both the standard and the adjusted thresholds. BMI is a screening number, so ask a doctor which thresholds apply to you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is waist-to-height ratio and how do I work it out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide your waist circumference by your height, using the same unit for both. NICE describes 0.4 to 0.49 as healthy central adiposity, 0.5 to 0.59 as increased, and 0.6 or more as high, for adults with a BMI below 35. A simple rule is to keep your waist under half your height. Enter your waist in the calculator to get your ratio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate BMI for 50 kg and 162 cm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Convert 162 cm to 1.62 m, square it to get 2.6244, then divide 50 by 2.6244. The result is 19.05, which rounds to 19.1. That is in the healthy weight range of 18.5 to 24.9."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is my BMI if I weigh 75 kg?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your height. At 75 kg, 165 cm gives 27.5, 170 cm gives 26.0, 175 cm gives 24.5, 180 cm gives 23.1, 185 cm gives 21.9. Enter your own height and weight in the calculator for an exact result."
+      }
     }
   ]
 }
@@ -350,6 +382,32 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
         
         .quick-answer{background:#fff;border:1px solid var(--border);border-left:4px solid var(--success);border-radius:12px;padding:1.5rem;margin-bottom:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1)}
         .quick-answer p{color:#4b5563;line-height:1.8}
+
+        .bm-card{background:#fff;padding:1.1rem 1.25rem;border-radius:8px;margin:1rem 0;text-align:left}
+        .bm-card .bm-h{color:var(--text-light);font-size:0.9rem;margin-bottom:0.4rem}
+        .bm-card p{margin:0 0 0.5rem;color:#374151;line-height:1.6}
+        .bm-card p:last-child{margin-bottom:0}
+        .bm-big{font-size:1.15rem;font-weight:700;color:var(--dark)}
+        .bm-sub{font-size:0.95rem;color:var(--text-light);margin-top:0.25rem}
+        details.bm-card summary{cursor:pointer;font-weight:600;color:var(--dark)}
+        details.bm-card .bm-work{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.9rem;line-height:1.8;margin-top:0.6rem;overflow-wrap:anywhere}
+        .bm-print{margin-top:0.5rem;padding:0.6rem 1rem;border:2px solid var(--primary);background:#fff;color:var(--primary);border-radius:8px;font-weight:600;cursor:pointer}
+        .bm-err{color:#b91c1c;font-weight:600;margin-top:0.75rem}
+        .bm-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--border);border-radius:8px;margin:1rem 0}
+        table.bm-chart{border-collapse:collapse;font-size:0.8rem;min-width:100%;text-align:center}
+        table.bm-chart th,table.bm-chart td{padding:0.4rem 0.45rem;border:1px solid #fff;white-space:nowrap}
+        table.bm-chart thead th{background:var(--light);color:var(--dark);position:sticky;top:0}
+        table.bm-chart tbody th{background:var(--light);color:var(--dark);text-align:left;position:sticky;left:0;z-index:1}
+        table.bm-chart td.cu{background:#dbeafe;color:#1e3a8a}
+        table.bm-chart td.cn{background:#d1fae5;color:#065f46}
+        table.bm-chart td.co{background:#fef3c7;color:#92400e}
+        table.bm-chart td.cb{background:#fee2e2;color:#991b1b}
+        table.bm-chart td.me{outline:3px solid #111827;outline-offset:-3px;font-weight:800}
+        .bm-legend{display:flex;flex-wrap:wrap;gap:0.5rem 1rem;font-size:0.85rem;color:#4b5563;margin:0.5rem 0 1rem}
+        .bm-legend span::before{content:"";display:inline-block;width:0.9rem;height:0.9rem;border-radius:3px;margin-right:0.35rem;vertical-align:-2px}
+        .bm-legend .lu::before{background:#dbeafe}.bm-legend .ln::before{background:#d1fae5}.bm-legend .lo::before{background:#fef3c7}.bm-legend .lb::before{background:#fee2e2}
+        @media print{.bm-print,.unit-toggle,form{display:none}}
+        @media (max-width:768px){.bm-card{padding:1rem}}
         .content-card{background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem;border:1px solid var(--border)}
         .content-card h2{color:var(--dark);margin-bottom:1rem;font-size:1.5rem}
         .content-card p{color:#4b5563;margin-bottom:1rem;line-height:1.8}
@@ -412,7 +470,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
  "@context": "https://schema.org",
  "@type": "WebPage",
  "url": "https://toolpond.org/bmi-calculator.html",
- "dateModified": "2026-10-08",
+ "dateModified": "2026-12-17",
  "speakable": {
   "@type": "SpeakableSpecification",
   "cssSelector": [
@@ -533,6 +591,25 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                         </select>
                     </div>
 
+                    <div class="form-group">
+                        <label class="form-label" for="waist">Waist (Optional)</label>
+                        <div style="display:flex;gap:0.5rem;align-items:center">
+                            <input type="number" id="waist" class="form-input" placeholder="85" min="0" step="any">
+                            <span id="waistUnit" style="font-weight:600;color:var(--text-light)">cm</span>
+                        </div>
+                        <p class="field-note">Adds your waist-to-height ratio, a second check that BMI cannot give. It does not change your BMI.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="bg">Family background (Optional)</label>
+                        <select id="bg" class="form-input" style="padding:0.75rem">
+                            <option value="std">Not specified: standard categories</option>
+                            <option value="adj">South Asian, Chinese, other Asian, Middle Eastern, Black African or African-Caribbean</option>
+                        </select>
+                        <p class="field-note">NICE (UK) uses lower overweight and obesity thresholds for these backgrounds. Choosing one shows them beside the standard result.</p>
+                    </div>
+
+                    <p class="bm-err" id="bmiError" role="alert" hidden></p>
                     <button type="submit" class="btn">Calculate BMI</button>
                 </form>
 
@@ -542,6 +619,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                         <p style="color:var(--text-light);font-size:0.9rem;text-transform:uppercase;margin-bottom:0.5rem">Your BMI</p>
                         <div class="bmi-value" id="bmiValue">--</div>
                         <div class="bmi-category" id="bmiCategory">--</div>
+                        <div class="bm-sub" id="bmiClass"></div>
                     </div>
 
                     <div class="scale" role="img" aria-label="BMI scale from underweight to obese with your result marked">
@@ -563,6 +641,31 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                         <p style="color:var(--text-light);font-size:0.9rem;margin-bottom:0.5rem">Healthy Weight Range for Your Height</p>
                         <p style="font-size:1.2rem;font-weight:700;color:var(--dark)" id="idealWeight">-- kg</p>
                     </div>
+
+                    <div class="bm-card" id="gapBox">
+                        <p class="bm-h">Distance from the healthy range</p>
+                        <p class="bm-big" id="gapText">--</p>
+                        <p class="bm-sub" id="gapNote"></p>
+                    </div>
+
+                    <div class="bm-card" id="adjBox" hidden>
+                        <p class="bm-h">With NICE's adjusted thresholds for your background</p>
+                        <p class="bm-big" id="adjText">--</p>
+                        <p class="bm-sub" id="adjNote"></p>
+                    </div>
+
+                    <div class="bm-card" id="whtrBox" hidden>
+                        <p class="bm-h">Waist-to-height ratio</p>
+                        <p class="bm-big" id="whtrText">--</p>
+                        <p class="bm-sub" id="whtrNote"></p>
+                    </div>
+
+                    <details class="bm-card" id="workBox">
+                        <summary>Show your working</summary>
+                        <div class="bm-work" id="workText"></div>
+                    </details>
+
+                    <button type="button" class="bm-print" onclick="window.print()">Print or save this result</button>
 
                     <div class="bmi-range">
                         <div class="range-item" style="color:#3b82f6"><span class="range-label">Underweight</span><span class="range-value">BMI &lt; 18.5</span></div>
@@ -620,7 +723,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
             </div>
             <div class="step">
                 <span class="step-number">4</span>
-                <div class="step-text"><strong>Optional Details:</strong> Age and sex are optional and do not change the BMI result.</div>
+                <div class="step-text"><strong>Optional Details:</strong> Age and sex are optional and do not change the BMI result. Add your waist to see your waist-to-height ratio, and choose a family background to see NICE's adjusted thresholds.</div>
             </div>
             <div class="step">
                 <span class="step-number">5</span>
@@ -662,7 +765,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                     </tbody>
                 </table>
             </div>
-            <p>Some health bodies use lower cut-offs for people of Asian descent, because health risks can rise at a lower BMI. Ask your doctor which thresholds apply to you.</p>
+            <p>NICE, the UK guideline body, uses lower cut-offs for adults from South Asian, Chinese, other Asian, Middle Eastern, Black African and African-Caribbean backgrounds. See <a href="#adjusted-thresholds">the adjusted thresholds below</a>, or pick your background in the calculator.</p>
         </div>
 
         <!-- Healthy weight by height -->
@@ -685,6 +788,109 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                     </tbody>
                 </table>
             </div>
+        </div>
+
+
+        <!-- BMI chart (computed) -->
+        <div class="content-card" id="bmi-chart">
+            <h2>BMI Chart: Find Your Category by Height and Weight</h2>
+            <p>Each cell is the BMI for that height (rows) and weight in kilograms (columns). After you press Calculate, the cell closest to your result is outlined. Colours show the standard adult categories, and every cell also prints its number, so you can read the chart without relying on colour.</p>
+            <div class="bm-legend"><span class="lu">Underweight (below 18.5)</span><span class="ln">Healthy (18.5 to 24.9)</span><span class="lo">Overweight (25 to 29.9)</span><span class="lb">Obesity (30 or higher)</span></div>
+            <div class="bm-wrap"><table class="bm-chart" id="bmiChartTable"><caption style="position:absolute;left:-9999px">BMI by height and weight</caption><thead><tr><th scope="col">Height \ kg</th><th scope="col">45</th><th scope="col">50</th><th scope="col">55</th><th scope="col">60</th><th scope="col">65</th><th scope="col">70</th><th scope="col">75</th><th scope="col">80</th><th scope="col">85</th><th scope="col">90</th><th scope="col">95</th><th scope="col">100</th><th scope="col">105</th><th scope="col">110</th><th scope="col">115</th><th scope="col">120</th></tr></thead><tbody>
+<tr><th scope="row">150 cm (4'11")</th><td class="cn" data-h="150" data-w="45">20.0</td><td class="cn" data-h="150" data-w="50">22.2</td><td class="cn" data-h="150" data-w="55">24.4</td><td class="co" data-h="150" data-w="60">26.7</td><td class="co" data-h="150" data-w="65">28.9</td><td class="cb" data-h="150" data-w="70">31.1</td><td class="cb" data-h="150" data-w="75">33.3</td><td class="cb" data-h="150" data-w="80">35.6</td><td class="cb" data-h="150" data-w="85">37.8</td><td class="cb" data-h="150" data-w="90">40.0</td><td class="cb" data-h="150" data-w="95">42.2</td><td class="cb" data-h="150" data-w="100">44.4</td><td class="cb" data-h="150" data-w="105">46.7</td><td class="cb" data-h="150" data-w="110">48.9</td><td class="cb" data-h="150" data-w="115">51.1</td><td class="cb" data-h="150" data-w="120">53.3</td></tr>
+<tr><th scope="row">155 cm (5'1")</th><td class="cn" data-h="155" data-w="45">18.7</td><td class="cn" data-h="155" data-w="50">20.8</td><td class="cn" data-h="155" data-w="55">22.9</td><td class="co" data-h="155" data-w="60">25.0</td><td class="co" data-h="155" data-w="65">27.1</td><td class="co" data-h="155" data-w="70">29.1</td><td class="cb" data-h="155" data-w="75">31.2</td><td class="cb" data-h="155" data-w="80">33.3</td><td class="cb" data-h="155" data-w="85">35.4</td><td class="cb" data-h="155" data-w="90">37.5</td><td class="cb" data-h="155" data-w="95">39.5</td><td class="cb" data-h="155" data-w="100">41.6</td><td class="cb" data-h="155" data-w="105">43.7</td><td class="cb" data-h="155" data-w="110">45.8</td><td class="cb" data-h="155" data-w="115">47.9</td><td class="cb" data-h="155" data-w="120">49.9</td></tr>
+<tr><th scope="row">160 cm (5'3")</th><td class="cu" data-h="160" data-w="45">17.6</td><td class="cn" data-h="160" data-w="50">19.5</td><td class="cn" data-h="160" data-w="55">21.5</td><td class="cn" data-h="160" data-w="60">23.4</td><td class="co" data-h="160" data-w="65">25.4</td><td class="co" data-h="160" data-w="70">27.3</td><td class="co" data-h="160" data-w="75">29.3</td><td class="cb" data-h="160" data-w="80">31.2</td><td class="cb" data-h="160" data-w="85">33.2</td><td class="cb" data-h="160" data-w="90">35.2</td><td class="cb" data-h="160" data-w="95">37.1</td><td class="cb" data-h="160" data-w="100">39.1</td><td class="cb" data-h="160" data-w="105">41.0</td><td class="cb" data-h="160" data-w="110">43.0</td><td class="cb" data-h="160" data-w="115">44.9</td><td class="cb" data-h="160" data-w="120">46.9</td></tr>
+<tr><th scope="row">165 cm (5'5")</th><td class="cu" data-h="165" data-w="45">16.5</td><td class="cu" data-h="165" data-w="50">18.4</td><td class="cn" data-h="165" data-w="55">20.2</td><td class="cn" data-h="165" data-w="60">22.0</td><td class="cn" data-h="165" data-w="65">23.9</td><td class="co" data-h="165" data-w="70">25.7</td><td class="co" data-h="165" data-w="75">27.5</td><td class="co" data-h="165" data-w="80">29.4</td><td class="cb" data-h="165" data-w="85">31.2</td><td class="cb" data-h="165" data-w="90">33.1</td><td class="cb" data-h="165" data-w="95">34.9</td><td class="cb" data-h="165" data-w="100">36.7</td><td class="cb" data-h="165" data-w="105">38.6</td><td class="cb" data-h="165" data-w="110">40.4</td><td class="cb" data-h="165" data-w="115">42.2</td><td class="cb" data-h="165" data-w="120">44.1</td></tr>
+<tr><th scope="row">170 cm (5'7")</th><td class="cu" data-h="170" data-w="45">15.6</td><td class="cu" data-h="170" data-w="50">17.3</td><td class="cn" data-h="170" data-w="55">19.0</td><td class="cn" data-h="170" data-w="60">20.8</td><td class="cn" data-h="170" data-w="65">22.5</td><td class="cn" data-h="170" data-w="70">24.2</td><td class="co" data-h="170" data-w="75">26.0</td><td class="co" data-h="170" data-w="80">27.7</td><td class="co" data-h="170" data-w="85">29.4</td><td class="cb" data-h="170" data-w="90">31.1</td><td class="cb" data-h="170" data-w="95">32.9</td><td class="cb" data-h="170" data-w="100">34.6</td><td class="cb" data-h="170" data-w="105">36.3</td><td class="cb" data-h="170" data-w="110">38.1</td><td class="cb" data-h="170" data-w="115">39.8</td><td class="cb" data-h="170" data-w="120">41.5</td></tr>
+<tr><th scope="row">175 cm (5'9")</th><td class="cu" data-h="175" data-w="45">14.7</td><td class="cu" data-h="175" data-w="50">16.3</td><td class="cu" data-h="175" data-w="55">18.0</td><td class="cn" data-h="175" data-w="60">19.6</td><td class="cn" data-h="175" data-w="65">21.2</td><td class="cn" data-h="175" data-w="70">22.9</td><td class="cn" data-h="175" data-w="75">24.5</td><td class="co" data-h="175" data-w="80">26.1</td><td class="co" data-h="175" data-w="85">27.8</td><td class="co" data-h="175" data-w="90">29.4</td><td class="cb" data-h="175" data-w="95">31.0</td><td class="cb" data-h="175" data-w="100">32.7</td><td class="cb" data-h="175" data-w="105">34.3</td><td class="cb" data-h="175" data-w="110">35.9</td><td class="cb" data-h="175" data-w="115">37.6</td><td class="cb" data-h="175" data-w="120">39.2</td></tr>
+<tr><th scope="row">180 cm (5'11")</th><td class="cu" data-h="180" data-w="45">13.9</td><td class="cu" data-h="180" data-w="50">15.4</td><td class="cu" data-h="180" data-w="55">17.0</td><td class="cn" data-h="180" data-w="60">18.5</td><td class="cn" data-h="180" data-w="65">20.1</td><td class="cn" data-h="180" data-w="70">21.6</td><td class="cn" data-h="180" data-w="75">23.1</td><td class="cn" data-h="180" data-w="80">24.7</td><td class="co" data-h="180" data-w="85">26.2</td><td class="co" data-h="180" data-w="90">27.8</td><td class="co" data-h="180" data-w="95">29.3</td><td class="cb" data-h="180" data-w="100">30.9</td><td class="cb" data-h="180" data-w="105">32.4</td><td class="cb" data-h="180" data-w="110">34.0</td><td class="cb" data-h="180" data-w="115">35.5</td><td class="cb" data-h="180" data-w="120">37.0</td></tr>
+<tr><th scope="row">185 cm (6'1")</th><td class="cu" data-h="185" data-w="45">13.1</td><td class="cu" data-h="185" data-w="50">14.6</td><td class="cu" data-h="185" data-w="55">16.1</td><td class="cu" data-h="185" data-w="60">17.5</td><td class="cn" data-h="185" data-w="65">19.0</td><td class="cn" data-h="185" data-w="70">20.5</td><td class="cn" data-h="185" data-w="75">21.9</td><td class="cn" data-h="185" data-w="80">23.4</td><td class="cn" data-h="185" data-w="85">24.8</td><td class="co" data-h="185" data-w="90">26.3</td><td class="co" data-h="185" data-w="95">27.8</td><td class="co" data-h="185" data-w="100">29.2</td><td class="cb" data-h="185" data-w="105">30.7</td><td class="cb" data-h="185" data-w="110">32.1</td><td class="cb" data-h="185" data-w="115">33.6</td><td class="cb" data-h="185" data-w="120">35.1</td></tr>
+<tr><th scope="row">190 cm (6'3")</th><td class="cu" data-h="190" data-w="45">12.5</td><td class="cu" data-h="190" data-w="50">13.9</td><td class="cu" data-h="190" data-w="55">15.2</td><td class="cu" data-h="190" data-w="60">16.6</td><td class="cu" data-h="190" data-w="65">18.0</td><td class="cn" data-h="190" data-w="70">19.4</td><td class="cn" data-h="190" data-w="75">20.8</td><td class="cn" data-h="190" data-w="80">22.2</td><td class="cn" data-h="190" data-w="85">23.5</td><td class="cn" data-h="190" data-w="90">24.9</td><td class="co" data-h="190" data-w="95">26.3</td><td class="co" data-h="190" data-w="100">27.7</td><td class="co" data-h="190" data-w="105">29.1</td><td class="cb" data-h="190" data-w="110">30.5</td><td class="cb" data-h="190" data-w="115">31.9</td><td class="cb" data-h="190" data-w="120">33.2</td></tr>
+</tbody></table></div>
+            <p>Every value was calculated with the formula above (weight in kg divided by height in metres squared) and rounded to one decimal place. Weights between the columns fall between the numbers shown, so use the calculator for an exact result. The chart is for adults aged 20 and over.</p>
+        </div>
+
+        <!-- Adjusted thresholds -->
+        <div class="content-card" id="adjusted-thresholds">
+            <h2>BMI for Asian, Middle Eastern and African-Caribbean Adults: Adjusted Thresholds</h2>
+            <p>NICE's guideline on assessing overweight and obesity (NG246) lowers the BMI thresholds for adults from South Asian, Chinese, other Asian, Middle Eastern, Black African or African-Caribbean family backgrounds. Many calculators show only the standard WHO ranges, so people in these groups can read a result as healthy when NICE would call it overweight.</p>
+            <div class="bm-wrap"><table class="data-table">
+                <thead><tr><th>Category</th><th>Standard BMI</th><th>NICE adjusted BMI</th></tr></thead>
+                <tbody>
+                <tr><td>Healthy weight</td><td>18.5 to 24.9</td><td>18.5 to 22.9</td></tr>
+                <tr><td>Overweight</td><td>25 to 29.9</td><td>23 to 27.4</td></tr>
+                <tr><td>Obesity</td><td>30 or higher</td><td>27.5 or higher</td></tr>
+                </tbody>
+            </table></div>
+            <p>NICE also lowers the thresholds for obesity classes 2 and 3 by 2.5. The adjusted healthy range above uses the standard 18.5 lower limit, because the NICE page I read gives only the upper thresholds. The usual reason for lower cut-offs is that weight-related conditions such as type 2 diabetes tend to appear at a lower BMI in these groups. See the NICE guideline for its own reasoning.</p>
+            <h3 style="color:var(--dark);margin:1.25rem 0 0.5rem">What that means in kilograms</h3>
+            <p>The heaviest weight that is still in the healthy range, at standard and adjusted limits:</p>
+            <div class="bm-wrap"><table class="data-table">
+                <thead><tr><th>Height</th><th>Standard (BMI 24.9)</th><th>Adjusted (BMI 22.9)</th></tr></thead>
+                <tbody>
+<tr><td>150 cm (4'11")</td><td>56.0 kg</td><td>51.5 kg</td></tr>
+<tr><td>155 cm (5'1")</td><td>59.8 kg</td><td>55.0 kg</td></tr>
+<tr><td>160 cm (5'3")</td><td>63.7 kg</td><td>58.6 kg</td></tr>
+<tr><td>165 cm (5'5")</td><td>67.8 kg</td><td>62.3 kg</td></tr>
+<tr><td>170 cm (5'7")</td><td>72.0 kg</td><td>66.2 kg</td></tr>
+<tr><td>175 cm (5'9")</td><td>76.3 kg</td><td>70.1 kg</td></tr>
+<tr><td>180 cm (5'11")</td><td>80.7 kg</td><td>74.2 kg</td></tr>
+                </tbody>
+            </table></div>
+            <p>Choose your background in the calculator to see your own result against both sets of thresholds. BMI is still a screening number, so a doctor can tell you which one applies to you.</p>
+        </div>
+
+        <!-- Waist-to-height ratio -->
+        <div class="content-card" id="waist-to-height">
+            <h2>Waist-to-Height Ratio: What BMI Cannot Show</h2>
+            <p>BMI uses only height and weight, so it cannot show where fat is carried. Two people with the same BMI can have different waists. Waist-to-height ratio (WHtR) adds that missing piece:</p>
+            <div class="formula">WHtR = waist circumference &divide; height (both in the same unit)</div>
+            <p>NICE gives these bands for adults with a BMI below 35 (the same bands apply to children and young people aged 5 and over):</p>
+            <div class="bm-wrap"><table class="data-table">
+                <thead><tr><th>WHtR</th><th>NICE description</th></tr></thead>
+                <tbody>
+                <tr><td>0.4 to 0.49</td><td>Healthy central adiposity, no increased health risks</td></tr>
+                <tr><td>0.5 to 0.59</td><td>Increased central adiposity, increased health risks</td></tr>
+                <tr><td>0.6 or more</td><td>High central adiposity, further increased health risks</td></tr>
+                </tbody>
+            </table></div>
+            <p>NICE's practical advice is to keep your waist under half your height. The bands apply to both sexes and all ethnicities, including people with high muscle mass.</p>
+            <h3 style="color:var(--dark);margin:1.25rem 0 0.5rem">Your waist limits by height</h3>
+            <div class="bm-wrap"><table class="data-table">
+                <thead><tr><th>Height</th><th>Waist at half your height (0.5)</th><th>Waist at 0.6 of your height</th></tr></thead>
+                <tbody>
+<tr><td>150 cm (4'11")</td><td>75.0 cm (29.5 in)</td><td>90.0 cm (35.4 in)</td></tr>
+<tr><td>155 cm (5'1")</td><td>77.5 cm (30.5 in)</td><td>93.0 cm (36.6 in)</td></tr>
+<tr><td>160 cm (5'3")</td><td>80.0 cm (31.5 in)</td><td>96.0 cm (37.8 in)</td></tr>
+<tr><td>165 cm (5'5")</td><td>82.5 cm (32.5 in)</td><td>99.0 cm (39.0 in)</td></tr>
+<tr><td>170 cm (5'7")</td><td>85.0 cm (33.5 in)</td><td>102.0 cm (40.2 in)</td></tr>
+<tr><td>175 cm (5'9")</td><td>87.5 cm (34.4 in)</td><td>105.0 cm (41.3 in)</td></tr>
+<tr><td>180 cm (5'11")</td><td>90.0 cm (35.4 in)</td><td>108.0 cm (42.5 in)</td></tr>
+<tr><td>185 cm (6'1")</td><td>92.5 cm (36.4 in)</td><td>111.0 cm (43.7 in)</td></tr>
+<tr><td>190 cm (6'3")</td><td>95.0 cm (37.4 in)</td><td>114.0 cm (44.9 in)</td></tr>
+                </tbody>
+            </table></div>
+            <p>Enter your waist in the calculator above to get your own ratio. Measure the same way each time, and ask a health professional if your ratio is in the higher bands.</p>
+        </div>
+
+        <!-- Men and worked examples -->
+        <div class="content-card" id="bmi-men-examples">
+            <h2>BMI Calculator for Men, and Two Worked Examples</h2>
+            <p>The BMI formula and the adult categories are the same for men and women, and they do not change with age after 20. What changes the meaning of the number is muscle mass, age and where fat is carried. That is why this page also offers a waist measurement, which can show a risk that a normal BMI hides.</p>
+            <h3 style="color:var(--dark);margin:1.25rem 0 0.5rem">Example 1: a man who weighs 75 kg</h3>
+            <p>His BMI depends on his height. Here is 75 kg at five heights:</p>
+            <div class="bm-wrap"><table class="data-table">
+                <thead><tr><th>Height</th><th>BMI at 75 kg</th><th>Standard category</th></tr></thead>
+                <tbody>
+                <tr><td>165 cm (5'5")</td><td>27.5</td><td>Overweight</td></tr>
+                <tr><td>170 cm (5'7")</td><td>26.0</td><td>Overweight</td></tr>
+                <tr><td>175 cm (5'9")</td><td>24.5</td><td>Healthy weight</td></tr>
+                <tr><td>180 cm (5'11")</td><td>23.1</td><td>Healthy weight</td></tr>
+                <tr><td>185 cm (6'1")</td><td>21.9</td><td>Healthy weight</td></tr>
+                </tbody>
+            </table></div>
+            <h3 style="color:var(--dark);margin:1.25rem 0 0.5rem">Example 2: 50 kg and 162 cm</h3>
+            <p>Convert the height to metres (1.62), square it (1.62 &times; 1.62 = 2.6244), then divide: 50 &divide; 2.6244 = 19.05, which rounds to <strong>19.1</strong>. That is in the healthy range of 18.5 to 24.9. The calculator shows these steps for your own numbers under "Show your working".</p>
         </div>
 
         <!-- Body frame size -->
@@ -847,6 +1053,46 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                     <p>The healthy range is still 18.5 to 24.9, because there is no separate official range for large frames. A man with a large frame (height divided by wrist circumference below about 9.6) may sit at the top of that range, or slightly above it, without extra body fat. Check that his waist is under half his height, look at his body fat percentage and ask a doctor to interpret the result.</p>
                 </div>
             </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What is a healthy BMI for Asian, Middle Eastern or African-Caribbean adults?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>NICE (UK guideline NG246) lowers the thresholds for adults from South Asian, Chinese, other Asian, Middle Eastern, Black African or African-Caribbean backgrounds. Overweight starts at a BMI of 23 (23 to 27.4) and obesity at 27.5. Choose your background in the calculator to see your result against both the standard and the adjusted thresholds. BMI is a screening number, so ask a doctor which thresholds apply to you.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What is waist-to-height ratio and how do I work it out?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Divide your waist circumference by your height, using the same unit for both. NICE describes 0.4 to 0.49 as healthy central adiposity, 0.5 to 0.59 as increased, and 0.6 or more as high, for adults with a BMI below 35. A simple rule is to keep your waist under half your height. Enter your waist in the calculator to get your ratio.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How do I calculate BMI for 50 kg and 162 cm?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Convert 162 cm to 1.62 m, square it to get 2.6244, then divide 50 by 2.6244. The result is 19.05, which rounds to 19.1. That is in the healthy weight range of 18.5 to 24.9.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What is my BMI if I weigh 75 kg?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>It depends on your height. At 75 kg, 165 cm gives 27.5, 170 cm gives 26.0, 175 cm gives 24.5, 180 cm gives 23.1, 185 cm gives 21.9. Enter your own height and weight in the calculator for an exact result.</p>
+                </div>
+            </div>
         </div>
 
         <!-- Related Tools -->
@@ -866,8 +1112,9 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
 
     <section class="tp-note" id="sources-verification" aria-label="Sources and verification"><h2>Sources &amp; verification</h2><p><strong>Formula and categories.</strong> BMI = weight (kg) ÷ height (m)². For adults 20 and older the categories are: underweight below 18.5, healthy weight 18.5 to under 25, overweight 25 to under 30, and obesity 30 or higher (Class 1: 30 to under 35, Class 2: 35 to under 40, Class 3: 40 or higher). Source: <a href="https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html" rel="noopener">CDC: Adult BMI Categories</a>.</p>
 <p><strong>Worked example.</strong> 70 kg and 175 cm: 70 ÷ (1.75 × 1.75) = <strong>22.9</strong>, in the healthy weight range. Entering these values in this tool gives the same result.</p>
-<p><strong>Limits.</strong> The CDC describes BMI as a screening measure and one possible health indicator that should be considered with other factors, not a substitute for professional medical advice. The categories do not apply to children and teens (ages 2 to 19). This tool was built by <a href="/shahid-abbas.html">Shahid Abbas</a>, a developer, not a medical professional.</p><p><small>Formula, figures and worked example last checked: November 17, 2026, by running this tool with the example inputs. Found a mistake? <a href="/contact.html">Contact us</a>.</small></p></section>
-    <aside class="tp-note" aria-label="Method and limits"><h2>Method and limits</h2><p>Calculates BMI as weight in kilograms divided by height in metres squared and uses the adult categories published by the World Health Organization. BMI does not measure body fat or health. It can be misleading for athletes, older adults, children and during pregnancy.</p><p>This tool gives general information and is not medical advice. See our <a href="/methodology.html">methodology</a> and <a href="/disclaimer.html">disclaimer</a>. Last reviewed October 2026.</p></aside><aside class="tp-note tp-related" aria-label="Related tools"><h2>Related tools</h2><ul style="margin:.4rem 0 .2rem 1.2rem;padding:0"><li><a href="/nutrition-calculator.html">Nutrition Calculator</a>: log foods to see calories, protein, carbs, fat and fiber for the day.</li><li><a href="/stride-calculator.html">Stride Length Calculator</a>: work out your step length from your height and see steps per mile.</li></ul></aside><div class="tp-share" role="group" aria-label="Share this page"><strong>Share this page</strong><div class="tp-share-row"><a class="tp-sb tp-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html&amp;text=Free%20BMI%20Calculator%20-%20Body%20Mass%20Index%20for%20Adults" target="_blank" rel="noopener noreferrer">X</a><a class="tp-sb tp-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html" target="_blank" rel="noopener noreferrer">Facebook</a><a class="tp-sb tp-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="tp-sb tp-wa" href="https://api.whatsapp.com/send?text=Free%20BMI%20Calculator%20-%20Body%20Mass%20Index%20for%20Adults%20https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="tp-sb tp-tg" href="https://t.me/share/url?url=https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html&amp;text=Free%20BMI%20Calculator%20-%20Body%20Mass%20Index%20for%20Adults" target="_blank" rel="noopener noreferrer">Telegram</a><button class="tp-sb tp-cp" type="button" data-url="https://toolpond.org/bmi-calculator.html" onclick="var b=this,s=b.parentNode.nextElementSibling,u=b.getAttribute('data-url');function ok(){s.textContent='Link copied'};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(ok,function(){s.textContent=u})}else{var a=document.createElement('textarea');a.value=u;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){s.textContent=u}document.body.removeChild(a)}">Copy link</button></div><small role="status" aria-live="polite"></small></div><footer class="tp-ftr"><div class="tp-ftr-in"><div class="tp-ftr-grid"><div><h4>ToolPond</h4><p>Free online calculators, converters, games and tools that run in your browser. Created and maintained by Shahid Abbas.</p></div><div><h4>Explore</h4><ul><li><a href="/index.html#calculators">Calculators</a></li><li><a href="/games.html">Games</a></li><li><a href="/blog.html">Guides</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div><div><h4>About</h4><ul><li><a href="/about.html">About ToolPond</a></li><li><a href="/methodology.html">How we build and review tools</a></li><li><a href="/contact.html">Contact and corrections</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div></div><div class="tp-ftr-bot">&copy; 2026 ToolPond. Results are estimates for information only and are not professional advice.</div></div></footer>
+<p><strong>Adjusted thresholds and waist-to-height ratio.</strong> The lower overweight (23) and obesity (27.5) thresholds for South Asian, Chinese, other Asian, Middle Eastern, Black African and African-Caribbean adults, and the waist-to-height bands (0.4 to 0.49, 0.5 to 0.59, 0.6 and above), come from <a href="https://www.nice.org.uk/guidance/NG246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity" target="_blank" rel="noopener">NICE guideline NG246</a>. I read the guideline in December 2026. Check the NICE page for its current wording. The waist-to-height bands are applied to adults with a BMI below 35, as NICE does.</p>
+<p><strong>Limits.</strong> The CDC describes BMI as a screening measure and one possible health indicator that should be considered with other factors, not a substitute for professional medical advice. The categories do not apply to children and teens (ages 2 to 19). This tool was built by <a href="/shahid-abbas.html">Shahid Abbas</a>, a developer, not a medical professional.</p><p><small>Formula, figures and worked examples last checked: December 17, 2026, by running this tool with the example inputs and comparing the chart and tables against an independent calculation. Found a mistake? <a href="/contact.html">Contact us</a>.</small></p></section>
+    <aside class="tp-note" aria-label="Method and limits"><h2>Method and limits</h2><p>Calculates BMI as weight in kilograms divided by height in metres squared and uses the adult categories published by the World Health Organization. BMI does not measure body fat or health. It can be misleading for athletes, older adults, children and during pregnancy.</p><p>This tool gives general information and is not medical advice. See our <a href="/methodology.html">methodology</a> and <a href="/disclaimer.html">disclaimer</a>. Last reviewed December 2026.</p></aside><aside class="tp-note tp-related" aria-label="Related tools"><h2>Related tools</h2><ul style="margin:.4rem 0 .2rem 1.2rem;padding:0"><li><a href="/nutrition-calculator.html">Nutrition Calculator</a>: log foods to see calories, protein, carbs, fat and fiber for the day.</li><li><a href="/stride-calculator.html">Stride Length Calculator</a>: work out your step length from your height and see steps per mile.</li></ul></aside><div class="tp-share" role="group" aria-label="Share this page"><strong>Share this page</strong><div class="tp-share-row"><a class="tp-sb tp-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html&amp;text=Free%20BMI%20Calculator%20-%20Body%20Mass%20Index%20for%20Adults" target="_blank" rel="noopener noreferrer">X</a><a class="tp-sb tp-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html" target="_blank" rel="noopener noreferrer">Facebook</a><a class="tp-sb tp-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="tp-sb tp-wa" href="https://api.whatsapp.com/send?text=Free%20BMI%20Calculator%20-%20Body%20Mass%20Index%20for%20Adults%20https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="tp-sb tp-tg" href="https://t.me/share/url?url=https%3A%2F%2Ftoolpond.org%2Fbmi-calculator.html&amp;text=Free%20BMI%20Calculator%20-%20Body%20Mass%20Index%20for%20Adults" target="_blank" rel="noopener noreferrer">Telegram</a><button class="tp-sb tp-cp" type="button" data-url="https://toolpond.org/bmi-calculator.html" onclick="var b=this,s=b.parentNode.nextElementSibling,u=b.getAttribute('data-url');function ok(){s.textContent='Link copied'};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(ok,function(){s.textContent=u})}else{var a=document.createElement('textarea');a.value=u;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){s.textContent=u}document.body.removeChild(a)}">Copy link</button></div><small role="status" aria-live="polite"></small></div><footer class="tp-ftr"><div class="tp-ftr-in"><div class="tp-ftr-grid"><div><h4>ToolPond</h4><p>Free online calculators, converters, games and tools that run in your browser. Created and maintained by Shahid Abbas.</p></div><div><h4>Explore</h4><ul><li><a href="/index.html#calculators">Calculators</a></li><li><a href="/games.html">Games</a></li><li><a href="/blog.html">Guides</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div><div><h4>About</h4><ul><li><a href="/about.html">About ToolPond</a></li><li><a href="/methodology.html">How we build and review tools</a></li><li><a href="/contact.html">Contact and corrections</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div></div><div class="tp-ftr-bot">&copy; 2026 ToolPond. Results are estimates for information only and are not professional advice.</div></div></footer>
 
     <script>
         let currentUnit = 'metric';
@@ -880,63 +1127,135 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
             if (unit === 'metric') {
                 document.getElementById('heightUnit').textContent = 'cm';
                 document.getElementById('weightUnit').textContent = 'kg';
+                document.getElementById('waistUnit').textContent = 'cm';
             } else {
                 document.getElementById('heightUnit').textContent = 'in';
                 document.getElementById('weightUnit').textContent = 'lbs';
+                document.getElementById('waistUnit').textContent = 'in';
             }
             document.getElementById('height').placeholder = unit === 'metric' ? '170' : '67';
             document.getElementById('weight').placeholder = unit === 'metric' ? '70' : '154';
+            document.getElementById('waist').placeholder = unit === 'metric' ? '85' : '33';
+        }
+
+        function trim(n, d) { return String(+n.toFixed(d)); }
+
+        function showError(msg) {
+            const el = document.getElementById('bmiError');
+            el.textContent = msg; el.hidden = false;
+            document.getElementById('result').classList.remove('show');
+        }
+
+        function classify(b) {
+            if (b < 18.5) return { label: 'Underweight', cls: 'underweight', detail: '' };
+            if (b < 25) return { label: 'Normal Weight', cls: 'normal', detail: '' };
+            if (b < 30) return { label: 'Overweight', cls: 'overweight', detail: '' };
+            if (b < 35) return { label: 'Obese', cls: 'obese', detail: 'Class 1 obesity (BMI 30 to 34.9)' };
+            if (b < 40) return { label: 'Obese', cls: 'obese', detail: 'Class 2 obesity (BMI 35 to 39.9)' };
+            return { label: 'Obese', cls: 'obese', detail: 'Class 3 obesity (BMI 40 or higher)' };
+        }
+
+        function highlightChart(hCm, wKg) {
+            document.querySelectorAll('#bmiChartTable td.me').forEach(td => td.classList.remove('me'));
+            if (hCm < 147.5 || hCm >= 192.5 || wKg < 42.5 || wKg >= 122.5) return;
+            const h = Math.round(hCm / 5) * 5, w = Math.round(wKg / 5) * 5;
+            const td = document.querySelector('#bmiChartTable td[data-h="' + h + '"][data-w="' + w + '"]');
+            if (td) td.classList.add('me');
         }
 
         function calculateBMI(e) {
             e.preventDefault();
-            
-            let height = parseFloat(document.getElementById('height').value);
-            let weight = parseFloat(document.getElementById('weight').value);
-            
-            if (!height || !weight) return;
-            
-            let bmi;
-            if (currentUnit === 'metric') {
-                bmi = weight / ((height / 100) ** 2);
-            } else {
-                bmi = (weight / (height ** 2)) * 703;
+            const metric = currentUnit === 'metric';
+            const err = document.getElementById('bmiError');
+            err.hidden = true;
+
+            const height = parseFloat(document.getElementById('height').value);
+            const weight = parseFloat(document.getElementById('weight').value);
+            if (!(height > 0) || !(weight > 0)) { showError('Please enter a height and a weight above zero.'); return; }
+            if (metric ? (height < 90 || height > 250) : (height < 36 || height > 98)) {
+                showError('Please check the height. This calculator expects ' + (metric ? '90 to 250 cm.' : '36 to 98 inches.')); return;
             }
-            
-            bmi = bmi.toFixed(1);
-            
-            let category = '';
-            let categoryClass = '';
-            if (bmi < 18.5) {
-                category = 'Underweight';
-                categoryClass = 'underweight';
-            } else if (bmi < 25) {
-                category = 'Normal Weight';
-                categoryClass = 'normal';
-            } else if (bmi < 30) {
-                category = 'Overweight';
-                categoryClass = 'overweight';
-            } else {
-                category = 'Obese';
-                categoryClass = 'obese';
+            if (metric ? (weight < 20 || weight > 500) : (weight < 44 || weight > 1100)) {
+                showError('Please check the weight. This calculator expects ' + (metric ? '20 to 500 kg.' : '44 to 1,100 lbs.')); return;
             }
-            
-            let minWeight, maxWeight;
-            if (currentUnit === 'metric') {
-                minWeight = (18.5 * ((height / 100) ** 2)).toFixed(1);
-                maxWeight = (24.9 * ((height / 100) ** 2)).toFixed(1);
-            } else {
-                minWeight = ((18.5 * (height ** 2)) / 703).toFixed(1);
-                maxWeight = ((24.9 * (height ** 2)) / 703).toFixed(1);
-            }
-            
-            const pos = Math.min(100, Math.max(0, ((parseFloat(bmi) - 10) / 30) * 100));
+
+            const bmiRaw = metric ? weight / ((height / 100) ** 2) : (weight / (height ** 2)) * 703;
+            const bmi = parseFloat(bmiRaw.toFixed(1));
+            const c = classify(bmi);
+            const unit = metric ? 'kg' : 'lbs';
+            const toW = (b) => metric ? b * ((height / 100) ** 2) : (b * (height ** 2)) / 703;
+            const minW = toW(18.5), maxW = toW(24.9);
+
+            const pos = Math.min(100, Math.max(0, ((bmi - 10) / 30) * 100));
             document.getElementById('scaleMarker').style.left = pos + '%';
-            document.getElementById('bmiValue').textContent = bmi;
-            document.getElementById('bmiCategory').textContent = category;
-            document.getElementById('bmiCategory').className = 'bmi-category ' + categoryClass;
-            document.getElementById('idealWeight').textContent = `${minWeight} - ${maxWeight} ${currentUnit === 'metric' ? 'kg' : 'lbs'}`;
-            
+            document.getElementById('bmiValue').textContent = bmi.toFixed(1);
+            document.getElementById('bmiCategory').textContent = c.label;
+            document.getElementById('bmiCategory').className = 'bmi-category ' + c.cls;
+            document.getElementById('bmiClass').textContent = c.detail;
+            document.getElementById('idealWeight').textContent = minW.toFixed(1) + ' - ' + maxW.toFixed(1) + ' ' + unit;
+
+            // distance from the healthy range
+            const gap = document.getElementById('gapText'), gapNote = document.getElementById('gapNote');
+            if (weight > maxW) {
+                gap.textContent = (weight - maxW).toFixed(1) + ' ' + unit + ' above the top of the healthy range';
+            } else if (weight < minW) {
+                gap.textContent = (minW - weight).toFixed(1) + ' ' + unit + ' below the bottom of the healthy range';
+            } else {
+                gap.textContent = 'Inside the healthy range for your height';
+            }
+            gapNote.textContent = 'This is only the distance to the edge of the range at your height. It is not a target or advice. Talk to a doctor before changing your weight.';
+
+            // working
+            const hm = metric ? height / 100 : height;
+            let work;
+            if (metric) {
+                work = 'BMI = weight &divide; height&sup2;<br>= ' + trim(weight, 2) + ' &divide; (' + trim(hm, 3) + ' &times; ' + trim(hm, 3) + ')<br>= ' + trim(weight, 2) + ' &divide; ' + trim(hm * hm, 4) + '<br>= ' + bmiRaw.toFixed(2) + ' &rarr; ' + bmi.toFixed(1);
+            } else {
+                work = 'BMI = 703 &times; weight &divide; height&sup2;<br>= 703 &times; ' + trim(weight, 2) + ' &divide; (' + trim(height, 2) + ' &times; ' + trim(height, 2) + ')<br>= ' + trim(703 * weight, 1) + ' &divide; ' + trim(height * height, 2) + '<br>= ' + bmiRaw.toFixed(2) + ' &rarr; ' + bmi.toFixed(1);
+            }
+            work += '<br>BMI Prime = ' + bmi.toFixed(1) + ' &divide; 25 = ' + (bmi / 25).toFixed(2);
+            document.getElementById('workText').innerHTML = work;
+
+            // NICE adjusted thresholds
+            const adjBox = document.getElementById('adjBox');
+            if (document.getElementById('bg').value === 'adj') {
+                let t, n;
+                if (bmi < 18.5) { t = 'Underweight (the standard 18.5 limit is used)'; n = 'The adjusted thresholds change only the overweight and obesity cut-offs.'; }
+                else if (bmi < 23) { t = 'Healthy weight (BMI 18.5 to 22.9)'; n = 'Heaviest healthy weight at your height on the adjusted scale: ' + toW(22.9).toFixed(1) + ' ' + unit + '.'; }
+                else if (bmi < 27.5) { t = 'Overweight (BMI 23 to 27.4)'; n = 'Heaviest healthy weight at your height on the adjusted scale: ' + toW(22.9).toFixed(1) + ' ' + unit + '.'; }
+                else { t = 'Obesity (BMI 27.5 or higher)'; n = 'Heaviest healthy weight at your height on the adjusted scale: ' + toW(22.9).toFixed(1) + ' ' + unit + '.'; }
+                document.getElementById('adjText').textContent = t;
+                document.getElementById('adjNote').textContent = n + ' Source: NICE NG246. Ask a doctor which thresholds apply to you.';
+                adjBox.hidden = false;
+            } else { adjBox.hidden = true; }
+
+            // waist-to-height ratio
+            const whtrBox = document.getElementById('whtrBox');
+            const waistRaw = document.getElementById('waist').value;
+            whtrBox.hidden = true;
+            if (waistRaw !== '') {
+                const waist = parseFloat(waistRaw);
+                const okWaist = metric ? (waist >= 40 && waist <= 250) : (waist >= 16 && waist <= 100);
+                if (!okWaist) {
+                    err.textContent = 'Waist skipped: please enter ' + (metric ? '40 to 250 cm.' : '16 to 100 inches.');
+                    err.hidden = false;
+                } else {
+                    const r = parseFloat((waist / height).toFixed(2));
+                    let t;
+                    if (r >= 0.6) t = 'High central adiposity (0.6 or more)';
+                    else if (r >= 0.5) t = 'Increased central adiposity (0.5 to 0.59)';
+                    else if (r >= 0.4) t = 'Healthy central adiposity (0.4 to 0.49)';
+                    else t = 'Below 0.4, lower than the healthy band NICE describes';
+                    let n = 'Waist under half your height would be under ' + (height / 2).toFixed(1) + ' ' + (metric ? 'cm' : 'in') + '.';
+                    if (bmi >= 35) n += ' NICE applies these bands to adults with a BMI below 35, so use BMI and ask a doctor.';
+                    document.getElementById('whtrText').textContent = r.toFixed(2) + ': ' + t;
+                    document.getElementById('whtrNote').textContent = n + ' Source: NICE NG246.';
+                    whtrBox.hidden = false;
+                }
+            }
+
+            highlightChart(metric ? height : height * 2.54, metric ? weight : weight * 0.45359237);
+
             document.getElementById('result').classList.add('show');
             document.getElementById('result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
