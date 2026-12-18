@@ -10,7 +10,7 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7280526621945427"
      crossorigin="anonymous"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-    <meta name="description" content="Free body fat calculator using the U.S. Navy method and BMI method. Get your body fat percentage, lean mass, fat mass and ideal body fat for your age in US.">
+    <meta name="description" content="Free body fat calculator with Navy, BMI and caliper methods, a target planner, Navy age standards and a range showing how tape errors change your result.">
     <meta name="keywords" content="body fat calculator, body fat percentage calculator, body composition calculator, navy body fat calculator, body fat calculator for women, body fat calculator for men, calculate body fat, body fat percentage, lean body mass calculator, fat loss calculator">
     <meta name="author" content="ToolPond">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -48,7 +48,7 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
       "@context": "https://schema.org",
       "@type": "WebApplication",
       "name": "Body Fat Calculator",
-      "description": "Free body fat calculator using the U.S. Navy method and BMI method, with lean mass, fat mass and ideal body fat by age.",
+      "description": "Free body fat calculator with Navy, BMI and caliper methods, a target planner, Navy age standards and a range showing how tape errors change your result.",
       "url": "https://toolpond.org/body-fat-calculator.html",
       "applicationCategory": "HealthApplication",
       "operatingSystem": "Any (web browser)",
@@ -87,9 +87,9 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
       "@type": "WebPage",
       "name": "Body Fat Calculator",
       "url": "https://toolpond.org/body-fat-calculator.html",
-      "description": "Free body fat calculator using the U.S. Navy method and BMI method. Get your body fat percentage, lean mass, fat mass and ideal body fat for your age in US or metric units.",
+      "description": "Free body fat calculator with Navy, BMI and caliper methods, a target planner, Navy age standards and a range showing how tape errors change your result.",
       "inLanguage": "en",
-      "dateModified": "2026-09-29",
+      "dateModified": "2026-12-18",
       "isPartOf": {
         "@type": "WebSite",
         "name": "ToolPond",
@@ -168,91 +168,123 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
 
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How is body fat percentage calculated?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "This calculator uses two estimates. The U.S. Navy method uses your height plus neck and waist circumference (and hip circumference for women) in a logarithmic formula. The BMI method uses your BMI, age and sex. Fat mass is body fat percentage multiplied by body weight, and lean mass is the rest."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is a healthy body fat percentage?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "By the American Council on Exercise (ACE) categories, men are in the fitness range at 14-17% and average at 18-24%, while women are in the fitness range at 21-24% and average at 25-31%. Essential fat is 2-5% for men and 10-13% for women, and levels at or below that should be discussed with a doctor. Ideal levels also rise with age."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which body fat calculation method is most accurate?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "DEXA scans and hydrostatic weighing are more accurate than any tape-measure formula, but they are costly and impractical for regular use. The Navy method is a practical estimate that can still be off by several percentage points for an individual. The BMI method is rougher because it only uses height, weight and age, so treat both as estimates and compare them over time."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use this body fat calculator for fitness tracking?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Measuring the same way every month shows whether your waist and body composition are changing, which the scale alone cannot tell you. Look at the trend across several readings rather than any single number."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I take accurate body measurements?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Use a soft tape measure, ideally in the morning before eating, and keep it snug but not tight. Measure the neck just below the larynx, the waist at the navel for men (or the narrowest point for women), and the hips at their widest point. Do not pull your stomach in, and measure to the nearest quarter inch (0.5 cm)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between body fat percentage and BMI?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "BMI only uses height and weight, so it cannot tell muscle from fat. Two people with the same BMI can have very different body fat percentages. Body fat percentage estimates how much of your weight is fat, which makes it more informative for fitness, although BMI remains a useful quick screening measure."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is this body fat calculator accurate for everyone?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No estimate is perfect. Tape-measure formulas can be less reliable for very muscular people, for people with very low body fat, for older adults, and during pregnancy. If you need a precise figure, ask a healthcare professional about a DEXA scan or another clinical method."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How often should I measure my body fat percentage?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Once a month is enough for most people. Weekly readings can swing because of water retention and small measuring differences. Measure at the same time of day and in the same way each time so the changes you see are real."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is ideal body fat for my age?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The calculator shows an ideal body fat percentage for your age and sex using the Jackson and Pollock reference values, which rise gradually with age. For example, the reference for a 30-year-old is 12.7% for men and 19.3% for women. Ages under 20 use the age-20 value and ages over 55 use the age-55 value."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use metric units?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Switch between US units (inches and pounds) and metric units (centimeters and kilograms) with the buttons above the form. Your values are converted for you, and results show in the unit you choose."
-          }
-        }
-      ]
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is body fat percentage calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This calculator uses two estimates. The U.S. Navy method uses your height plus neck and waist circumference (and hip circumference for women) in a logarithmic formula. The BMI method uses your BMI, age and sex. Fat mass is body fat percentage multiplied by body weight, and lean mass is the rest."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a healthy body fat percentage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "By the American Council on Exercise (ACE) categories, men are in the fitness range at 14-17% and average at 18-24%, while women are in the fitness range at 21-24% and average at 25-31%. Essential fat is 2-5% for men and 10-13% for women, and levels at or below that should be discussed with a doctor. Ideal levels also rise with age."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which body fat calculation method is most accurate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DEXA scans and hydrostatic weighing are more accurate than any tape-measure formula, but they are costly and impractical for regular use. The Navy method is a practical estimate that can still be off by several percentage points for an individual. The BMI method is rougher because it only uses height, weight and age, so treat both as estimates and compare them over time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use this body fat calculator for fitness tracking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Measuring the same way every month shows whether your waist and body composition are changing, which the scale alone cannot tell you. Look at the trend across several readings rather than any single number."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I take accurate body measurements?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a soft tape measure, ideally in the morning before eating, and keep it snug but not tight. Measure the neck just below the larynx, the waist at the navel for men (or the narrowest point for women), and the hips at their widest point. Do not pull your stomach in, and measure to the nearest quarter inch (0.5 cm)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between body fat percentage and BMI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "BMI only uses height and weight, so it cannot tell muscle from fat. Two people with the same BMI can have very different body fat percentages. Body fat percentage estimates how much of your weight is fat, which makes it more informative for fitness, although BMI remains a useful quick screening measure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this body fat calculator accurate for everyone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No estimate is perfect. Tape-measure formulas can be less reliable for very muscular people, for people with very low body fat, for older adults, and during pregnancy. If you need a precise figure, ask a healthcare professional about a DEXA scan or another clinical method."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I measure my body fat percentage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Once a month is enough for most people. Weekly readings can swing because of water retention and small measuring differences. Measure at the same time of day and in the same way each time so the changes you see are real."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is ideal body fat for my age?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The calculator shows an ideal body fat percentage for your age and sex using the Jackson and Pollock reference values, which rise gradually with age. For example, the reference for a 30-year-old is 12.7% for men and 19.3% for women. Ages under 20 use the age-20 value and ages over 55 use the age-55 value."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use metric units?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Switch between US units (inches and pounds) and metric units (centimeters and kilograms) with the buttons above the form. Your values are converted for you, and results show in the unit you choose."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the US Navy body fat standards?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Navy's age-adjusted standards, as listed in the fact sheet for NAVADMIN 242/24, are 22%, 23%, 24% and 26% for men aged 17 to 21, 22 to 29, 30 to 39 and 40 and over, and 33%, 34%, 35% and 36% for women in the same age bands. They apply to Navy service members, not to general health, and the Navy's own assessment uses its own measuring rules. Check current policy with your command."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is my body fat percentage if I only know my height and weight?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The BMI method estimates it from your BMI, age and sex, with no body measurements: adult men use 1.20 × BMI + 0.23 × age − 16.2 and adult women use 1.20 × BMI + 0.23 × age − 5.4. A 30-year-old man who is 70 inches tall and weighs 180 lb has a BMI of 25.8 and an estimate of 21.7%. It is rougher than a tape-measure or caliper method because it cannot tell muscle from fat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much can a measuring mistake change my Navy body fat result?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A lot. For a man who is 70 inches tall with a 15 inch neck and a 32 inch waist, a half inch change in the waist alone moves the estimate by about 1.1 points. If every reading were off by half an inch in the worst direction, the estimate could range from 11.1% to 15.5%. The calculator shows this range for your own numbers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate are skinfold calipers compared with a tape measure?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ACE puts the typical error of skinfold methods at about 3.5%, compared with 2.7% for hydrostatic weighing, and says poor site location and technique are the main sources of error. Tape-measure formulas such as the Navy method can also be off by several percentage points for an individual. Both are estimates, and neither replaces a DEXA scan or a clinical assessment."
+      }
     }
+  ]
+}
     </script>
 
     <title>Body Fat Calculator: Navy Method &amp; BMI Method | ToolPond</title>
@@ -1183,6 +1215,20 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
         .unit-btn.active { background: var(--gradient-1); color: #fff; border-color: transparent; }
         .quick-answer { background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--success); border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 2rem; box-shadow: var(--shadow-sm); }
         .quick-answer p { color: var(--text); line-height: 1.8; }
+
+        .bf-extras{display:grid;gap:1rem;margin:0 0 1.5rem}
+        .bf-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.25rem 1.5rem;text-align:left}
+        .bf-card[hidden]{display:none}
+        .bf-card .bf-h{font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--text-light);margin-bottom:0.4rem}
+        .bf-card .bf-big{font-size:1.25rem;font-weight:800;color:var(--dark);margin-bottom:0.4rem}
+        .bf-card p{margin:0 0 0.5rem;line-height:1.6;color:var(--text)}
+        .bf-card p:last-child{margin-bottom:0}
+        .bf-card .bf-small{font-size:0.875rem;color:var(--text-light)}
+        details.bf-opt{border:1px dashed var(--border);border-radius:12px;padding:0.75rem 1rem;margin:0 0 1.5rem;background:#fff}
+        details.bf-opt summary{cursor:pointer;font-weight:700;color:var(--dark)}
+        details.bf-opt .bf-hint{font-size:0.875rem;color:var(--text-light);margin:0.6rem 0 1rem;line-height:1.6}
+        .bf-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+        .bf-wrap table{min-width:100%}
         .formula { background: var(--primary-light); border-radius: 8px; padding: 0.9rem 1.1rem; margin: 0 0 1rem; font-weight: 600; color: var(--dark); overflow-x: auto; font-size: 0.95rem; }
         .table-wrap { overflow-x: auto; margin-bottom: 1rem; }
         .updated { font-size: 0.85rem; color: var(--text-light); }
@@ -1226,7 +1272,7 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
  "@context": "https://schema.org",
  "@type": "WebPage",
  "url": "https://toolpond.org/body-fat-calculator.html",
- "dateModified": "2026-10-08",
+ "dateModified": "2026-12-18",
  "speakable": {
   "@type": "SpeakableSpecification",
   "cssSelector": [
@@ -1358,6 +1404,30 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
                     </div>
                 </div>
 
+                <div class="input-group">
+                    <label class="input-label" for="targetBF">Target body fat <span class="unit-badge">% (optional)</span></label>
+                    <input type="number" id="targetBF" min="3" max="60" step="0.1" placeholder="e.g. 15" inputmode="decimal">
+                </div>
+
+                <details class="bf-opt" id="skinDetails">
+                    <summary>Optional: add caliper skinfold readings (third method)</summary>
+                    <p class="bf-hint" id="skinHint">Jackson-Pollock 3-site method for adults. Measure each fold in millimetres on the right side of the body. All three readings are needed.</p>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label class="input-label" for="sf1"><span id="sf1Label">Chest</span> <span class="unit-badge">mm</span></label>
+                            <input type="number" id="sf1" min="2" max="80" step="0.5" placeholder="e.g. 10" inputmode="decimal">
+                        </div>
+                        <div class="input-group">
+                            <label class="input-label" for="sf2"><span id="sf2Label">Abdomen</span> <span class="unit-badge">mm</span></label>
+                            <input type="number" id="sf2" min="2" max="80" step="0.5" placeholder="e.g. 20" inputmode="decimal">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label" for="sf3">Thigh <span class="unit-badge">mm</span></label>
+                        <input type="number" id="sf3" min="2" max="80" step="0.5" placeholder="e.g. 15" inputmode="decimal">
+                    </div>
+                </details>
+
                 <div class="button-group">
                     <button class="btn-calculate" onclick="calculateBodyFat()">📊 Calculate Body Fat</button>
                     <button class="btn-reset" onclick="resetCalculator()">🔄 Reset</button>
@@ -1396,6 +1466,29 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
                             <div class="result-label">Fat to Lose to Reach Ideal</div>
                             <div class="result-value" id="fatToLose">0 lbs</div>
                             <div style="font-size: 0.85rem; color: var(--text-light); margin-top: 0.5rem;" id="fatToLoseNote">Keeping lean mass the same</div>
+                        </div>
+                    </div>
+
+                    <div class="bf-extras" id="bfExtras">
+                        <div class="bf-card" id="skinCard" hidden>
+                            <div class="bf-h">Caliper method (Jackson-Pollock, 3 sites)</div>
+                            <div class="bf-big" id="skinText">--</div>
+                            <p id="skinNote"></p>
+                        </div>
+                        <div class="bf-card" id="targetCard" hidden>
+                            <div class="bf-h">Your target body fat</div>
+                            <div class="bf-big" id="targetText">--</div>
+                            <p id="targetNote"></p>
+                        </div>
+                        <div class="bf-card" id="navyStdCard" hidden>
+                            <div class="bf-h">Compared with the US Navy age-adjusted standard</div>
+                            <div class="bf-big" id="navyStdText">--</div>
+                            <p class="bf-small" id="navyStdNote"></p>
+                        </div>
+                        <div class="bf-card" id="errCard">
+                            <div class="bf-h">How wrong could your tape reading be?</div>
+                            <div class="bf-big" id="errText">--</div>
+                            <p class="bf-small" id="errNote"></p>
                         </div>
                     </div>
 
@@ -1557,6 +1650,80 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
                 </div>
             </section>
 
+
+            <section class="section" id="navy-standards">
+                <h2>US Navy Body Fat Standards by Age</h2>
+                <p>Many people searching for a Navy body fat calculator want to know the Navy's limits. The table shows the Navy's age-adjusted standards (AAS), as listed in the fact sheet for NAVADMIN 242/24 (November 2024).</p>
+                <div class="table-wrap bf-wrap">
+                    <table class="comparison-table">
+                        <thead><tr><th>Age</th><th>Men (maximum body fat)</th><th>Women (maximum body fat)</th></tr></thead>
+                        <tbody>
+                        <tr><td>17 to 21</td><td>22%</td><td>33%</td></tr>
+                        <tr><td>22 to 29</td><td>23%</td><td>34%</td></tr>
+                        <tr><td>30 to 39</td><td>24%</td><td>35%</td></tr>
+                        <tr><td>40 and over</td><td>26%</td><td>36%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>These limits are rules for Navy service members. They are not a general health guide, and the same fact sheet describes exemptions based on fitness test scores and says the policy would be reviewed after the 2025 cycle. The Navy runs its own body composition assessment with its own measuring protocol, so a result from this page is an estimate and can differ from an official one. Check the current Navy Physical Readiness Program guide with your command. If you enter an age of 17 or over, the calculator compares your Navy-method result with the figure for your age and sex.</p>
+            </section>
+
+            <section class="section" id="measure-navy">
+                <h2>How to Measure for the Navy Method</h2>
+                <p>Small errors matter, because the formula works on the difference between your waist and neck (plus hip for women). These are the placements commonly described for the method:</p>
+                <ul>
+                    <li><strong>Neck:</strong> just below the larynx (Adam's apple), tape sloping slightly downward at the front.</li>
+                    <li><strong>Waist, men:</strong> at the level of the navel.</li>
+                    <li><strong>Waist, women:</strong> at the narrowest point of the waist.</li>
+                    <li><strong>Hips, women:</strong> at the widest point around the buttocks.</li>
+                    <li><strong>Technique:</strong> use a soft tape, keep it snug but not tight, do not pull your stomach in, and read to the nearest quarter inch (about 0.5 cm). Measure at the same time of day each time.</li>
+                </ul>
+                <p>The Navy's own assessment has its own rules for taking and rounding measurements, so follow your command's instructions if you are measuring for service.</p>
+            </section>
+
+            <section class="section" id="measurement-error">
+                <h2>How Much Can a Measuring Mistake Change Your Result?</h2>
+                <p>Most body fat calculators show one number with no hint of how fragile it is. These tables show how the Navy estimate moves when a single reading changes. Every figure was calculated with the Navy formula above.</p>
+                <h3>Example: man, 70 in tall, neck 15 in, waist 32 in</h3>
+                <div class="table-wrap bf-wrap">
+                    <table class="comparison-table">
+                        <thead><tr><th>Reading changed</th><th>Body fat</th><th>Change (points)</th></tr></thead>
+                        <tbody>
+<tr><td>Waist 31 in (−1)</td><td>11.1%</td><td>-2.3</td></tr><tr><td>Waist 31.5 in (−0.5)</td><td>12.2%</td><td>-1.1</td></tr><tr><td>Waist 32 in (as measured)</td><td>13.4%</td><td>+0.0</td></tr><tr><td>Waist 32.5 in (+0.5)</td><td>14.4%</td><td>+1.1</td></tr><tr><td>Waist 33 in (+1)</td><td>15.5%</td><td>+2.1</td></tr><tr><td>Neck 14.5 in (−0.5)</td><td>14.4%</td><td>+1.1</td></tr><tr><td>Neck 15.5 in (+0.5)</td><td>12.2%</td><td>-1.1</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>If every reading were off by half an inch in the worst direction, this man's estimate would range from 11.1% to 15.5%.</p>
+                <h3>Example: woman, 65 in tall, neck 13 in, waist 30 in, hips 38 in</h3>
+                <div class="table-wrap bf-wrap">
+                    <table class="comparison-table">
+                        <thead><tr><th>Reading changed</th><th>Body fat</th><th>Change (points)</th></tr></thead>
+                        <tbody>
+<tr><td>Waist 29 in (−1)</td><td>27.3%</td><td>-1.3</td></tr><tr><td>Waist 29.5 in (−0.5)</td><td>27.9%</td><td>-0.6</td></tr><tr><td>Waist 30 in (as measured)</td><td>28.6%</td><td>+0.0</td></tr><tr><td>Waist 30.5 in (+0.5)</td><td>29.2%</td><td>+0.6</td></tr><tr><td>Waist 31 in (+1)</td><td>29.8%</td><td>+1.3</td></tr><tr><td>Hip 37.5 in (−0.5)</td><td>27.9%</td><td>-0.6</td></tr><tr><td>Hip 38.5 in (+0.5)</td><td>29.2%</td><td>+0.6</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>For this woman, the same half-inch worst case gives 26.6% to 30.5%. The calculator shows this range for your own numbers under "How wrong could your tape reading be?".</p>
+            </section>
+
+            <section class="section" id="worked-examples">
+                <h2>Worked Examples, and Why Two Websites Can Give Slightly Different Numbers</h2>
+                <p>The Navy method is published in two forms: one for inches and one for centimetres. They are meant to give nearly the same answer, but they are not identical. A man who is 6 ft (72 in) tall with a 15.2 in neck and a 40.2 in waist gets <strong>26.9%</strong> from the inch form and <strong>26.8%</strong> from the centimetre form. For a woman who is 65 in tall with a 13 in neck, 30 in waist and 38 in hips, the figures are <strong>28.6%</strong> and <strong>28.3%</strong>.</p>
+                <p>This calculator converts every measurement to inches and always uses the inch form, so switching between US and metric units never changes your result. If you compare with a site that uses the centimetre form, expect a difference of up to a few tenths of a point, which is far smaller than the measuring error shown above.</p>
+                <p><strong>BMI method example:</strong> a 30-year-old man who is 70 in tall and weighs 180 lb has a BMI of 25.8. The BMI method gives 1.20 &times; 25.8 + 0.23 &times; 30 &minus; 16.2 = <strong>21.7%</strong>. It uses no body measurements at all, so it can miss a lot of muscle or a large waist.</p>
+            </section>
+
+            <section class="section" id="skinfold-method">
+                <h2>Skinfold Calipers: the Jackson-Pollock 3-Site Method</h2>
+                <p>If you own skinfold calipers, open "Optional: add caliper skinfold readings" in the calculator. It uses the Jackson-Pollock 3-site equations, which estimate body density from the sum of three skinfolds in millimetres, then convert density to body fat with the Siri equation:</p>
+                <div class="formula">Men (chest + abdomen + thigh): density = 1.10938 &minus; 0.0008267 &times; sum + 0.0000016 &times; sum&sup2; &minus; 0.0002574 &times; age</div>
+                <div class="formula">Women (triceps + suprailiac + thigh): density = 1.0994921 &minus; 0.0009929 &times; sum + 0.0000023 &times; sum&sup2; &minus; 0.0001392 &times; age</div>
+                <div class="formula">Body fat % = 495 &divide; density &minus; 450</div>
+                <p><strong>Example, man aged 30:</strong> chest 10 mm, abdomen 20 mm and thigh 15 mm give a sum of 45 mm, a density of 1.0677 and a body fat of <strong>13.6%</strong>. <strong>Example, woman aged 30:</strong> triceps 15 mm, suprailiac 12 mm and thigh 20 mm give a sum of 47 mm, a density of 1.0537 and <strong>19.8%</strong>.</p>
+                <p>Site locations vary slightly between guides, so follow a published guide such as ACE's. As commonly described: the chest fold is diagonal, halfway between the armpit and nipple; the abdomen fold is vertical, about 2 cm beside the navel; the thigh fold is vertical, halfway between the hip crease and the kneecap; the triceps fold is vertical on the back of the upper arm, halfway between shoulder and elbow; and the suprailiac fold is diagonal, just above the hip bone.</p>
+                <p>ACE advises measuring on the right side, taking at least two readings per site at least 15 seconds apart until they differ by less than 1 mm, and not measuring right after exercise, because fluid shifts to the skin can overestimate the result. ACE puts the typical error of skinfold methods at about 3.5%, compared with 2.7% for hydrostatic weighing. Poor site location and technique are the main sources of error.</p>
+            </section>
+
             <section class="section">
                 <h2>Limits of Body Fat Calculators and Medical Disclaimer</h2>
                 <p>Tape-measure formulas estimate body fat and cannot match clinical methods such as DEXA scans or hydrostatic weighing. Results can be less reliable for very muscular people, very lean people, older adults and during pregnancy. Body fat percentage also works best alongside other measures such as <a href="https://toolpond.org/bmi-calculator.html">BMI</a>.</p>
@@ -1631,6 +1798,26 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
                     <h4>❓ Can I use metric units?</h4>
                     <p>Yes. Switch between US units (inches and pounds) and metric units (centimeters and kilograms) with the buttons above the form. Your values are converted for you, and results show in the unit you choose.</p>
                 </div>
+
+                <div class="faq-item">
+                    <h4>❓ What are the US Navy body fat standards?</h4>
+                    <p>The Navy&#x27;s age-adjusted standards, as listed in the fact sheet for NAVADMIN 242/24, are 22%, 23%, 24% and 26% for men aged 17 to 21, 22 to 29, 30 to 39 and 40 and over, and 33%, 34%, 35% and 36% for women in the same age bands. They apply to Navy service members, not to general health, and the Navy&#x27;s own assessment uses its own measuring rules. Check current policy with your command.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>❓ What is my body fat percentage if I only know my height and weight?</h4>
+                    <p>The BMI method estimates it from your BMI, age and sex, with no body measurements: adult men use 1.20 × BMI + 0.23 × age − 16.2 and adult women use 1.20 × BMI + 0.23 × age − 5.4. A 30-year-old man who is 70 inches tall and weighs 180 lb has a BMI of 25.8 and an estimate of 21.7%. It is rougher than a tape-measure or caliper method because it cannot tell muscle from fat.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>❓ How much can a measuring mistake change my Navy body fat result?</h4>
+                    <p>A lot. For a man who is 70 inches tall with a 15 inch neck and a 32 inch waist, a half inch change in the waist alone moves the estimate by about 1.1 points. If every reading were off by half an inch in the worst direction, the estimate could range from 11.1% to 15.5%. The calculator shows this range for your own numbers.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>❓ How accurate are skinfold calipers compared with a tape measure?</h4>
+                    <p>ACE puts the typical error of skinfold methods at about 3.5%, compared with 2.7% for hydrostatic weighing, and says poor site location and technique are the main sources of error. Tape-measure formulas such as the Navy method can also be off by several percentage points for an individual. Both are estimates, and neither replaces a DEXA scan or a clinical assessment.</p>
+                </div>
             </section>
 
             <section class="keywords-section">
@@ -1657,8 +1844,9 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
         </div>
     </div>
 
-    <section class="tp-note" id="sources-verification" aria-label="Sources and verification"><h2>Sources &amp; verification</h2><p><strong>Methods.</strong> The circumference method is the U.S. Navy (Hodgdon and Beckett, Naval Health Research Center, 1984) body-composition equation. The category ranges (essential fat, athletes, fitness, average, obese) are those published by the American Council on Exercise (ACE). The BMI-based estimate is a rough population formula.</p><p><strong>Limits.</strong> Tape-measure estimates can be off by several percentage points, and none of these methods replaces a DEXA scan or a clinical assessment. This tool was built by <a href="/shahid-abbas.html">Shahid Abbas</a>, a developer, not a medical professional. Talk to a doctor before making health decisions. Found a mistake? <a href="/contact.html">Contact us</a>.</p></section>
-<aside class="tp-note" aria-label="Method and limits"><h2>Method and limits</h2><p>Estimates body fat with the U.S. Navy circumference method and a BMI-based method, and compares it with ACE category ranges. Tape-measure estimates can be off by several percentage points. Only methods such as DEXA scans or clinical assessments are considered accurate.</p><p>This tool gives general information and is not medical advice. See our <a href="/methodology.html">methodology</a> and <a href="/disclaimer.html">disclaimer</a>. Last reviewed October 2026.</p></aside><div class="tp-share" role="group" aria-label="Share this page"><strong>Share this page</strong><div class="tp-share-row"><a class="tp-sb tp-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html&amp;text=Free%20Body%20Fat%20Calculator%20-%20Navy%20Method%20%26%20BMI%20Method" target="_blank" rel="noopener noreferrer">X</a><a class="tp-sb tp-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html" target="_blank" rel="noopener noreferrer">Facebook</a><a class="tp-sb tp-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="tp-sb tp-wa" href="https://api.whatsapp.com/send?text=Free%20Body%20Fat%20Calculator%20-%20Navy%20Method%20%26%20BMI%20Method%20https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="tp-sb tp-tg" href="https://t.me/share/url?url=https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html&amp;text=Free%20Body%20Fat%20Calculator%20-%20Navy%20Method%20%26%20BMI%20Method" target="_blank" rel="noopener noreferrer">Telegram</a><button class="tp-sb tp-cp" type="button" data-url="https://toolpond.org/body-fat-calculator.html" onclick="var b=this,s=b.parentNode.nextElementSibling,u=b.getAttribute('data-url');function ok(){s.textContent='Link copied'};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(ok,function(){s.textContent=u})}else{var a=document.createElement('textarea');a.value=u;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){s.textContent=u}document.body.removeChild(a)}">Copy link</button></div><small role="status" aria-live="polite"></small></div><footer class="tp-ftr"><div class="tp-ftr-in"><div class="tp-ftr-grid"><div><h4>ToolPond</h4><p>Free online calculators, converters, games and tools that run in your browser. Created and maintained by Shahid Abbas.</p></div><div><h4>Explore</h4><ul><li><a href="/index.html#calculators">Calculators</a></li><li><a href="/games.html">Games</a></li><li><a href="/blog.html">Guides</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div><div><h4>About</h4><ul><li><a href="/about.html">About ToolPond</a></li><li><a href="/methodology.html">How we build and review tools</a></li><li><a href="/contact.html">Contact and corrections</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div></div><div class="tp-ftr-bot">&copy; 2026 ToolPond. Results are estimates for information only and are not professional advice.</div></div></footer>
+    <section class="tp-note" id="sources-verification" aria-label="Sources and verification"><h2>Sources &amp; verification</h2><p><strong>Methods.</strong> The circumference method is the U.S. Navy (Hodgdon and Beckett, Naval Health Research Center, 1984) body-composition equation. The category ranges (essential fat, athletes, fitness, average, obese) are those published by the American Council on Exercise (ACE). The BMI-based estimate is a rough population formula.</p><p><strong>Navy standards, calipers and accuracy.</strong> The Navy age-adjusted standards come from the <a href="https://www.mynavyhr.navy.mil/Portals/55/Messages/NAVADMIN/FACT_SHEETS/Fact_Sheet_NAV_242_24.pdf" target="_blank" rel="noopener">fact sheet for NAVADMIN 242/24</a>. The Jackson-Pollock skinfold equations are as published by <a href="https://www.topendsports.com/testing/density-jackson-pollock.htm" target="_blank" rel="noopener">Top End Sports</a>, and the skinfold technique and error figures are from the <a href="https://www.acefitness.org/resources/everyone/tools-calculators/percent-body-fat-calculator/" target="_blank" rel="noopener">ACE percent body fat calculator page</a>. I read these in December 2026 from copies held by my search tool, so check the Navy Physical Readiness Program guide for current rules.</p>
+<p><strong>Limits.</strong> Tape-measure estimates can be off by several percentage points, and none of these methods replaces a DEXA scan or a clinical assessment. This tool was built by <a href="/shahid-abbas.html">Shahid Abbas</a>, a developer, not a medical professional. Talk to a doctor before making health decisions. Found a mistake? <a href="/contact.html">Contact us</a>.</p></section>
+<aside class="tp-note" aria-label="Method and limits"><h2>Method and limits</h2><p>Estimates body fat with the U.S. Navy circumference method and a BMI-based method, and compares it with ACE category ranges. Tape-measure estimates can be off by several percentage points. Only methods such as DEXA scans or clinical assessments are considered accurate.</p><p>This tool gives general information and is not medical advice. See our <a href="/methodology.html">methodology</a> and <a href="/disclaimer.html">disclaimer</a>. Last reviewed December 2026.</p></aside><div class="tp-share" role="group" aria-label="Share this page"><strong>Share this page</strong><div class="tp-share-row"><a class="tp-sb tp-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html&amp;text=Free%20Body%20Fat%20Calculator%20-%20Navy%20Method%20%26%20BMI%20Method" target="_blank" rel="noopener noreferrer">X</a><a class="tp-sb tp-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html" target="_blank" rel="noopener noreferrer">Facebook</a><a class="tp-sb tp-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="tp-sb tp-wa" href="https://api.whatsapp.com/send?text=Free%20Body%20Fat%20Calculator%20-%20Navy%20Method%20%26%20BMI%20Method%20https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="tp-sb tp-tg" href="https://t.me/share/url?url=https%3A%2F%2Ftoolpond.org%2Fbody-fat-calculator.html&amp;text=Free%20Body%20Fat%20Calculator%20-%20Navy%20Method%20%26%20BMI%20Method" target="_blank" rel="noopener noreferrer">Telegram</a><button class="tp-sb tp-cp" type="button" data-url="https://toolpond.org/body-fat-calculator.html" onclick="var b=this,s=b.parentNode.nextElementSibling,u=b.getAttribute('data-url');function ok(){s.textContent='Link copied'};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(ok,function(){s.textContent=u})}else{var a=document.createElement('textarea');a.value=u;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){s.textContent=u}document.body.removeChild(a)}">Copy link</button></div><small role="status" aria-live="polite"></small></div><footer class="tp-ftr"><div class="tp-ftr-in"><div class="tp-ftr-grid"><div><h4>ToolPond</h4><p>Free online calculators, converters, games and tools that run in your browser. Created and maintained by Shahid Abbas.</p></div><div><h4>Explore</h4><ul><li><a href="/index.html#calculators">Calculators</a></li><li><a href="/games.html">Games</a></li><li><a href="/blog.html">Guides</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div><div><h4>About</h4><ul><li><a href="/about.html">About ToolPond</a></li><li><a href="/methodology.html">How we build and review tools</a></li><li><a href="/contact.html">Contact and corrections</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div></div><div class="tp-ftr-bot">&copy; 2026 ToolPond. Results are estimates for information only and are not professional advice.</div></div></footer>
 
     <button class="scroll-top" id="scrollTop" onclick="scrollToTop()" aria-label="Scroll to top">↑</button>
 
@@ -1694,6 +1882,9 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
             } else {
                 hipGroup.style.display = 'none';
             }
+            document.getElementById('sf1Label').textContent = gender === 'female' ? 'Triceps' : 'Chest';
+            document.getElementById('sf2Label').textContent = gender === 'female' ? 'Suprailiac' : 'Abdomen';
+            document.getElementById('waist').placeholder = gender === 'female' ? 'Measure at narrowest point' : 'Measure at navel level';
         }
 
         function calculateBodyFat() {
@@ -1761,10 +1952,110 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
             gaugeMarker.style.left = gaugePosition(bodyFatNav, gender) + '%';
             gaugeMarker.setAttribute('data-value', bodyFatNav.toFixed(1) + '%');
 
+            renderExtras({ gender: gender, age: age, height: height, neck: neck, waist: waist, hip: hip, weight: weight, navy: bodyFatNav, fatMass: fatMass, leanMass: leanMass, toDisp: toDisp, massUnit: massUnit });
+
             document.getElementById('results').classList.add('show');
 
             if (window.innerWidth <= 768) {
                 document.getElementById('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+
+        const NAVY_STD = { male: [22, 23, 24, 26], female: [33, 34, 35, 36] };
+
+        function navyPct(gender, h, n, w, hp) {
+            const circ = gender === 'male' ? w - n : w + hp - n;
+            if (!(circ > 0)) return null;
+            const v = gender === 'male'
+                ? 86.010 * Math.log10(circ) - 70.041 * Math.log10(h) + 36.76
+                : 163.205 * Math.log10(circ) - 97.684 * Math.log10(h) - 78.387;
+            return Math.max(0, Math.min(100, v));
+        }
+
+        function navyStandard(age, gender) {
+            if (!(age >= 17)) return null;
+            const i = age <= 21 ? 0 : age <= 29 ? 1 : age <= 39 ? 2 : 3;
+            return NAVY_STD[gender][i];
+        }
+
+        function skinfoldPct(gender, age, sum) {
+            const bd = gender === 'male'
+                ? 1.10938 - 0.0008267 * sum + 0.0000016 * sum * sum - 0.0002574 * age
+                : 1.0994921 - 0.0009929 * sum + 0.0000023 * sum * sum - 0.0001392 * age;
+            return Math.max(0, Math.min(100, 495 / bd - 450));
+        }
+
+        function renderExtras(c) {
+            // 1. tape-error range (half inch = 1.27 cm on every reading)
+            const d = 0.5;
+            const hi = navyPct(c.gender, c.height, c.neck - d, c.waist + d, c.hip + d);
+            const lo = navyPct(c.gender, c.height, c.neck + d, c.waist - d, c.hip - d);
+            const errText = document.getElementById('errText'), errNote = document.getElementById('errNote');
+            if (hi === null || lo === null) {
+                errText.textContent = 'Not available for these measurements';
+                errNote.textContent = 'A half-inch change would make the waist smaller than the neck.';
+            } else {
+                errText.textContent = lo.toFixed(1) + '% to ' + hi.toFixed(1) + '% (a spread of ' + (hi - lo).toFixed(1) + ' points)';
+                errNote.textContent = 'This is your Navy estimate if every tape reading were off by half an inch (1.3 cm) in the worst direction. Measure the same way each time, and judge progress by the trend across several readings, not one number.';
+            }
+
+            // 2. Navy age-adjusted standard
+            const sCard = document.getElementById('navyStdCard');
+            const std = navyStandard(c.age, c.gender);
+            if (std === null) { sCard.hidden = true; }
+            else {
+                const diff = c.navy - std;
+                const rel = Math.abs(diff) < 0.05 ? 'equal to' : (diff < 0 ? Math.abs(diff).toFixed(1) + ' points below' : diff.toFixed(1) + ' points above');
+                document.getElementById('navyStdText').textContent = 'Standard for your age and sex: ' + std + '%. Your Navy estimate is ' + rel + ' it.';
+                document.getElementById('navyStdNote').textContent = 'A rough comparison only. The Navy does its own assessment with its own measuring rules, and the standards apply to service members, not to general health. Check current policy with your command.';
+                sCard.hidden = false;
+            }
+
+            // 3. target body fat
+            const tCard = document.getElementById('targetCard');
+            const traw = document.getElementById('targetBF').value;
+            if (traw === '') { tCard.hidden = true; }
+            else {
+                const t = parseFloat(traw);
+                if (!(t >= 3 && t <= 60)) {
+                    document.getElementById('targetText').textContent = 'Enter a target between 3% and 60%';
+                    document.getElementById('targetNote').textContent = '';
+                } else if (c.navy <= t) {
+                    document.getElementById('targetText').textContent = 'Your Navy estimate (' + c.navy.toFixed(1) + '%) is already at or below ' + t + '%';
+                    document.getElementById('targetNote').textContent = 'Check that a lower body fat level is healthy for you before aiming lower.';
+                } else {
+                    const tw = c.leanMass / (1 - t / 100);
+                    const lose = c.weight - tw;
+                    document.getElementById('targetText').textContent = 'At ' + t + '% you would weigh about ' + c.toDisp(tw).toFixed(1) + c.massUnit;
+                    document.getElementById('targetNote').textContent = 'That means losing about ' + c.toDisp(lose).toFixed(1) + c.massUnit + ' of fat (' + c.toDisp(tw * t / 100).toFixed(1) + c.massUnit + ' of fat would remain). This assumes your lean mass stays the same, which is unlikely in practice, because some lean mass is usually lost with weight. Treat it as a rough guide and ask a doctor or dietitian before setting a goal.';
+                }
+                tCard.hidden = false;
+            }
+
+            // 4. caliper method
+            const kCard = document.getElementById('skinCard');
+            const raw = ['sf1', 'sf2', 'sf3'].map(function(id) { return document.getElementById(id).value; });
+            if (raw.every(function(v) { return v === ''; })) { kCard.hidden = true; }
+            else {
+                const v = raw.map(parseFloat);
+                const text = document.getElementById('skinText'), note = document.getElementById('skinNote');
+                if (v.some(function(x) { return isNaN(x); })) {
+                    text.textContent = 'Enter all three skinfold readings';
+                    note.textContent = '';
+                } else if (v.some(function(x) { return x < 2 || x > 80; })) {
+                    text.textContent = 'Each reading should be between 2 and 80 mm';
+                    note.textContent = '';
+                } else if (!(c.age >= 18)) {
+                    text.textContent = 'The skinfold formulas are for adults aged 18 and over';
+                    note.textContent = '';
+                } else {
+                    const sk = skinfoldPct(c.gender, c.age, v[0] + v[1] + v[2]);
+                    const dd = sk - c.navy;
+                    text.textContent = sk.toFixed(1) + '%';
+                    note.innerHTML = getInterpretation(sk, c.gender) + '<br>This is ' + (Math.abs(dd) < 0.05 ? 'the same as' : Math.abs(dd).toFixed(1) + ' points ' + (dd > 0 ? 'above' : 'below')) + ' your Navy estimate. ACE puts the typical error of skinfold methods at about 3.5%, and technique is the main source of error, so take at least two readings per site.';
+                }
+                kCard.hidden = false;
             }
         }
 
@@ -1896,6 +2187,8 @@ gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_pers
             document.getElementById('neck').value = 15;
             document.getElementById('waist').value = 32;
             document.getElementById('hip').value = 38;
+            ['targetBF', 'sf1', 'sf2', 'sf3'].forEach(function(id) { document.getElementById(id).value = ''; });
+            document.getElementById('skinDetails').open = false;
             document.getElementById('results').classList.remove('show');
             document.getElementById('historySection').classList.remove('show');
             savedResults = [];
