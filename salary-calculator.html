@@ -9,7 +9,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Free Salary Calculator 2026 - Calculate gross to net pay instantly. Income tax calculator with deductions, hourly wage conversion, and paycheck breakdown.">
+    <meta name="description" content="Free salary calculator for the US: convert hourly, weekly, monthly or annual pay, then see take-home pay with 2026 federal tax, payroll tax, 27 states, overtime, a spouse's income and what a raise is worth.">
     <meta name="keywords" content="salary calculator, gross to net calculator, take home pay calculator, income tax calculator, paycheck calculator, hourly to annual salary, tax calculator, deduction calculator, net pay calculator, free salary tool">
     <meta name="author" content="ToolPond">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -172,6 +172,22 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
             .income-toggle{grid-template-columns:1fr}
             .state-selector{grid-template-columns:repeat(3,1fr)}
         }
+
+        .sx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+        .sx-grid .form-group{margin-bottom:1rem}
+        .sx-err{background:#fef2f2;border:1px solid #fca5a5;color:#991b1b;border-radius:8px;padding:.75rem 1rem;margin-bottom:1rem;font-size:.95rem}
+        .sx-h{color:var(--dark);margin:1.5rem 0 .5rem;font-size:1.1rem}
+        .sx-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+        .sx-small{font-size:.85rem;color:#4b5563;margin:.25rem 0 0}
+        .sx-box{background:#fff;border:1px solid var(--border);border-radius:8px;padding:1rem 1.25rem;line-height:1.7;margin-top:.5rem}
+        .sx-warn{background:#fffbeb;border-left:4px solid #f59e0b;border-radius:6px;padding:.6rem .9rem;margin:.5rem 0;font-size:.9rem;color:#78350f}
+        .sx-table{width:100%;border-collapse:collapse;font-size:.95rem}
+        .sx-table th,.sx-table td{padding:.6rem .75rem;border-bottom:1px solid var(--border);text-align:right}
+        .sx-table th:first-child,.sx-table td:first-child{text-align:left}
+        .sx-table th{background:var(--primary);color:#fff}
+        .main-content>*{min-width:0}
+        .calculator-section,.result-item{min-width:0}
+        @media(max-width:768px){.calculator-section{padding:1.25rem}.result-box{padding:1rem}.result-grid{gap:.75rem}.result-item{padding:1rem}.result-value{font-size:1.6rem;overflow-wrap:anywhere}.sx-scroll .breakdown-table{margin:.5rem 0;font-size:.76rem}.breakdown-table th,.breakdown-table td{padding:.45rem .25rem}.sx-table{font-size:.76rem}.sx-table th,.sx-table td{padding:.45rem .25rem}}
     </style>
 <meta property="og:site_name" content="ToolPond">
 <meta property="og:image" content="https://toolpond.org/og-image.jpg">
@@ -244,6 +260,46 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
     "@type": "Answer",
     "text": "About $1,241 biweekly. Gross pay is $1,440 (18 × 80 hours). After 2026 federal income tax and FICA for a single filer with no state income tax, take-home is about $1,241, or $32,263 a year. State tax and pre-tax deductions lower it."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "How much is $18 an hour biweekly after taxes?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "At 40 hours a week, $18 an hour is $37,440 a year, or $1,440 every two weeks before tax. For a single filer with no state income tax, 2026 federal income tax and Social Security and Medicare take about $5,177 a year, leaving roughly $1,241 every two weeks. A state income tax, pre-tax deductions or a different filing status will change that. Choose \"Per hour\" in the calculator above to run your own numbers."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much is $825 a week per year?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "$825 a week for 52 weeks is $42,900 a year, or $3,575 a month, before tax. For a single filer with no state income tax, estimated take-home is about $36,650 a year, or roughly $3,054 a month. Pick \"Per week\" in the calculator to add your state and deductions."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How is overtime taxed?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Overtime is not taxed at a special rate. It is added to your other wages and taxed at the same income tax and payroll tax rates. Because the extra pay can push part of your income into a higher bracket, your overtime check can show a larger withholding than usual, but your actual yearly tax follows the same brackets. Enter your overtime hours (paid at 1.5 times your hourly rate) in the calculator to see the effect."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does a 401(k) contribution reduce Social Security and Medicare tax?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A traditional 401(k) or 403(b) contribution lowers the wages used for federal income tax, but not the wages used for Social Security and Medicare tax. Health insurance premiums and FSA or HSA contributions taken through an employer cafeteria plan usually reduce both. State rules differ: Pennsylvania lists employee retirement-plan contributions as taxable compensation, while New Jersey excludes 401(k) deferrals. This calculator has separate boxes for the two kinds of deduction."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I calculate take-home pay for a married couple with two incomes?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Choose \"Married filing jointly\" and enter your spouse's annual income. The calculator taxes your combined income on the joint brackets, applies the Social Security wage base to each person separately, and applies the 0.9% Additional Medicare Tax once combined wages pass $250,000. The result is household take-home pay. It will differ from adding two single-filer results because joint brackets and deductions are wider."
+   }
   }
  ]
 }
@@ -287,7 +343,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
  "@context": "https://schema.org",
  "@type": "WebPage",
  "url": "https://toolpond.org/salary-calculator.html",
- "dateModified": "2026-10-08",
+ "dateModified": "2026-12-18",
  "speakable": {
   "@type": "SpeakableSpecification",
   "cssSelector": [
@@ -344,10 +400,10 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
     <div class="hero">
         <div class="container">
             <h1>Salary Calculator</h1>
-            <p>Calculate your take-home pay instantly. Convert hourly to annual salary, compute income taxes, and see your complete paycheck breakdown. Free to use, and your inputs stay in your browser.</p>
+            <p><small>Updated December 18, 2026 &middot; 2026 federal and state tax data</small><br>Calculate your take-home pay instantly. Convert hourly to annual salary, compute income taxes, and see your complete paycheck breakdown. Free to use, and your inputs stay in your browser.</p>
         </div>
     </div>
-<div class="tp-geo"><div class="tp-qa" id="quick-answer"><strong class="t">Quick answer</strong>To convert an hourly wage to an annual salary, multiply hourly pay × hours per week × 52. For example, $25 an hour for 40 hours a week is <strong>$52,000</strong> a year before tax. Take-home pay is lower after income tax and other deductions.</div><div class="tp-how"><h2>How to convert pay to an annual salary</h2><ol><li>Enter your pay as hourly, weekly, monthly or yearly.</li><li>Enter your hours per week and weeks worked.</li><li>Add your filing status and state if the tool asks for them.</li><li>Read the annual, monthly and weekly figures and the estimated take-home pay.</li></ol></div></div>
+<div class="tp-geo"><div class="tp-qa" id="quick-answer"><strong class="t">Quick answer</strong>To convert an hourly wage to an annual salary, multiply hourly pay × hours per week × 52. For example, $25 an hour for 40 hours a week is <strong>$52,000</strong> a year before tax. Take-home pay is lower after income tax and other deductions. Use the calculator below to see your actual take-home pay at every pay frequency.</div><div class="tp-how"><h2>How to convert pay to an annual salary</h2><ol><li>Enter your pay as hourly, weekly, monthly or yearly.</li><li>Enter your hours per week and weeks worked.</li><li>Add your filing status and state if the tool asks for them.</li><li>Read the annual, monthly and weekly figures and the estimated take-home pay.</li></ol></div></div>
 
 
     <div class="container">
@@ -362,7 +418,7 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
             <ul style="margin-left:1.5rem;margin:1rem 0">
                 <li><strong>Federal Income Tax:</strong> Progressive tax system (6-37% depending on income bracket)</li>
                 <li><strong>Social Security:</strong> 6.2% of gross income (capped at $184,500 in 2026)</li>
-                <li><strong>Medicare:</strong> 1.45% of all income plus 0.9% additional on high earners</li>
+                <li><strong>Medicare:</strong> 1.45% of all wages, plus 0.9% Additional Medicare Tax on wages above $200,000 (single or head of household) or $250,000 (married filing jointly)</li>
                 <li><strong>State Income Tax:</strong> Varies by state (0-13.3% depending on location)</li>
                 <li><strong>Other Deductions:</strong> 401(k), health insurance, FSA, HSA, etc.</li>
             </ul>
@@ -375,133 +431,78 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
             <div class="calculator-section">
                 <h2 style="color:var(--dark);margin-bottom:1.5rem">Calculate Your Take-Home Pay</h2>
 
-                <form onsubmit="calculateSalary(event)">
-                    <div class="form-group">
-                        <label class="form-label">Income Type</label>
-                        <div class="income-toggle">
-                            <button type="button" class="income-btn active" onclick="setIncomeType('annual', this)">Annual Salary</button>
-                            <button type="button" class="income-btn" onclick="setIncomeType('hourly', this)">Hourly Rate</button>
+                <form id="sxForm" novalidate>
+                    <div class="sx-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="sxType">How are you paid?</label>
+                            <select id="sxType" class="form-input">
+                                <option value="annual">Per year (annual salary)</option>
+                                <option value="monthly">Per month</option>
+                                <option value="semimonthly">Twice a month (semi-monthly)</option>
+                                <option value="biweekly">Every two weeks (biweekly)</option>
+                                <option value="weekly">Per week</option>
+                                <option value="daily">Per day</option>
+                                <option value="hourly">Per hour</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="income" id="incomeLabel">Pay amount before tax ($)</label>
+                            <input type="number" id="income" class="form-input" placeholder="60000" step="any" min="0" inputmode="decimal">
                         </div>
                     </div>
-
-                    <div class="form-group">
-                        <label class="form-label" id="incomeLabel">Annual Salary ($)</label>
-                        <input type="number" id="income" class="form-input" placeholder="60000" step="any" min="0" required>
+                    <div class="sx-grid" id="sxHoursRow">
+                        <div class="form-group" id="sxHoursG"><label class="form-label" for="hours">Hours per week</label><input type="number" id="hours" class="form-input" value="40" step="any" min="0" max="168"></div>
+                        <div class="form-group" id="sxOtG"><label class="form-label" for="ot">Overtime hours per week (paid at 1.5&times;)</label><input type="number" id="ot" class="form-input" value="0" step="any" min="0" max="80"></div>
+                        <div class="form-group" id="sxDaysG"><label class="form-label" for="days">Days worked per week</label><input type="number" id="days" class="form-input" value="5" step="1" min="1" max="7"></div>
+                        <div class="form-group" id="sxUnpaidG"><label class="form-label" for="unpaid">Unpaid weeks off per year</label><input type="number" id="unpaid" class="form-input" value="0" step="any" min="0" max="52"></div>
                     </div>
-
-                    <div class="form-group" id="hoursGroup" style="display:none">
-                        <label class="form-label">Hours Per Week</label>
-                        <input type="number" id="hours" class="form-input" placeholder="40" step="1" min="0" max="168">
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label">State</label>
-                        <div class="state-selector">
-                            <button type="button" class="state-btn active" onclick="setState('federal', this)">Federal Only</button>
-                            <button type="button" class="state-btn" onclick="setState('CA', this)">CA</button>
-                            <button type="button" class="state-btn" onclick="setState('TX', this)">TX</button>
-                            <button type="button" class="state-btn" onclick="setState('NY', this)">NY</button>
-                            <button type="button" class="state-btn" onclick="setState('FL', this)">FL</button>
-                            <button type="button" class="state-btn" onclick="setState('IL', this)">IL</button>
+                    <div class="sx-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="status">Filing status</label>
+                            <select id="status" class="form-input">
+                                <option value="single">Single</option>
+                                <option value="married">Married filing jointly</option>
+                                <option value="head">Head of household</option>
+                            </select>
                         </div>
-                        <input type="text" id="stateInput" class="form-input" placeholder="Or enter state code" style="margin-top:0.5rem">
+                        <div class="form-group">
+                            <label class="form-label" for="state">State</label>
+                            <select id="state" class="form-input"><option value="federal">Federal only (no state income tax)</option><optgroup label="State tax modeled"><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="CA">California</option><option value="CO">Colorado</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MO">Missouri</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NY">New York</option><option value="NC">North Carolina</option><option value="PA">Pennsylvania</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WY">Wyoming</option></optgroup><optgroup label="State tax NOT included in the estimate"><option value="AL">Alabama (state tax not included)</option><option value="AR">Arkansas (state tax not included)</option><option value="CT">Connecticut (state tax not included)</option><option value="DE">Delaware (state tax not included)</option><option value="DC">District of Columbia (state tax not included)</option><option value="HI">Hawaii (state tax not included)</option><option value="ID">Idaho (state tax not included)</option><option value="KS">Kansas (state tax not included)</option><option value="ME">Maine (state tax not included)</option><option value="MD">Maryland (state tax not included)</option><option value="MS">Mississippi (state tax not included)</option><option value="MT">Montana (state tax not included)</option><option value="NE">Nebraska (state tax not included)</option><option value="NM">New Mexico (state tax not included)</option><option value="ND">North Dakota (state tax not included)</option><option value="OH">Ohio (state tax not included)</option><option value="OK">Oklahoma (state tax not included)</option><option value="OR">Oregon (state tax not included)</option><option value="RI">Rhode Island (state tax not included)</option><option value="SC">South Carolina (state tax not included)</option><option value="UT">Utah (state tax not included)</option><option value="VT">Vermont (state tax not included)</option><option value="WV">West Virginia (state tax not included)</option><option value="WI">Wisconsin (state tax not included)</option></optgroup></select>
+                        </div>
                     </div>
-
-                    <div class="form-group">
-                        <label class="form-label">Filing Status</label>
-                        <select id="status" class="form-input">
-                            <option value="single">Single</option>
-                            <option value="married">Married Filing Jointly</option>
-                            <option value="head">Head of Household</option>
-                        </select>
+                    <div class="sx-grid">
+                        <div class="form-group"><label class="form-label" for="dependents">Children under 17 (child tax credit)</label><input type="number" id="dependents" class="form-input" value="0" step="1" min="0" max="20"></div>
+                        <div class="form-group" id="sxPartnerG" style="display:none"><label class="form-label" for="partner">Spouse's annual income ($)</label><input type="number" id="partner" class="form-input" placeholder="0" step="any" min="0" inputmode="decimal"></div>
                     </div>
-
-                    <div class="form-group">
-                        <label class="form-label">Number of Dependents</label>
-                        <input type="number" id="dependents" class="form-input" placeholder="0" step="1" min="0" max="20" value="0">
+                    <div class="sx-grid">
+                        <div class="form-group"><label class="form-label" for="ret">Pre-tax 401(k) / 403(b) per year ($)</label><input type="number" id="ret" class="form-input" placeholder="0" step="any" min="0" inputmode="decimal"></div>
+                        <div class="form-group"><label class="form-label" for="s125">Pre-tax health, FSA, HSA per year ($)</label><input type="number" id="s125" class="form-input" placeholder="0" step="any" min="0" inputmode="decimal"></div>
                     </div>
-
-                    <div class="form-group">
-                        <label class="form-label">Additional Deductions ($)</label>
-                        <input type="number" id="deductions" class="form-input" placeholder="0" step="any" min="0">
-                    </div>
-
+                    <div class="form-group"><label class="form-label" for="raise">Optional: a raise or bonus to test ($ per year)</label><input type="number" id="raise" class="form-input" placeholder="5000" step="any" min="0" inputmode="decimal"></div>
+                    <div id="sxErr" class="sx-err" role="alert" style="display:none"></div>
                     <button type="submit" class="btn">Calculate Take-Home Pay</button>
                 </form>
 
                 <!-- Results -->
-                <div id="result" class="result-box">
+                <div id="result" class="result-box" aria-live="polite">
                     <div class="result-grid">
-                        <div class="result-item">
-                            <div class="result-label">Gross Annual Income</div>
-                            <div class="result-value" id="grossIncome">$0</div>
-                        </div>
-                        <div class="result-item">
-                            <div class="result-label">Net Annual Income</div>
-                            <div class="result-value" id="netIncome">$0</div>
-                        </div>
-                        <div class="result-item">
-                            <div class="result-label">Monthly Take-Home</div>
-                            <div class="result-value" id="monthlyNet">$0</div>
-                        </div>
-                        <div class="result-item">
-                            <div class="result-label">Biweekly Paycheck</div>
-                            <div class="result-value" id="biweekly">$0</div>
-                        </div>
+                        <div class="result-item"><div class="result-label">Gross annual income</div><div class="result-value" id="sxGross">$0</div></div>
+                        <div class="result-item"><div class="result-label">Take-home per year</div><div class="result-value" id="sxNet">$0</div></div>
+                        <div class="result-item"><div class="result-label">Take-home per month</div><div class="result-value" id="sxMonthly">$0</div></div>
+                        <div class="result-item"><div class="result-label">Taxes as share of gross</div><div class="result-value" id="sxRate">0%</div></div>
                     </div>
+                    <div id="sxWarn"></div>
 
-                    <h3 style="color:var(--dark);margin:1.5rem 0;font-size:1.1rem">Tax Breakdown</h3>
-                    <table class="breakdown-table">
-                        <thead>
-                            <tr>
-                                <th>Tax Type</th>
-                                <th style="text-align:right">Amount</th>
-                                <th style="text-align:right">Percentage</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td class="label">Federal Income Tax</td>
-                                <td class="amount" id="fedTax">$0</td>
-                                <td style="text-align:right;color:var(--text-light)" id="fedPercent">0%</td>
-                            </tr>
-                            <tr>
-                                <td class="label">Social Security (6.2%)</td>
-                                <td class="amount" id="ssTax">$0</td>
-                                <td style="text-align:right;color:var(--text-light)">6.2%</td>
-                            </tr>
-                            <tr>
-                                <td class="label">Medicare (1.45%)</td>
-                                <td class="amount" id="medicareTax">$0</td>
-                                <td style="text-align:right;color:var(--text-light)">1.45%</td>
-                            </tr>
-                            <tr>
-                                <td class="label">State Income Tax</td>
-                                <td class="amount" id="stateTax">$0</td>
-                                <td style="text-align:right;color:var(--text-light)" id="statePercent">0%</td>
-                            </tr>
-                            <tr style="background:var(--light);font-weight:700">
-                                <td class="label">Total Taxes</td>
-                                <td class="amount" id="totalTax">$0</td>
-                                <td style="text-align:right;color:var(--primary)" id="totalTaxPercent">0%</td>
-                            </tr>
-                        </tbody></table>
+                    <h3 class="sx-h">Your pay at every frequency</h3>
+                    <div class="sx-scroll"><table class="breakdown-table" id="sxFreqTable"><thead><tr><th>Period</th><th style="text-align:right">Gross</th><th style="text-align:right">Take-home</th></tr></thead><tbody id="sxFreq"></tbody></table></div>
+                    <p class="sx-small" id="sxFreqNote"></p>
 
-                    <h3 style="color:var(--dark);margin:1.5rem 0;font-size:1.1rem">Your Paycheck</h3>
-                    <div class="paycheck-breakdown">
-                        <div class="paycheck-item">
-                            <span class="paycheck-label">Gross Pay</span>
-                            <span class="paycheck-value" id="pcGross">$0</span>
-                        </div>
-                        <div class="paycheck-item">
-                            <span class="paycheck-label">Total Deductions</span>
-                            <span class="paycheck-value" style="color:var(--danger)" id="pcDeductions">$0</span>
-                        </div>
-                        <div class="paycheck-item" style="border:none;border-top:2px solid var(--border);padding-top:1rem;margin-top:1rem">
-                            <span class="paycheck-label" style="font-size:1.1rem">Net Pay (Take-Home)</span>
-                            <span class="paycheck-value" style="font-size:1.3rem" id="pcNet">$0</span>
-                        </div>
-                    </div>
+                    <h3 class="sx-h">Where the money goes</h3>
+                    <div class="sx-scroll"><table class="breakdown-table"><thead><tr><th>Item</th><th style="text-align:right">Per year</th><th style="text-align:right">Share of gross</th></tr></thead><tbody id="sxBreak"></tbody></table></div>
+
+                    <h3 class="sx-h">What your next dollar is worth</h3>
+                    <div id="sxMarginal" class="sx-box"></div>
+                    <div id="sxRaiseBox" class="sx-box" style="display:none"></div>
                 </div>
             </div>
 
@@ -592,27 +593,23 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
             <h2 style="color:var(--dark);margin-bottom:1.5rem">How to Use This Salary Calculator</h2>
             <div class="step">
                 <span class="step-number">1</span>
-                <div class="step-text"><strong>Choose Income Type:</strong> Select annual salary or hourly rate. If hourly, enter hours per week.</div>
+                <div class="step-text"><strong>Choose how you are paid:</strong> per hour, day, week, two weeks, twice a month, month or year, then enter the amount before tax.</div>
             </div>
             <div class="step">
                 <span class="step-number">2</span>
-                <div class="step-text"><strong>Enter Income Amount:</strong> Your gross salary before any deductions or taxes.</div>
+                <div class="step-text"><strong>Add your schedule (hourly, daily, weekly pay):</strong> hours or days per week, overtime hours and unpaid weeks off. Fixed salaries ignore unpaid weeks.</div>
             </div>
             <div class="step">
                 <span class="step-number">3</span>
-                <div class="step-text"><strong>Select State:</strong> Choose your state for accurate state income tax calculation. Federal only = no state tax.</div>
+                <div class="step-text"><strong>Pick filing status and state:</strong> the state list shows which states are modeled. For any other state the result says plainly that state tax is not included.</div>
             </div>
             <div class="step">
                 <span class="step-number">4</span>
-                <div class="step-text"><strong>Set Filing Status:</strong> Single, married, or head of household affects tax brackets and deductions.</div>
+                <div class="step-text"><strong>Add children, a spouse's income and pre-tax items:</strong> 401(k) and health or HSA contributions are treated differently for income tax and payroll tax.</div>
             </div>
             <div class="step">
                 <span class="step-number">5</span>
-                <div class="step-text"><strong>Add Dependents & Deductions:</strong> More dependents reduce tax liability. Include 401(k), insurance, etc.</div>
-            </div>
-            <div class="step">
-                <span class="step-number">6</span>
-                <div class="step-text"><strong>Get Breakdown:</strong> See gross income, all taxes, net pay, and paycheck frequency amounts.</div>
+                <div class="step-text"><strong>Read the table:</strong> your pay at every frequency, a tax breakdown, and what your next $1,000 (or a raise you type in) is really worth after tax.</div>
             </div>
         </div>
 
@@ -630,6 +627,22 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                 <li>Review tax withholding annually—major life changes (marriage, kids, new job) affect your taxes significantly</li>
             </ul>
         </div>
+
+        <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem"><h2 style="color:var(--dark);margin-bottom:1rem">What is a $5,000 raise really worth after tax?</h2>
+<p style="color:#4b5563;line-height:1.8">A raise is taxed at your <em>marginal</em> rates, not your average rate. This table shows what a single filer with no state income tax keeps from a $5,000 raise at different salaries. It is computed with this calculator's own formulas, and the numbers change by state, filing status and pre-tax contributions, so use the tool above for your situation.</p>
+<div class="sx-scroll"><table class="sx-table"><thead><tr><th>Salary before the raise</th><th>Extra take-home from $5,000</th><th>Share kept</th></tr></thead><tbody><tr><td>$30,000</td><td>$4,018</td><td>80.3%</td></tr><tr><td>$50,000</td><td>$4,018</td><td>80.3%</td></tr><tr><td>$75,000</td><td>$3,518</td><td>70.3%</td></tr><tr><td>$100,000</td><td>$3,518</td><td>70.3%</td></tr><tr><td>$150,000</td><td>$3,418</td><td>68.3%</td></tr><tr><td>$200,000</td><td>$3,682</td><td>73.7%</td></tr><tr><td>$300,000</td><td>$3,132</td><td>62.6%</td></tr></tbody></table></div>
+<p class="sx-small">Single filer, 2026 federal tax and payroll tax, no state tax, no pre-tax deductions. The share kept falls as income rises, and at the Social Security wage base ($184,500) it changes because that 6.2% tax stops.</p></div>
+
+        <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem"><h2 style="color:var(--dark);margin-bottom:1rem">State income tax on a $75,000 salary: 18 states side by side</h2>
+<p style="color:#4b5563;line-height:1.8">The same $75,000 salary (single filer, no pre-tax deductions) is taxed very differently depending on where you live. These figures use each state's 2026 rates, brackets, standard deduction or personal exemption from the <a href="https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/" rel="noopener">Tax Foundation's 2026 table</a>, and they are the same numbers the calculator uses.</p>
+<div class="sx-scroll"><table class="sx-table"><thead><tr><th>State</th><th>Estimated state income tax</th><th>Share of $75,000</th></tr></thead><tbody><tr><td>Minnesota</td><td>$3,577</td><td>4.77%</td></tr><tr><td>Illinois</td><td>$3,568</td><td>4.76%</td></tr><tr><td>Massachusetts</td><td>$3,530</td><td>4.71%</td></tr><tr><td>Virginia</td><td>$3,498</td><td>4.66%</td></tr><tr><td>New York</td><td>$3,453</td><td>4.60%</td></tr><tr><td>Georgia</td><td>$3,270</td><td>4.36%</td></tr><tr><td>Michigan</td><td>$2,937</td><td>3.92%</td></tr><tr><td>California</td><td>$2,788</td><td>3.72%</td></tr><tr><td>New Jersey</td><td>$2,598</td><td>3.46%</td></tr><tr><td>Colorado</td><td>$2,592</td><td>3.46%</td></tr><tr><td>Missouri</td><td>$2,588</td><td>3.45%</td></tr><tr><td>Kentucky</td><td>$2,507</td><td>3.34%</td></tr><tr><td>North Carolina</td><td>$2,484</td><td>3.31%</td></tr><tr><td>Pennsylvania</td><td>$2,302</td><td>3.07%</td></tr><tr><td>Iowa</td><td>$2,198</td><td>2.93%</td></tr><tr><td>Indiana</td><td>$2,183</td><td>2.91%</td></tr><tr><td>Louisiana</td><td>$1,864</td><td>2.48%</td></tr><tr><td>Arizona</td><td>$1,666</td><td>2.22%</td></tr></tbody></table></div>
+<p class="sx-small">No state wage income tax: Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington, Wyoming. (Washington taxes only capital gains above a threshold.) These estimates leave out local taxes (for example New York City or Indiana county tax), state disability or family-leave payroll taxes, credits and phase-outs, so your actual bill can differ.</p></div>
+
+        <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem"><h2 style="color:var(--dark);margin-bottom:1rem">2026 federal brackets for married filing jointly and head of household</h2>
+<div class="sx-scroll"><table class="sx-table"><thead><tr><th>Rate</th><th>Married filing jointly, taxable income</th></tr></thead><tbody><tr><td>10%</td><td>$0 to $24,800</td></tr><tr><td>12%</td><td>$24,801 to $100,800</td></tr><tr><td>22%</td><td>$100,801 to $211,400</td></tr><tr><td>24%</td><td>$211,401 to $403,550</td></tr><tr><td>32%</td><td>$403,551 to $512,450</td></tr><tr><td>35%</td><td>$512,451 to $768,700</td></tr><tr><td>37%</td><td>$768,701 and up</td></tr></tbody></table></div>
+<p class="sx-small">Standard deduction: $32,200.</p>
+<div class="sx-scroll" style="margin-top:1rem"><table class="sx-table"><thead><tr><th>Rate</th><th>Head of household, taxable income</th></tr></thead><tbody><tr><td>10%</td><td>$0 to $17,700</td></tr><tr><td>12%</td><td>$17,701 to $67,450</td></tr><tr><td>22%</td><td>$67,451 to $105,700</td></tr><tr><td>24%</td><td>$105,701 to $201,750</td></tr><tr><td>32%</td><td>$201,751 to $256,200</td></tr><tr><td>35%</td><td>$256,201 to $640,600</td></tr><tr><td>37%</td><td>$640,601 and up</td></tr></tbody></table></div>
+<p class="sx-small">Standard deduction: $24,150. Source: IRS Revenue Procedure 2025-32, the same document used for the single-filer table above.</p></div>
 
         <!-- FAQ Section -->
         <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem">
@@ -714,28 +727,78 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
                     <p>Yes. All calculations happen in your browser—we never see, store, or collect your salary, tax information, or any personal data. No login required. The site itself may show ads and use analytics, as described in our Privacy Policy. The numbers you enter are not sent to our server.</p>
                 </div>
             </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How much is $18 an hour biweekly after taxes?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>At 40 hours a week, $18 an hour is $37,440 a year, or $1,440 every two weeks before tax. For a single filer with no state income tax, 2026 federal income tax and Social Security and Medicare take about $5,177 a year, leaving roughly $1,241 every two weeks. A state income tax, pre-tax deductions or a different filing status will change that. Choose "Per hour" in the calculator above to run your own numbers.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How much is $825 a week per year?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>$825 a week for 52 weeks is $42,900 a year, or $3,575 a month, before tax. For a single filer with no state income tax, estimated take-home is about $36,650 a year, or roughly $3,054 a month. Pick "Per week" in the calculator to add your state and deductions.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How is overtime taxed?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Overtime is not taxed at a special rate. It is added to your other wages and taxed at the same income tax and payroll tax rates. Because the extra pay can push part of your income into a higher bracket, your overtime check can show a larger withholding than usual, but your actual yearly tax follows the same brackets. Enter your overtime hours (paid at 1.5 times your hourly rate) in the calculator to see the effect.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Does a 401(k) contribution reduce Social Security and Medicare tax?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>A traditional 401(k) or 403(b) contribution lowers the wages used for federal income tax, but not the wages used for Social Security and Medicare tax. Health insurance premiums and FSA or HSA contributions taken through an employer cafeteria plan usually reduce both. State rules differ: Pennsylvania lists employee retirement-plan contributions as taxable compensation, while New Jersey excludes 401(k) deferrals. This calculator has separate boxes for the two kinds of deduction.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How do I calculate take-home pay for a married couple with two incomes?</span>
+                    <span class="faq-arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Choose "Married filing jointly" and enter your spouse's annual income. The calculator taxes your combined income on the joint brackets, applies the Social Security wage base to each person separately, and applies the 0.9% Additional Medicare Tax once combined wages pass $250,000. The result is household take-home pay. It will differ from adding two single-filer results because joint brackets and deductions are wider.</p>
+                </div>
+            </div>
         </div>
 
         <!-- Real Examples -->
         <div style="background:#fff;border-radius:12px;padding:2rem;box-shadow:0 1px 3px rgba(0,0,0,0.1);margin-bottom:2rem">
             <h2 style="color:var(--dark);margin-bottom:1.5rem">Real-World Salary Examples</h2>
-            
+
             <div style="background:var(--light);padding:1.5rem;border-radius:8px;margin-bottom:1rem">
-                <h3 style="color:var(--dark);margin-bottom:0.5rem">Example 1: $50,000 Annual Salary (Single, CA)</h3>
-                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Gross Income:</strong> $50,000 | <strong>Federal Tax:</strong> $3,820 | <strong>FICA:</strong> $3,825 | <strong>CA State (simplified 9.3% flat):</strong> $4,650</p>
-                <p style="color:#4b5563"><strong>Take-Home:</strong> ~$37,705 (75.4%) | <strong>Monthly:</strong> ~$3,142 | <strong>Biweekly:</strong> ~$1,450</p>
+                <h3 style="color:var(--dark);margin-bottom:0.5rem">Example 1: $50,000 annual salary (single, California)</h3>
+                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Gross:</strong> $50,000 | <strong>Federal income tax:</strong> $3,820 | <strong>Social Security + Medicare:</strong> $3,825 | <strong>State income tax:</strong> $1,049</p>
+                <p style="color:#4b5563"><strong>Take-home:</strong> $41,306 a year (82.6% of gross) | <strong>Monthly:</strong> $3,442 | <strong>Biweekly:</strong> $1,589</p>
             </div>
 
             <div style="background:var(--light);padding:1.5rem;border-radius:8px;margin-bottom:1rem">
-                <h3 style="color:var(--dark);margin-bottom:0.5rem">Example 2: $80,000 Annual Salary (Married, TX)</h3>
-                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Gross Income:</strong> $80,000 | <strong>Federal Tax:</strong> $5,240 | <strong>FICA:</strong> $6,120 | <strong>TX State:</strong> $0</p>
-                <p style="color:#4b5563"><strong>Take-Home:</strong> ~$68,640 (85.8%) | <strong>Monthly:</strong> ~$5,720 | <strong>Biweekly:</strong> ~$2,640</p>
+                <h3 style="color:var(--dark);margin-bottom:0.5rem">Example 2: $80,000 annual salary (married filing jointly, Texas)</h3>
+                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Gross:</strong> $80,000 | <strong>Federal income tax:</strong> $5,240 | <strong>Social Security + Medicare:</strong> $6,120 | <strong>State income tax:</strong> $0</p>
+                <p style="color:#4b5563"><strong>Take-home:</strong> $68,640 a year (85.8% of gross) | <strong>Monthly:</strong> $5,720 | <strong>Biweekly:</strong> $2,640</p>
             </div>
 
             <div style="background:var(--light);padding:1.5rem;border-radius:8px">
-                <h3 style="color:var(--dark);margin-bottom:0.5rem">Example 3: $100,000 Annual + $15,000 401(k) (Single, NY)</h3>
-                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Gross:</strong> $100,000 | <strong>401(k):</strong> -$15,000 = $85,000 left to tax</p>
-                <p style="color:#4b5563"><strong>Result:</strong> the contribution lowers federal tax from $13,170 to $9,870 (saving $3,300) and the simplified NY state tax from $6,500 to $5,525 (saving $975). Take-home after setting aside the $15,000 is about $61,955, versus $72,680 with no contribution, so a $15,000 contribution reduces your paycheck income by about $10,725. Figures use 2026 federal brackets and the simplified state rates in this tool.</p>
+                <h3 style="color:var(--dark);margin-bottom:0.5rem">Example 3: $100,000 salary with a $15,000 pre-tax 401(k) (single, New York)</h3>
+                <p style="color:#4b5563;margin-bottom:0.5rem"><strong>Without the contribution:</strong> federal tax $13,170, state tax $4,860, take-home $74,320.</p>
+                <p style="color:#4b5563"><strong>With it:</strong> federal tax $9,870, state tax $3,993. Take-home pay after the $15,000 goes into the 401(k) is $63,487, so the contribution costs about $10,833 of paycheck income, not the full $15,000, because it lowers income tax. It does not lower Social Security or Medicare tax. Figures come from this calculator's formulas (2026 federal brackets; New York state tax from the brackets above, without New York City tax).</p>
             </div>
         </div>
 
@@ -751,128 +814,176 @@ gtag('js',new Date());gtag('config','G-GTHVDKTSML');</script>
         </div>
     </div>
 
-    <section class="tp-note" id="sources-verification" aria-label="Sources and verification"><h2>Sources &amp; verification</h2><p><strong>Figures used.</strong> Federal income tax uses tax year 2026 brackets and standard deductions from the IRS inflation adjustments, <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="noopener">Revenue Procedure 2025-32</a> (standard deduction: $16,100 single, $24,150 head of household, $32,200 married filing jointly). Tax is marginal, as the IRS explains on <a href="https://www.irs.gov/filing/federal-income-tax-rates-and-brackets" rel="noopener">Federal income tax rates and brackets</a>.</p>
-<p><strong>Worked example.</strong> Single filer, $60,000 salary, no state tax: taxable income = $60,000 − $16,100 = $43,900. Federal tax = $1,240 + 12% × ($43,900 − $12,400) = <strong>$5,020</strong>. Social Security (6.2%) = $3,720 and Medicare (1.45%) = $870, so take-home is <strong>$50,390</strong>. Entering these values in this tool gives the same result.</p>
-<p><strong>Limits.</strong> The tool estimates federal income tax and FICA only, with simplified state tax. It leaves out credits, other deductions and local taxes, so your paycheck can differ. Social Security wage base and other limits change every year. This is not tax advice, and the tool was built by <a href="/shahid-abbas.html">Shahid Abbas</a>, a developer, not a tax professional. Use IRS forms or a qualified tax professional for your return.</p><p><small>Formula, figures and worked example last checked: November 17, 2026, by running this tool with the example inputs. Found a mistake? <a href="/contact.html">Contact us</a>.</small></p></section>
-    <aside class="tp-note" aria-label="Method and limits"><h2>Method and limits</h2><p><strong>Country and tax year:</strong> United States, tax year 2026, amounts in US dollars.</p><p>Provides a simplified take-home pay estimate using 2026 US federal tax brackets, the 2026 standard deduction, a $2,200 child tax credit per dependent, Social Security tax up to $184,500 of wages and a flat state rate. It ignores extra Medicare tax, credit phase-outs, local taxes and pre-tax benefits. Tax rules, deductions and state or local taxes change and vary by person. Check your own tax authority or an accountant for exact figures.</p><p>This tool gives estimates for comparison and is not financial, tax or legal advice. See our <a href="/methodology.html">methodology</a> and <a href="/disclaimer.html">disclaimer</a>. Last reviewed October 2026.</p></aside><aside class="tp-note tp-related" aria-label="Related tools"><h2>Related tools</h2><ul style="margin:.4rem 0 .2rem 1.2rem;padding:0"><li><a href="/percentage-calculator.html">Percentage Calculator</a>: percent of, percent change, discounts and tip splits with the steps shown.</li><li><a href="/amount-in-words-converter.html">Amount in Words Converter</a>: write any number or cheque amount in words, in US or Indian numbering.</li><li><a href="/blog/hourly-wage-to-biweekly-paycheck-after-taxes.html">Hourly Wage to Biweekly Pay After Taxes</a>: take-home pay for $15 to $30 an hour, with the math.</li></ul></aside><div class="tp-share" role="group" aria-label="Share this page"><strong>Share this page</strong><div class="tp-share-row"><a class="tp-sb tp-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html&amp;text=Free%20Salary%20Calculator%202026%20%7C%20Gross%20to%20Net%20Pay%20%26%20Tax%20Calculator" target="_blank" rel="noopener noreferrer">X</a><a class="tp-sb tp-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html" target="_blank" rel="noopener noreferrer">Facebook</a><a class="tp-sb tp-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="tp-sb tp-wa" href="https://api.whatsapp.com/send?text=Free%20Salary%20Calculator%202026%20%7C%20Gross%20to%20Net%20Pay%20%26%20Tax%20Calculator%20https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="tp-sb tp-tg" href="https://t.me/share/url?url=https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html&amp;text=Free%20Salary%20Calculator%202026%20%7C%20Gross%20to%20Net%20Pay%20%26%20Tax%20Calculator" target="_blank" rel="noopener noreferrer">Telegram</a><button class="tp-sb tp-cp" type="button" data-url="https://toolpond.org/salary-calculator.html" onclick="var b=this,s=b.parentNode.nextElementSibling,u=b.getAttribute('data-url');function ok(){s.textContent='Link copied'};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(ok,function(){s.textContent=u})}else{var a=document.createElement('textarea');a.value=u;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){s.textContent=u}document.body.removeChild(a)}">Copy link</button></div><small role="status" aria-live="polite"></small></div><footer class="tp-ftr"><div class="tp-ftr-in"><div class="tp-ftr-grid"><div><h4>ToolPond</h4><p>Free online calculators, converters, games and tools that run in your browser. Created and maintained by Shahid Abbas.</p></div><div><h4>Explore</h4><ul><li><a href="/index.html#calculators">Calculators</a></li><li><a href="/games.html">Games</a></li><li><a href="/blog.html">Guides</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div><div><h4>About</h4><ul><li><a href="/about.html">About ToolPond</a></li><li><a href="/methodology.html">How we build and review tools</a></li><li><a href="/contact.html">Contact and corrections</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div></div><div class="tp-ftr-bot">&copy; 2026 ToolPond. Results are estimates for information only and are not professional advice.</div></div></footer>
+    <section class="tp-note" id="sources-verification" aria-label="Sources and verification"><h2>Sources &amp; verification</h2><p><strong>Federal figures.</strong> Income tax uses tax year 2026 brackets and standard deductions from the IRS inflation adjustments, <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="noopener">Revenue Procedure 2025-32</a> (standard deduction: $16,100 single, $24,150 head of household, $32,200 married filing jointly). Tax is marginal, as the IRS explains on <a href="https://www.irs.gov/filing/federal-income-tax-rates-and-brackets" rel="noopener">Federal income tax rates and brackets</a>. The $2,200 child tax credit (phasing out by $50 for each $1,000 of income over $200,000 single or head of household, $400,000 married) and the 0.9% Additional Medicare Tax (above $200,000 single or head of household, $250,000 married) are statutory amounts; I did not re-open an IRS page for these two in this update, so check them against the instructions for IRS Forms 8812 and 8959 if they matter to you.</p>
+<p><strong>State figures.</strong> State rates, brackets, standard deductions and personal exemptions come from the <a href="https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/" rel="noopener">Tax Foundation's 2026 State Individual Income Tax Rates and Brackets</a> (as of January 1, 2026). Pennsylvania's treatment of 401(k) deferrals comes from the <a href="https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/gross-compensation" rel="noopener">Pennsylvania Personal Income Tax Guide</a> and New Jersey's from the <a href="https://www.nj.gov/treasury/taxation/njit5.shtml" rel="noopener">New Jersey Division of Taxation</a>. I could not confirm from these pages how each state treats Section 125 health premiums or HSA contributions, so the tool assumes they reduce state wages; a few states do not follow the federal rule.</p>
+<p><strong>Worked example.</strong> Single filer, $60,000 salary, no state tax: taxable income = $60,000 &minus; $16,100 = $43,900. Federal tax = $1,240 + 12% &times; ($43,900 &minus; $12,400) = <strong>$5,020</strong>. Social Security (6.2%) = $3,720 and Medicare (1.45%) = $870, so take-home is <strong>$50,390</strong>. The calculator above gives the same result.</p>
+<p><strong>What the tool does not model.</strong> It leaves out local taxes, state payroll taxes such as disability or family leave, state credits and phase-outs beyond those listed in the method note, the refundable part of the child tax credit, and other credits. Some states are listed as "state tax not included" because I have not built them into the tool yet. This is not tax advice, and the tool was built by <a href="/shahid-abbas.html">Shahid Abbas</a>, a developer, not a tax professional. Use IRS forms or a qualified tax professional for your return.</p><p><small>Formulas and figures last checked: December 18, 2026, by running this tool against an independent calculation on several hundred test cases. Found a mistake? <a href="/contact.html">Contact us</a>.</small></p></section>
+    <aside class="tp-note" aria-label="Method and limits"><h2>Method and limits</h2><p><strong>Country and tax year:</strong> United States, tax year 2026, amounts in US dollars.</p><p><strong>How it works.</strong> Gross pay is built from your pay type (hourly pay includes overtime at 1.5 times and unpaid weeks off; fixed salaries do not). Pre-tax 401(k) contributions reduce income-tax wages but not Social Security or Medicare wages; pre-tax health, FSA and HSA amounts reduce both. Federal tax uses the standard deduction and 2026 brackets for your filing status, minus the child tax credit (up to the tax owed). Social Security is 6.2% up to $184,500 of wages per person; Medicare is 1.45% plus 0.9% over the threshold. A spouse's income is added for married filing jointly, with the wage cap applied to each person.</p><p><strong>State tax.</strong> 27 jurisdictions are modeled (AZ, CA, CO, GA, IA, IL, IN, KY, LA, MA, MI, MN, MO, NC, NJ, NY, PA, VA, plus nine states with no wage income tax: AK, FL, NV, NH, SD, TN, TX, WA, WY). The state estimate uses the state's rates, standard deduction or personal exemption and, where listed, the personal credit. It is available for single and married filing jointly; for head of household it is shown only for states with a flat tax and no deductions (PA) or no wage tax. Any other state or status is shown without state tax, and the result says so. Children are not counted in the state calculation.</p><p>This tool gives estimates for comparison and is not financial, tax or legal advice. See our <a href="/methodology.html">methodology</a> and <a href="/disclaimer.html">disclaimer</a>. Last reviewed December 2026.</p></aside><aside class="tp-note tp-related" aria-label="Related tools"><h2>Related tools</h2><ul style="margin:.4rem 0 .2rem 1.2rem;padding:0"><li><a href="/percentage-calculator.html">Percentage Calculator</a>: percent of, percent change, discounts and tip splits with the steps shown.</li><li><a href="/amount-in-words-converter.html">Amount in Words Converter</a>: write any number or cheque amount in words, in US or Indian numbering.</li><li><a href="/blog/hourly-wage-to-biweekly-paycheck-after-taxes.html">Hourly Wage to Biweekly Pay After Taxes</a>: take-home pay for $15 to $30 an hour, with the math.</li></ul></aside><div class="tp-share" role="group" aria-label="Share this page"><strong>Share this page</strong><div class="tp-share-row"><a class="tp-sb tp-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html&amp;text=Free%20Salary%20Calculator%202026%20%7C%20Gross%20to%20Net%20Pay%20%26%20Tax%20Calculator" target="_blank" rel="noopener noreferrer">X</a><a class="tp-sb tp-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html" target="_blank" rel="noopener noreferrer">Facebook</a><a class="tp-sb tp-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="tp-sb tp-wa" href="https://api.whatsapp.com/send?text=Free%20Salary%20Calculator%202026%20%7C%20Gross%20to%20Net%20Pay%20%26%20Tax%20Calculator%20https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="tp-sb tp-tg" href="https://t.me/share/url?url=https%3A%2F%2Ftoolpond.org%2Fsalary-calculator.html&amp;text=Free%20Salary%20Calculator%202026%20%7C%20Gross%20to%20Net%20Pay%20%26%20Tax%20Calculator" target="_blank" rel="noopener noreferrer">Telegram</a><button class="tp-sb tp-cp" type="button" data-url="https://toolpond.org/salary-calculator.html" onclick="var b=this,s=b.parentNode.nextElementSibling,u=b.getAttribute('data-url');function ok(){s.textContent='Link copied'};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(ok,function(){s.textContent=u})}else{var a=document.createElement('textarea');a.value=u;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){s.textContent=u}document.body.removeChild(a)}">Copy link</button></div><small role="status" aria-live="polite"></small></div><footer class="tp-ftr"><div class="tp-ftr-in"><div class="tp-ftr-grid"><div><h4>ToolPond</h4><p>Free online calculators, converters, games and tools that run in your browser. Created and maintained by Shahid Abbas.</p></div><div><h4>Explore</h4><ul><li><a href="/index.html#calculators">Calculators</a></li><li><a href="/games.html">Games</a></li><li><a href="/blog.html">Guides</a></li><li><a href="/sitemap.html">Site map</a></li></ul></div><div><h4>About</h4><ul><li><a href="/about.html">About ToolPond</a></li><li><a href="/methodology.html">How we build and review tools</a></li><li><a href="/contact.html">Contact and corrections</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Use</a></li><li><a href="/disclaimer.html">Disclaimer</a></li></ul></div></div><div class="tp-ftr-bot">&copy; 2026 ToolPond. Results are estimates for information only and are not professional advice.</div></div></footer>
 
     <script>
-        let incomeType = 'annual';
-        let selectedState = 'federal';
+        const D={"FED":{"single":{"sd":16100,"br":[[0,0.1],[12400,0.12],[50400,0.22],[105700,0.24],[201775,0.32],[256225,0.35],[640600,0.37]]},"married":{"sd":32200,"br":[[0,0.1],[24800,0.12],[100800,0.22],[211400,0.24],[403550,0.32],[512450,0.35],[768700,0.37]]},"head":{"sd":24150,"br":[[0,0.1],[17700,0.12],[67450,0.22],[105700,0.24],[201750,0.32],[256200,0.35],[640600,0.37]]}},"CTC":2200,"CTC_THR":{"single":200000,"head":200000,"married":400000},"ADDMED_THR":{"single":200000,"head":200000,"married":250000},"SS":[0.062,184500],"MED":0.0145,"ADDMED":0.009,"NOTAX":{"AK":"Alaska","FL":"Florida","NV":"Nevada","NH":"New Hampshire","SD":"South Dakota","TN":"Tennessee","TX":"Texas","WA":"Washington","WY":"Wyoming"},"STATES":{"AZ":{"n":"Arizona","S":[[0,0.025]],"M":[[0,0.025]],"sd":[8350,16700]},"CA":{"n":"California","S":[[0,0.01],[11079,0.02],[26264,0.04],[41452,0.06],[57542,0.08],[72724,0.093],[371479,0.103],[445771,0.113],[742953,0.123],[1000000,0.133]],"M":[[0,0.01],[22158,0.02],[52528,0.04],[82904,0.06],[115084,0.08],[145448,0.093],[742958,0.103],[891542,0.113],[1000000,0.123],[1485906,0.133]],"sd":[5540,11080],"cr":[153,306]},"CO":{"n":"Colorado","S":[[0,0.044]],"M":[[0,0.044]],"sd":[16100,32200]},"GA":{"n":"Georgia","S":[[0,0.0519]],"M":[[0,0.0519]],"sd":[12000,24000]},"IA":{"n":"Iowa","S":[[0,0.038]],"M":[[0,0.038]],"sd":[16100,32200],"cr":[40,80]},"IL":{"n":"Illinois","S":[[0,0.0495]],"M":[[0,0.0495]],"pe":[2925,5850],"pecap":[250000,500000]},"IN":{"n":"Indiana","S":[[0,0.0295]],"M":[[0,0.0295]],"pe":[1000,2000]},"KY":{"n":"Kentucky","S":[[0,0.035]],"M":[[0,0.035]],"sd":[3360,3360]},"LA":{"n":"Louisiana","S":[[0,0.03]],"M":[[0,0.03]],"sd":[12875,25750]},"MA":{"n":"Massachusetts","S":[[0,0.05],[1083150,0.09]],"M":[[0,0.05],[1083150,0.09]],"pe":[4400,8800]},"MI":{"n":"Michigan","S":[[0,0.0425]],"M":[[0,0.0425]],"pe":[5900,11800]},"MN":{"n":"Minnesota","S":[[0,0.0535],[33310,0.068],[109430,0.0785],[203150,0.0985]],"M":[[0,0.0535],[48700,0.068],[193480,0.0785],[337930,0.0985]],"sd":[15300,30600]},"MO":{"n":"Missouri","S":[[1348,0.02],[2696,0.025],[4044,0.03],[5392,0.035],[6740,0.04],[8088,0.045],[9436,0.047]],"M":[[1348,0.02],[2696,0.025],[4044,0.03],[5392,0.035],[6740,0.04],[8088,0.045],[9436,0.047]],"sd":[16100,32200]},"NC":{"n":"North Carolina","S":[[0,0.0399]],"M":[[0,0.0399]],"sd":[12750,25500]},"NJ":{"n":"New Jersey","S":[[0,0.014],[20000,0.0175],[35000,0.035],[40000,0.0553],[75000,0.0637],[500000,0.0897],[1000000,0.1075]],"M":[[0,0.014],[20000,0.0175],[50000,0.0245],[70000,0.035],[80000,0.0553],[150000,0.0637],[500000,0.0897],[1000000,0.1075]],"pe":[1000,2000]},"NY":{"n":"New York","S":[[0,0.039],[8500,0.044],[11700,0.0515],[13900,0.054],[80650,0.059],[215400,0.0685],[1077550,0.0965],[5000000,0.103],[25000000,0.109]],"M":[[0,0.039],[17150,0.044],[23600,0.0515],[27900,0.054],[161550,0.059],[323200,0.0685],[2155350,0.0965],[5000000,0.103],[25000000,0.109]],"sd":[8000,16050]},"PA":{"n":"Pennsylvania","S":[[0,0.0307]],"M":[[0,0.0307]],"ret":false,"anystatus":true},"VA":{"n":"Virginia","S":[[0,0.02],[3000,0.03],[5000,0.05],[17000,0.0575]],"M":[[0,0.02],[3000,0.03],[5000,0.05],[17000,0.0575]],"sd":[8750,17500],"pe":[930,1860]}},"OTHER":{"AL":"Alabama","AR":"Arkansas","CT":"Connecticut","DE":"Delaware","DC":"District of Columbia","HI":"Hawaii","ID":"Idaho","KS":"Kansas","ME":"Maine","MD":"Maryland","MS":"Mississippi","MT":"Montana","NE":"Nebraska","NM":"New Mexico","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma","OR":"Oregon","RI":"Rhode Island","SC":"South Carolina","UT":"Utah","VT":"Vermont","WV":"West Virginia","WI":"Wisconsin"}};
+        function btax(t, br) {
+            let tot = 0;
+            for (let i = 0; i < br.length; i++) {
+                const lo = br[i][0], hi = i + 1 < br.length ? br[i + 1][0] : Infinity;
+                if (t > lo) tot += (Math.min(t, hi) - lo) * br[i][1];
+            }
+            return tot;
+        }
+        function stateTax(code, status, tw, s125, ret) {
+            if (code === 'federal' || D.NOTAX[code]) return {tax: 0, modeled: true};
+            const st = D.STATES[code];
+            if (!st) return {tax: 0, modeled: false};
+            if (status === 'head' && !st.anystatus) return {tax: 0, modeled: false};
+            const i = status === 'married' ? 1 : 0, k = status === 'married' ? 'M' : 'S';
+            const retOK = st.ret === false ? 0 : ret;
+            const w = Math.max(0, tw - s125 - retOK);
+            let pe = st.pe ? st.pe[i] : 0;
+            if (st.pecap && w > st.pecap[i]) pe = 0;
+            const t = Math.max(0, w - (st.sd ? st.sd[i] : 0) - pe);
+            const tax = btax(t, st[k]) - (st.cr ? st.cr[i] : 0);
+            return {tax: Math.max(0, tax), modeled: true};
+        }
+        // p: {gross, partner, status, deps, ret, s125, state}
+        function core(p) {
+            const partner = p.partner || 0, tw = p.gross + partner;
+            const agi = tw - p.ret - p.s125;
+            const f = D.FED[p.status];
+            const pre = btax(Math.max(0, agi - f.sd), f.br);
+            const cred = Math.max(0, D.CTC * p.deps - 50 * Math.ceil(Math.max(0, agi - D.CTC_THR[p.status]) / 1000));
+            const fed = Math.max(0, pre - cred);
+            const u = Math.max(0, p.gross - p.s125);
+            const ss = Math.min(u, D.SS[1]) * D.SS[0] + Math.min(partner, D.SS[1]) * D.SS[0];
+            const med = D.MED * (u + partner);
+            const am = D.ADDMED * Math.max(0, u + partner - D.ADDMED_THR[p.status]);
+            const st = stateTax(p.state, p.status, tw, p.s125, p.ret);
+            const tax = fed + ss + med + am + st.tax;
+            return {fed, ss, med, addmed: am, state: st.tax, modeled: st.modeled, tax, net: tw - p.ret - p.s125 - tax, ctc: cred, total: tw};
+        }
+        window.__core = core;
 
-        function setIncomeType(type, btn) {
-            incomeType = type;
-            document.querySelectorAll('.income-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            
-            const label = document.getElementById('incomeLabel');
-            const hoursGroup = document.getElementById('hoursGroup');
-            
-            if (type === 'annual') {
-                label.textContent = 'Annual Salary ($)';
-                hoursGroup.style.display = 'none';
-                document.getElementById('income').placeholder = '60000';
-            } else {
-                label.textContent = 'Hourly Rate ($)';
-                hoursGroup.style.display = 'block';
-                document.getElementById('income').placeholder = '28.85';
+        const $ = id => document.getElementById(id);
+        const usd = (x, c) => (x < 0 ? '-' : '') + '$' + Math.abs(c ? x : Math.round(x)).toLocaleString('en-US', c ? {minimumFractionDigits: 2, maximumFractionDigits: 2} : {maximumFractionDigits: 0});
+        const pc = x => (x * 100).toFixed(1) + '%';
+        const TYPE_LABEL = {annual: 'Annual salary before tax ($)', monthly: 'Monthly pay before tax ($)', semimonthly: 'Pay per paycheck, twice a month ($)', biweekly: 'Pay per paycheck, every two weeks ($)', weekly: 'Weekly pay before tax ($)', daily: 'Daily pay before tax ($)', hourly: 'Hourly rate ($)'};
+        const TYPE_PH = {annual: '60000', monthly: '5000', semimonthly: '2500', biweekly: '2300', weekly: '1150', daily: '230', hourly: '28.85'};
+
+        function syncFields() {
+            const t = $('sxType').value;
+            $('incomeLabel').textContent = TYPE_LABEL[t];
+            $('income').placeholder = TYPE_PH[t];
+            $('sxHoursG').style.display = t === 'hourly' ? '' : 'none';
+            $('sxOtG').style.display = t === 'hourly' ? '' : 'none';
+            $('sxDaysG').style.display = t === 'daily' ? '' : 'none';
+            $('sxUnpaidG').style.display = (t === 'hourly' || t === 'daily' || t === 'weekly') ? '' : 'none';
+            $('sxHoursRow').style.display = (t === 'hourly' || t === 'daily' || t === 'weekly') ? '' : 'none';
+            $('sxPartnerG').style.display = $('status').value === 'married' ? '' : 'none';
+        }
+        function num(id, def) { const v = parseFloat($(id).value); return isFinite(v) ? v : def; }
+        function grossFrom(type, amt, hours, days, unpaid, ot) {
+            const weeks = Math.max(0, 52 - unpaid);
+            switch (type) {
+                case 'hourly': return amt * hours * weeks + amt * 1.5 * ot * weeks;
+                case 'daily': return amt * days * weeks;
+                case 'weekly': return amt * weeks;
+                case 'biweekly': return amt * 26;
+                case 'semimonthly': return amt * 24;
+                case 'monthly': return amt * 12;
+                default: return amt;
             }
         }
-
-        function setState(state, btn) {
-            selectedState = state;
-            document.querySelectorAll('.state-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            document.getElementById('stateInput').value = state;
-        }
-
-        const stateTaxRates = {
-            'federal': 0, 'CA': 0.093, 'TX': 0, 'NY': 0.065, 'FL': 0, 'IL': 0.045,
-            'CO': 0.044, 'MA': 0.05, 'WA': 0, 'PA': 0.0307, 'OH': 0.043
-        };
+        function fail(msg) { const e = $('sxErr'); e.textContent = msg; e.style.display = 'block'; $('result').classList.remove('show'); }
 
         function calculateSalary(e) {
-            e.preventDefault();
-            
-            let grossIncome = parseFloat(document.getElementById('income').value);
-            
-            if (incomeType === 'hourly') {
-                const hours = parseFloat(document.getElementById('hours').value) || 40;
-                grossIncome = grossIncome * hours * 52;
+            if (e) e.preventDefault();
+            $('sxErr').style.display = 'none';
+            const type = $('sxType').value, status = $('status').value, state = $('state').value;
+            const amt = parseFloat($('income').value);
+            if (!isFinite(amt) || amt <= 0) return fail('Enter your pay amount as a number above zero.');
+            const hours = num('hours', 40), ot = num('ot', 0), days = num('days', 5), unpaid = num('unpaid', 0);
+            const deps = Math.floor(num('dependents', 0)), ret = num('ret', 0), s125 = num('s125', 0), raise = num('raise', 0);
+            const partner = status === 'married' ? num('partner', 0) : 0;
+            if (hours < 0 || hours > 168) return fail('Hours per week must be between 0 and 168.');
+            if (ot < 0 || ot > 80) return fail('Overtime hours per week must be between 0 and 80.');
+            if (days < 1 || days > 7) return fail('Days per week must be between 1 and 7.');
+            if (unpaid < 0 || unpaid > 52) return fail('Unpaid weeks off must be between 0 and 52.');
+            if (deps < 0 || deps > 20) return fail('Number of children must be between 0 and 20.');
+            if (ret < 0 || s125 < 0 || raise < 0 || partner < 0) return fail('Deductions, raise and spouse income cannot be negative.');
+            const gross = grossFrom(type, amt, hours, days, unpaid, ot);
+            if (!(gross > 0)) return fail('Those inputs give no pay for the year. Check hours and unpaid weeks.');
+            if (ret + s125 > gross) return fail('Pre-tax deductions cannot be larger than your gross pay.');
+            const base = {gross, partner, status, deps, ret, s125, state};
+            const r = core(base);
+            const total = gross + partner;
+            const hh = partner > 0;
+
+            $('sxGross').textContent = usd(total);
+            $('sxNet').textContent = usd(r.net);
+            $('sxMonthly').textContent = usd(r.net / 12, 2);
+            $('sxRate').textContent = pc(r.tax / total);
+
+            // warnings
+            const w = [];
+            if (!r.modeled) {
+                const nm = (D.OTHER[state]) || state;
+                if (D.STATES[state] && status === 'head') w.push('State income tax for head of household is not modeled for ' + D.STATES[state].n + ', so the result shows no state tax.');
+                else w.push('State income tax for ' + nm + ' is not included in this estimate. The result shows federal income tax and payroll tax only.');
             }
-            
-            const filingStatus = document.getElementById('status').value;
-            const dependents = parseInt(document.getElementById('dependents').value) || 0;
-            const additionalDeductions = parseFloat(document.getElementById('deductions').value) || 0;
-            
-            // Check for state override
-            if (document.getElementById('stateInput').value && document.getElementById('stateInput').value.length === 2) {
-                selectedState = document.getElementById('stateInput').value.toUpperCase();
+            if (deps > 0) w.push('The child tax credit is applied only up to your federal income tax (the refundable part is not modeled). Children are not counted in the state calculation.');
+            if (hh) w.push('Household result: your income plus your spouse\'s, taxed on joint brackets. Pre-tax deductions entered above are treated as yours.');
+            $('sxWarn').innerHTML = w.map(x => '<div class="sx-warn">' + x + '</div>').join('');
+
+            // frequency table
+            const weeks = Math.max(0, 52 - unpaid), tHours = (hours + (type === 'hourly' ? ot : 0)) * weeks;
+            const rows = [];
+            if (!hh) {
+                rows.push(['Hourly', tHours]);
+                rows.push(['Daily', days * weeks]);
             }
-            
-            // Federal income tax: 2026 IRS brackets and standard deduction (Rev. Proc. 2025-32)
-            const BRACKETS = {
-                single:  { ded: 16100, b: [[12400,0.10],[50400,0.12],[105700,0.22],[201775,0.24],[256225,0.32],[640600,0.35],[Infinity,0.37]] },
-                married: { ded: 32200, b: [[24800,0.10],[100800,0.12],[211400,0.22],[403550,0.24],[512450,0.32],[768700,0.35],[Infinity,0.37]] },
-                head:    { ded: 24150, b: [[17700,0.10],[67450,0.12],[105700,0.22],[201750,0.24],[256200,0.32],[640600,0.35],[Infinity,0.37]] }
-            };
-            const cfg = BRACKETS[filingStatus] || BRACKETS.single;
-            const standardDeduction = cfg.ded;
-            let taxableIncome = Math.max(0, grossIncome - additionalDeductions - standardDeduction);
-            let federalTax = 0, lower = 0;
-            for (const [upper, rate] of cfg.b) {
-                if (taxableIncome > lower) federalTax += (Math.min(taxableIncome, upper) - lower) * rate;
-                lower = upper;
-            }
-            
-            federalTax = Math.round(federalTax);
-            const childCredit = dependents * 2200;
-            federalTax = Math.max(0, federalTax - childCredit);
-            
-            // FICA taxes
-            const ssTax = Math.round(Math.min(grossIncome, 184500) * 0.062);
-            const medicareTax = Math.round(grossIncome * 0.0145);
-            
-            // State tax
-            const stateRate = stateTaxRates[selectedState] || 0;
-            const stateTax = Math.round((grossIncome - additionalDeductions) * stateRate);
-            
-            const totalTax = federalTax + ssTax + medicareTax + stateTax + additionalDeductions;
-            const netIncome = grossIncome - totalTax;
-            const monthlyNet = netIncome / 12;
-            const biweekly = netIncome / 26;
-            
-            // Update results
-            document.getElementById('grossIncome').textContent = '$' + grossIncome.toLocaleString('en-US', {maximumFractionDigits: 0});
-            document.getElementById('netIncome').textContent = '$' + netIncome.toLocaleString('en-US', {maximumFractionDigits: 0});
-            document.getElementById('monthlyNet').textContent = '$' + monthlyNet.toLocaleString('en-US', {maximumFractionDigits: 2});
-            document.getElementById('biweekly').textContent = '$' + biweekly.toLocaleString('en-US', {maximumFractionDigits: 2});
-            
-            document.getElementById('fedTax').textContent = '$' + federalTax.toLocaleString('en-US', {maximumFractionDigits: 0});
-            document.getElementById('fedPercent').textContent = ((federalTax / grossIncome) * 100).toFixed(1) + '%';
-            document.getElementById('ssTax').textContent = '$' + ssTax.toLocaleString('en-US', {maximumFractionDigits: 0});
-            document.getElementById('medicareTax').textContent = '$' + medicareTax.toLocaleString('en-US', {maximumFractionDigits: 0});
-            document.getElementById('stateTax').textContent = '$' + stateTax.toLocaleString('en-US', {maximumFractionDigits: 0});
-            document.getElementById('statePercent').textContent = ((stateTax / grossIncome) * 100).toFixed(1) + '%';
-            document.getElementById('totalTax').textContent = '$' + totalTax.toLocaleString('en-US', {maximumFractionDigits: 0});
-            document.getElementById('totalTaxPercent').textContent = ((totalTax / grossIncome) * 100).toFixed(1) + '%';
-            
-            document.getElementById('pcGross').textContent = '$' + grossIncome.toLocaleString('en-US', {maximumFractionDigits: 0});
-            document.getElementById('pcDeductions').textContent = '-$' + totalTax.toLocaleString('en-US', {maximumFractionDigits: 0});
-            document.getElementById('pcNet').textContent = '$' + netIncome.toLocaleString('en-US', {maximumFractionDigits: 0});
-            
-            document.getElementById('result').classList.add('show');
-            document.getElementById('result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            rows.push(['Weekly', 52], ['Biweekly', 26], ['Semi-monthly', 24], ['Monthly', 12], ['Quarterly', 4], ['Annual', 1]);
+            $('sxFreq').innerHTML = rows.map(x => {
+                if (!(x[1] > 0)) return '<tr><td class="label">' + x[0] + '</td><td class="amount">&mdash;</td><td class="amount">&mdash;</td></tr>';
+                return '<tr><td class="label">' + x[0] + '</td><td class="amount">' + usd(total / x[1], 2) + '</td><td class="amount">' + usd(r.net / x[1], 2) + '</td></tr>';
+            }).join('');
+            $('sxFreqNote').textContent = 'Each figure is the yearly amount divided by the number of periods. ' + (hh ? 'Household totals are shown, so hourly and daily rows are left out.' : 'Hourly uses ' + hours + ' hours a week' + (type === 'hourly' && ot ? ' plus ' + ot + ' hours of overtime' : '') + ' and daily uses ' + days + ' days a week. Biweekly means 26 paychecks a year, semi-monthly 24.');
+
+            // breakdown
+            const item = (label, v, bold) => '<tr' + (bold ? ' style="background:var(--light);font-weight:700"' : '') + '><td class="label">' + label + '</td><td class="amount">' + usd(v) + '</td><td style="text-align:right;color:var(--text-light)">' + pc(v / total) + '</td></tr>';
+            let b = item('Federal income tax' + (r.ctc > 0 ? ' (after child tax credit)' : ''), r.fed) + item('Social Security (6.2%)', r.ss) + item('Medicare (1.45%' + (r.addmed > 0 ? ' + 0.9% additional' : '') + ')', r.med + r.addmed) + item('State income tax' + (r.modeled ? '' : ' (not included)'), r.state) + item('Total taxes', r.tax, true);
+            if (ret + s125 > 0) b += item('Pre-tax deductions (401(k), health, HSA)', ret + s125);
+            b += item('Take-home pay', r.net, true);
+            $('sxBreak').innerHTML = b;
+
+            // marginal
+            const m = core(Object.assign({}, base, {gross: gross + 1000}));
+            const keep = (m.net - r.net) / 1000;
+            $('sxMarginal').innerHTML = 'Of each extra <strong>$1,000</strong> you earn at this level you keep about <strong>' + usd(keep * 1000) + '</strong> (' + pc(keep) + '). It goes: federal income tax ' + usd((m.fed - r.fed)) + ', Social Security and Medicare ' + usd((m.ss + m.med + m.addmed) - (r.ss + r.med + r.addmed)) + ', state income tax ' + usd(m.state - r.state) + '.';
+            const rb = $('sxRaiseBox');
+            if (raise > 0) {
+                const n = core(Object.assign({}, base, {gross: gross + raise}));
+                const gain = n.net - r.net;
+                rb.style.display = '';
+                rb.innerHTML = 'A raise or bonus of <strong>' + usd(raise) + '</strong> a year adds about <strong>' + usd(gain) + '</strong> to your take-home pay (' + pc(gain / raise) + ' of it), or ' + usd(gain / 12, 2) + ' a month. New take-home: ' + usd(n.net) + ' a year.';
+            } else rb.style.display = 'none';
+
+            $('result').classList.add('show');
+            $('result').scrollIntoView({behavior: 'smooth', block: 'nearest'});
         }
+        window.__calc = calculateSalary;
 
         function toggleFAQ(element) {
             document.querySelectorAll('.faq-item').forEach(item => {
-                if (item !== element.parentElement) {
-                    item.classList.remove('open');
-                }
+                if (item !== element.parentElement) item.classList.remove('open');
             });
             element.parentElement.classList.toggle('open');
         }
+        document.addEventListener('DOMContentLoaded', function () {
+            $('sxType').addEventListener('change', syncFields);
+            $('status').addEventListener('change', syncFields);
+            $('sxForm').addEventListener('submit', calculateSalary);
+            syncFields();
+        });
+
     </script>
 </body>
 </html>
